@@ -1,0 +1,19 @@
+{
+  "cluster_id": "Cluster_027",
+  "num_documents": 5,
+  "num_preprocessed_sentences": 116,
+  "num_selected_sentences": 10,
+  "selected_sentences": [
+    "Content: Một trong những động thái đầu tiên của Jean Liu sau khi trở thành chủ tịch công ty dịch vụ gọi taxi Didi Dache vào tháng 2/2015 là xúc tiến thương vụ sáp nhập bất ngờ với đối thủ cạnh tranh lớn nhất của họ Kuaidi Dache để tạo ra công ty mới với cái tên Didi Chuxing.",
+    "Để vào được ngân hàng danh tiếng này, cô đã phải vượt qua 18 vòng phỏng vấn, bắt đầu làm việc với vị trí nhân viên phân tích và trở thành một trong những giám đốc trẻ tuổi nhất trong lịch sử của ngân hàng này.",
+    "Mới đây, Apple đã trở thành nhà đầu tư chiến lược quan trọng của Didi sau khi rót vào công ty này nguồn vốn 1 tỷ USD.",
+    "Content: Jean Liu sinh ra trong gia đình danh gia vọng tộc, là con gái của nhà sáng lập Lenovo Liu Chuanzhi và là cháu nội của Liu Gushu - cựu lãnh đạo Ngân hàng Trung Quốc.",
+    "Didi Dache được thành lập từ năm 2012, với tăng trưởng và chiếm khoảng 87% thị phần dịch vụ xe tại Trung Quốc.",
+    "Trong vòng chưa đầy 1 năm rưỡi, cô đã tăng số lượng nhân sự từ 700 người lên tới 5000 người nhờ tăng lượng xe và dịch vụ chia sẻ hành trình.",
+    "Hiện Didi Chuxing cung cấp khoảng 11 triệu chuyến xe mỗi ngày, có khoảng hơn 300 triệu người sử dụng tại hơn 400 thành phố của Trung Quốc.",
+    "” Cũng trong năm 2015, Jean Liu được Fortune bình chọn là một trong 25 nữ doanh nhân có ảnh hưởng nhất tại Trung Quốc đại lục.",
+    "Khi đó Liu hài hước nói: “Bất kỳ công ty nào có tên gọi gắn liền với một loại quả luôn đạt được kỳ tích”.",
+    "Liu chia sẻ: “Tôi nhận được cơ hội này nhờ sự ủng hộ của mọi người, những người đã cổ vũ cho DiDi và cho cá nhân tôi."
+  ],
+  "final_summary": "<extra_id_0> công ty Didi Dache được thành lập từ năm 2012, với tăng trưởng và chiếm khoảng 87% thị phần xe tại Trung Quốc. Đây là một trong những động thái đầu tiên của Jean Liu sau khi trở thành cựu lãnh đạo ngân hàng danh tiếng này. Trong lịch sử, cô đã phải vượt qua 18 vòng phỏng vấn và"
+}

@@ -1,0 +1,19 @@
+{
+  "cluster_id": "Cluster_150",
+  "num_documents": 6,
+  "num_preprocessed_sentences": 72,
+  "num_selected_sentences": 10,
+  "selected_sentences": [
+    "“Chúng tôi rất quan tâm đến chương trình hợp tác sắp tới nhưng cũng rất thận trọng với những bước đi mà chính phủ 2 nước đặt ra” - Chuẩn Đô đốc Colin Kilrain cho biết Theo Reuters, nguồn tin từ Hạm đội Thái Bình Dương Mỹ cho biết Hải quân Mỹ từng đề nghị Quốc hội nước này cho thực hiện nhiều hơn những chuyến thăm của tàu hải quân Mỹ tới Việt Nam.",
+    "Tuy nhiên, ông Kilrain nhấn mạnh, mức độ và tốc độ của mọi cuộc tiếp xúc song phương đều được quyết định bởi chính phủ hai nước.",
+    "\"Chúng tôi sẽ đợi những tín hiệu tích cực từ chính phủ Mỹ và Việt Nam để thực hiện các bước đi tiếp theo\", ông cho biết.",
+    "Content: Trong cuộc phỏng vấn gần đây với Reuters, Chuẩn đô đốc Colin Kilrain, Tư lệnh lực lượng đặc nhiệm Mỹ tại châu Á - Thái Bình Dương, cho biết ông đã gặp chỉ huy lực lượng đặc công Việt Nam bên lề một hội nghị ở Tampa, bang Florida (Mỹ), hôm 25/5.",
+    "Chuẩn đô đốc Mỹ nhấn mạnh rằng khi bắt đầu mối quan hệ quân sự với nước khác, thường thì SEAL hoặc Delta Force sẽ là những lựa chọn tốt nhất.",
+    "VOV đưa tin, trước đó Việt Nam cử lực lượng thực binh Hải quân và đặc công của Quân đội nhân dân Việt Nam tham gia diễn tập trong khuôn khổ hợp tác ADMM+.",
+    "Trong cuộc gặp kéo dài nửa tiếng với chỉ huy lực lượng đặc công Việt Nam ở Florida hôm 26/5 - vài ngày sau khi Washington dỡ bỏ lệnh cấm vận vũ khí sát thương với Việt Nam, ông Kilrain cho biết hai bên đều rất quan tâm đến chương trình hợp tác sắp tới, song cũng thận trong với những bước đi mà chính phủ hai nước đặt ra.",
+    "Tuy nhiên, ông lưu ý hành động gì và như thế nào còn phụ thuộc vào quyết định của chính phủ Mỹ và Việt Nam.",
+    "Title: Đặc nhiệm Mỹ mong muốn hợp tác với đặc công Việt Nam Source: Link: http://vnexpress.",
+    "“Cả hai chúng tôi rất quan tâm đến chương trình hợp tác sắp tới nhưng cũng rất thận trọng với những bước đi mà chính phủ 2 nước đặt ra”, ông Kilrain phát biểu."
+  ],
+  "final_summary": "<extra_id_0> ông Kilrain cho biết ông đã gặp chỉ huy lực lượng đặc công Việt Nam bên lề một hội nghị ở Tampa, bang Florida (Mỹ), hôm 25/5. Theo Reuters, nguồn tin từ Hạm đội Thái Bình Dương Mỹ đã đề nghị Quốc hội nước này cho thực hiện nhiều hơn những chuyến thăm của tàu hải quân Mỹ tới Việt Nam"
+}

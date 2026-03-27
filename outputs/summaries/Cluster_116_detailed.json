@@ -1,0 +1,19 @@
+{
+  "cluster_id": "Cluster_116",
+  "num_documents": 8,
+  "num_preprocessed_sentences": 102,
+  "num_selected_sentences": 10,
+  "selected_sentences": [
+    "Trong tháng 5, chỉ số giá nhóm giao thông tăng cao là do giá xăng dầu trong nước được điều chỉnh tăng vào ngày 20/4/2016 và ngày 5/5/2016 dẫn tới chỉ số giá nhóm nhiên liệu tăng 5,15% so với tháng trước.",
+    "Trong tháng này, chỉ số nhóm thực phẩm cũng tăng 0,38%, chủ yếu ở nhóm hàng các loại thịt như thịt lợn, gà, bò.",
+    "Mặc dù không nằm trong nhóm hàng hóa và dịch vụ tính CPI, nhưng Tổng cục thống kê cũng cho biết, chỉ số giá vàng tháng 5/2016 tăng 1,45% so với tháng 4/2016, còn chỉ số giá USD lại giảm 0,1%.",
+    "Bên cạnh đó, dù không thuộc rổ hàng hóa tính giá tiêu dùng, nhưng theo Tổng cục Thống kê, chỉ số giá vàng tháng 5 cũng tăng 1,45% so tháng trước.",
+    "Theo đó, CPI tháng 5 năm tăng 0,54% so với tháng trước; tính từ đầu năm CPI đã tăng 1,88%.",
+    "Content: Công bố của Tổng cục Thống kê cho thấy chỉ số giá tiêu dùng (CPI) tháng 5/2016 tăng 0,54% so với tháng trước, tăng 2,28% so với cùng kỳ năm trước và tăng 1,88% so với tháng 12 năm trước.",
+    "Ngoài ra, giá dịch vụ bảo hiểm y tế tăng 4,72% do từ ngày 1-5 Nhà nước tăng mức lương cơ sở từ 1.",
+    "Theo cơ quan thống kê, các nguyên nhân dẫn tới CPI tháng 5 tăng là do chỉ số giá nhóm lương thực tăng 0,68%.",
+    "Title: Giá xăng dầu đẩy chỉ số giá tiêu dùng tháng 5 tăng Source: Link: http://plo.",
+    "150 đồng/lít vào các ngày 20-4 và ngày 5-5 dẫn tới chỉ số giá nhóm nhiên liệu tăng 5,15% so với tháng trước, góp phần tăng CPI chung khoảng 0,21%."
+  ],
+  "final_summary": "<extra_id_0> Tổng cục Thống kê cho thấy chỉ số giá nhóm giao thông tăng cao là do giá xăng dầu trong nước giảm 0,1% so với tháng trước. Theo đó, CPI tháng 5 năm từ đầu năm đã được điều chỉnh vào ngày 20/4/2016 và ngày 5/5/2016 dẫn tới CPI của các nhóm hàng hóa và dịch vụ tính CPI. Trong tháng"
+}

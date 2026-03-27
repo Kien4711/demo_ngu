@@ -1,0 +1,19 @@
+{
+  "cluster_id": "Cluster_276",
+  "num_documents": 8,
+  "num_preprocessed_sentences": 211,
+  "num_selected_sentences": 10,
+  "selected_sentences": [
+    "Từ các cuộc trò chuyện với giới phân tích và chuyên gia đầu tư, Forbes cho rằng công ty này chỉ đáng giá 800 triệu USD mặc dù trước đó, giá trị của Theranos được ước tính lên tới 9 tỷ USD.",
+    "Tháng 8 tới đây, Holmes sẽ phải trình bày dữ liệu kinh doanh của Theranos trong cuộc họp hàng năm của AACC - Hiệp hội hóa học lâm sàng Mỹ.",
+    "Những nhà đầu tư vào Theranos nắm cổ phiếu ưu đãi, tức là họ được trả cổ tức trước Holmes - người sở hữu cổ phiếu phổ thông.",
+    "Tuy nhiên, sau đó phía FDA đã không chấp nhận và yêu cầu Theranos ngừng sử dụng công nghệ xét nghiệm của họ và không chấp thuận cho cả những trường hợp sau này.",
+    "Vậy tại sao một công ty tiềm năng được thành lập với kế hoạch mang tới cuộc cách mạng trong lĩnh vực xét nghiệm máu từng được định giá cao bỗng dưng lại bị hạ định giá xuống quá thấp như vậy?",
+    "Chính những bản báo cáo xét nghiệm máu của máy Edison không chính xác này đã buộc Forbes hạ giá trị công ty Theranos đang từ mức 9 tỷ USD năm 2014 xuống còn mốc 800 triệu USD – một con số mà các nhà đầu tư cho rằng “thực tế hơn”.",
+    "Herper giải thích: “Một số nhà đầu tư Theranos sở hữu cổ phiếu ưu đãi, và chắc chắn sẽ được ưu tiên thanh toán trước cô Holmes – người đang nắm giữ 50 % cổ phiếu phổ thông”.",
+    "Forbes cho biết, tài sản của Holmes được đánh giá dựa trên 50% cổ phần của cô tại Theranos, công ty chuyên xét nghiệm máu mà cô sáng lập vào năm 2003 với kế hoạch tạo nên cuộc cách mạng trong lĩnh vực xét nghiệm y học.",
+    "Tự lập ở tuổi 21, Elizabeth Holmes từ hai bàn tay trắng trở thành tỷ phú Mỹ, ý tưởng ban đầu của Theranos là tạo ra thứ khiến các bác sĩ nội khoa thất nghiệp.",
+    "Cô từng công bố giấy phép của Cơ quan Quản lý Dược phẩm và Thực phẩm để chứng minh rằng thiết bị của cô được phép hoạt động."
+  ],
+  "final_summary": "<extra_id_0> Forbes cho rằng công ty này chỉ đáng giá 800 triệu USD. Theo Forbes, Theranos được định giá cao từ mức 9 tỷ USD xuống còn mốc 8 tỉ USD năm 2014, giá trị của Holmes được ước tính lên tới 8 xét nghiệm máu vào máy Edison không chính xác và không được chấp nhận và yêu cầu ngừng sử"
+}

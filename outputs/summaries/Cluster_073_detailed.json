@@ -1,0 +1,19 @@
+{
+  "cluster_id": "Cluster_073",
+  "num_documents": 7,
+  "num_preprocessed_sentences": 83,
+  "num_selected_sentences": 10,
+  "selected_sentences": [
+    "Khi quen chị Cao, ông Phong mạo nhận là Chủ tịch HĐQT Công ty xây dựng 69 Hà Nội, có thể giúp người nhà của chị xin vào học trung cấp cảnh sát với chi phí 400 triệu đồng.",
+    "Tin tưởng, anh Nguyễn Hoàng Quang đã chuyển 230 triệu đồng, số tiền còn lại khi nhập học sẽ giao nốt.",
+    "Content: Ngày 21/5, Công an Hà Nội bắt Huỳnh Quang Phong (55 tuổi, ở quận Hai Bà Trưng) để điều tra hành vi lừa đảo chiếm đoạt tài sản.",
+    "Thấy bạn mình là chị Huế nhờ Phong “chạy” cho người thân vào Trường Công an, anh Quynh đã nhờ Phong giúp một suất vào Trường Trung cấp Cảnh sát vũ trang (trụ sở ở thị trấn Xuân Mai, huyện Chương Mỹ, TP Hà Nội).",
+    "Năm 2011, Phong quen biết chị Hằng, trong khi anh ta là lao động tự do, không có nghề nghiệp nhất định, nhưng đã tự nhận mình là Chủ tịch HĐQT Công ty xây dựng 69 Hà Nội.",
+    "Theo trình báo, năm 2011, Huỳnh Quang Phong quen biết chị Cao Thị Hằng, dù người đàn ông này không có việc làm ổn định nhưng vẫn khoe mình là Chủ tịch HĐQT Công ty xây dựng 69 Hà Nội.",
+    "Khi những người bị hại tìm để hỏi cho ra nhẽ việc “chạy trường”, cũng như muốn đòi lại tiền thì Phong trốn tránh.",
+    "Qua điều tra ban đầu, lực lượng Cảnh sát kinh tế CATP Hà Nội được biết giữa năm 2011, thông qua các mối quan hệ xã hội, Phong quen biết chị Huế.",
+    "Từ đó, Phong rêu rao có nhiều mối quan hệ có khả năng “chạy” được cho người nhà của chị H vào Trường Trung cấp CSND VI với mức giá 400 triệu đồng.",
+    "Huỳnh Quang Phong đã dàn dựng màn kịch \"chạy trường\" vào Trường Trung cấp Cảnh sát Nhân dân VI với giá 400 triệu đồng."
+  ],
+  "final_summary": "<extra_id_0> vẫn khoe mình là Chủ tịch HĐQT Công ty xây dựng 69 Hà Nội. Theo trình báo, năm 2011, Huỳnh Quang Phong (55 tuổi, ở quận Hai Bà Trưng) để điều tra hành vi lừa đảo chiếm đoạt tài ản vào Trường Trung cấp Cảnh sát vũ trang (trụ ở thị trấn Xuân Mai, TP Hà nội"
+}

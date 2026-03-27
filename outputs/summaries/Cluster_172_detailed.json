@@ -1,0 +1,19 @@
+{
+  "cluster_id": "Cluster_172",
+  "num_documents": 6,
+  "num_preprocessed_sentences": 71,
+  "num_selected_sentences": 10,
+  "selected_sentences": [
+    "Đến trưa, Hải lo sợ bị phát hiện nên đem số heroin trên về xưởng gỗ, nơi Hải làm việc, tại quận 9.",
+    "Content: Ngày 30/5, TAND TP.HCM đã tuyên tử hình Nguyễn Thanh Hải (23 tuổi) về tội mua bán trái phép chất ma túy.",
+    "Với tội danh vận chuyển một lượng ma túy lớn, Hải bị tòa sơ thẩm tuyên mức án như trên.",
+    "Content: Theo hồ sơ, Hải thông qua bạn bè quen biết với Phi (không rõ lai lịch) cùng Lê Quốc Bảo (ngụ quận 12).",
+    "Quá trình điều tra, Hải khai nhận khoảng tháng 7/2013, thông qua người bạn, Hải quen với Phi (không rõ lai lịch).",
+    "Ngày 30/3/2014, Hải đến cầu vượt Tân Thới Hiệp, Q.12 theo Phi đi gặp Bảo nhận hơn 1 kg ma túy.",
+    "Khi vận chuyển số ma túy trên, Hải bị Công an phường Trường Thọ bắt quả tang.",
+    "Ngày 30-5, nhận thấy hành vi của Nguyễn Thanh Hải là hết sức nguy hiểm khi bị cáo là đồng phạm giúp sức tích cực cất giấu ma túy cho đối tượng khác, HĐXX sơ thẩm TAND TP Hồ Chí Minh đã tuyên án tử hình bị cáo Hải vì tội “Mua bán trái phép chất ma túy”.",
+    "Lo sợ bị phát hiện, trưa 31-3-2014, khi đang trên đường mang số ma túy trên sang xưởng gỗ nơi Hải đang làm việc để cất giấu thì bị Công an phường Trường Thọ bắt giữ như trên.",
+    "Ngày 30/03/2014, Hải gặp Phi tại khu vực cầu vượt Tân Thới Hiệp, quận 12."
+  ],
+  "final_summary": "<extra_id_0> Nguyễn Thanh Hải (23 tuổi) bị TAND TP Hồ Chí Minh tuyên án tử hình bị cáo Hải vì tội “Mua bán trái phép chất ma túy lớn”. Ngày 30/5, Hải đến cầu Tân Thới Hiệp, Q12 theo Phi đi gặp Bảo (ngụ quận 12) để cất giấu heroin trên sang xưởng gỗ nơi Hải làm việc tại"
+}

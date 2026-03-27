@@ -1,0 +1,19 @@
+{
+  "cluster_id": "Cluster_084",
+  "num_documents": 9,
+  "num_preprocessed_sentences": 92,
+  "num_selected_sentences": 10,
+  "selected_sentences": [
+    "Hiện công an TP Hòa Bình cho biết đã hoàn tất các thủ tục khám nghiệm hiện trường, khám nghiệm thi thể, nạn nhân không bị tác động của ngoại lực, mà chết do sốc ma túy.",
+    "Content: Vụ việc được người dân phát hiện vào khoảng 5h ngày 23/5, tại khu vực cầu Cứng, tổ 26, phường Phương Lâm, Thành Phố Hòa Bình, tỉnh Hòa Bình.",
+    "Một số người dân phát hiện ra vụ việc cho biết, khi đó họ đi tập thể dục buổi sáng bàng hoàng phát hiện một thi thể nam thanh niên dính nhiều máu, đã tử vong nên đã báo cơ quan chức năng.",
+    "Có mặt tại hiện trường, lực lượng Công an TP Hòa Bình đã tiến hành phong tỏa hiện trường, tiến hành khám nghiệm tử thi để điều tra nguyên nhân vụ việc.",
+    "Theo vị công an này, nạn nhân chết trong tư thể nằm ngửa, trên mặt bê bết máu, tập trung nhiều ở phần mồm và tai.",
+    "Vụ việc đang được Công an TP Hòa Bình tiếp tục điều tra, làm rõ.",
+    "Ngay sau khi nhận được tin báo, cơ quan công an thành phố Hòa Bình đã có mặt, phong tỏa hiện trường, tiến hành công tác khám nghiệm tử thi, điều tra nguyên nhân vụ việc.",
+    "Hiện cơ quan Công an đã tiến hành giám định pháp y và đưa thi thể nạn nhân về nhà xác Bệnh viện Đa khoa tỉnh Hòa Bình để làm các thủ tục cần thiết.",
+    "Cơ quan công an thành phố Hòa Bình đã có mặt để tiến hành công tác khám nghiệm tử thi và phong tỏa hiện trường.",
+    "Tại hiện trường nạn nhân không mang theo giấy tờ tùy thân, nên tạm thời danh tính nạn nhân chưa được xác định."
+  ],
+  "final_summary": "<extra_id_0> công an TP Hòa Bình đã có mặt, phong tỏa hiện trường, tiến hành khám nghiệm tử thi để điều tra nguyên nhân vụ việc. Theo đó, nạn nhân chết trong tư thể nằm ngửa, tập trung nhiều máu và đã được giám định pháp và đưa thi thể về nhà. Theo ông Công an, ngày 23/5, Công"
+}

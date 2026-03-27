@@ -1,0 +1,19 @@
+{
+  "cluster_id": "Cluster_098",
+  "num_documents": 5,
+  "num_preprocessed_sentences": 80,
+  "num_selected_sentences": 10,
+  "selected_sentences": [
+    "Chiếc C17 vừa đáp xuống sân bay Đà Nẵng hôm qua chở các thiết bị, xe phục vụ đoàn, xe an ninh, hộ tống, y tế và các nhu yếu phẩm.",
+    "Title: Hai máy bay dự phòng của ông Obama xuất hiện ở Đà Nẵng Source: Link: http://petrotimes.",
+    "Máy bay C32 thường được sử dụng chở Phó Tổng thống Mỹ, khi đó tên gọi của nó là Air Force Two.",
+    "Chiếc C32 đang đậu ở sân bay Đà Nẵng được bảo vệ nghiêm ngặt bởi các nhân viên an ninh.",
+    "Hai chiếc máy bay dự phòng cho chuyến đi của Tổng thống Mỹ Obama hạ cánh xuống sân bay Đà Nẵng được đỗ cạnh khu vực đang xây dựng của nhà ga mới.",
+    "Content: Nguồn tin của chúng tôi tại Đà Nẵng cho biết để phục vụ cho chuyến công du của Tổng thống Mỹ Obama, đoàn hộ tống của Nhà Trắng đã bố trí dự phòng hai máy bay C17 và C32 tại sân bay quốc tế Đà Nẵng để phục vụ chuyến thăm của ông Obama tại Việt Nam khi cần thiết.",
+    "Ngoài sân bay Nội Bài và Tân Sơn Nhất, một số sân bay khác trong đó có Đà Nẵng được dùng dự phòng.",
+    "Trong khi đó chiếc C32 là máy bay vận tải đa năng chế tạo trên nền tảng Boeing 757-200.",
+    "Chiếc máy bay này chủ yếu được sử dụng để chở những nhân vật quan trọng của Hoa Kỳ tới các địa điểm trên khắp thế giới.",
+    "Theo nguyên tắc, bất cứ chiếc máy nào chở Tổng thống Mỹ đều gọi là Air Force One."
+  ],
+  "final_summary": "<extra_id_0> đã bố trí dự phòng hai máy bay C17 và C32 tại sân bay quốc tế Đà Nẵng để phục vụ chuyến công du của Tổng thống Mỹ Obama xuất hiện ở đà nẵng. Trong khi đó chiếc C17 đang đậu ở khu vực đang xây dựng nhà ga mới. Chiếc Boeing 757-200 được đỗ cạnh khu vùng đang cần thiết"
+}

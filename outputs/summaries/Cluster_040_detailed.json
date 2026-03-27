@@ -1,0 +1,19 @@
+{
+  "cluster_id": "Cluster_040",
+  "num_documents": 8,
+  "num_preprocessed_sentences": 101,
+  "num_selected_sentences": 10,
+  "selected_sentences": [
+    "Trước đó, chiều 20/4, 7 nữ sinh lớp 7 trường THCS Nguyễn Du (xã Cam Phước Đông, TP Cam Ranh, tỉnh Khánh Hòa) tới bờ đê hồ nước Tả Rục, cách trường khoảng 8 km để chơi.",
+    "Khi nghe các nạn nhân vừa được cứu cho biết còn hai bạn nữa dưới hồ, mặc dù đã kiệt sức, Tý và Lâm tiếp tục lao xuống lặn tìm, nhưng hai nữ sinh đã tử vong.",
+    "Content: Thông tin trên Thanh niên cho biết, sáng 20/5, Tỉnh đoàn Khánh Hòa tổ chức lễ trao tặng huy hiệu “Tuổi trẻ dũng cảm” của Trung ương Đoàn cho hai em Bo Tý (14 tuổi) và Cao Lâm (13 tuổi, cùng quê huyện Khánh Sơn, Khánh Hòa).",
+    "Sau khi biết được hoàn cảnh khó khăn của 2 em nhỏ dũng cảm cứu bạn, nhiều đơn vị và các nhà hảo tâm đã quyên góp hơn 100 triệu đồng để dành tặng cho 2 thiếu niên dũng cảm này.",
+    "Tại buổi lễ, anh Nguyễn Văn Nhuận - bí thư Tỉnh đoàn Khánh Hòa cho biết, hành động dũng cảm cứu người của Bo Tý và Cao Lâm cần được nhân rộng trong giới trẻ toàn tỉnh.",
+    "Trong phần giao lưu, hai cậu bé người dân tộc thiểu số lần đầu tiên đến thành phố và ngồi trước đông người rất bẽn lẽn, rất khó khăn khi kể lại câu chuyện.",
+    "Content: Trước đó, chiều 20-4, trong lúc Tý và Lâm đang chăn bò thuê ở dưới chân đập hồ thủy lợi Tà Rục (xã Cam Phước Tây, huyện Cam Lâm, tỉnh Khánh Hòa) thì 7 nữ sinh Trường THCS Nguyễn Du (xã Cam Phước Đông, TP Cam Ranh) trượt chân rơi xuống lòng hồ Tà Rục.",
+    "Các nạn nhân được cứu dần hồi tỉnh, khẳng định còn 3 bạn mất tích.",
+    "Theo TTXVN, do hoàn cảnh gia đình của hai em Tý và Lâm rất khó khăn nên Quỹ Tấm lòng vàng, Báo Lao động đã vận động các tổ chức, cá nhân hỗ trợ cho mỗi em 55 triệu đồng.",
+    "Chia sẻ về hành động của mình, Tý và Lâm nói: \"Tụi em thấy người bị nạn thì cứu thôi, không nghĩ gì hết."
+  ],
+  "final_summary": "<extra_id_0> Nguyễn Văn Nhuận - bí thư Tỉnh đoàn Khánh Hòa cho biết, tại buổi lễ, các nhà hảo tâm đã quyên góp hơn 100 triệu đồng để dành tặng huy hiệu “Tuổi trẻ dũng cảm” của Trung ương Đoàn đã tổ chức giao lưu với 2 em nhỏ lớp 7 trường THCS Nguyễn Du (xã Cam Phước Đông, TP"
+}

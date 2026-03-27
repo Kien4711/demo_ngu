@@ -1,0 +1,19 @@
+{
+  "cluster_id": "Cluster_112",
+  "num_documents": 5,
+  "num_preprocessed_sentences": 126,
+  "num_selected_sentences": 10,
+  "selected_sentences": [
+    "Trong trường hợp này, tôi nghĩ cần có chính sách hỗ trợ doanh nghiệp của Thành phố thì mục đích cao cả của Hà Nội mới thực thi hiệu quả”- ông Thành nhấn mạnh.",
+    "Do vậy, ai về đây sống trước được sắp xếp trước, nếu hết chỗ đều phải chờ lần lượt và được Ban quản trị vào sổ để khi có chỗ sẽ bố trí.",
+    "Content: Sau khi Thành ủy Hà Nội họp và nghe các báo cáo, đề xuất của các sở, ngành, cơ quan về nhiệm vụ trọng tâm của UBND Tp.Hà Nội thời gian tới, Thành ủy đã có chỉ đạo chung các nhiệm vụ.",
+    "Sở phải có động thái để thông báo cho các chủ đầu tư biết có chủ trương chung như thế để họ có thể tự đưa ra giải pháp cho công trình, dự án của mình.",
+    "Đặc biệt, nơi nào xuất hiện trung tâm thương mại, siêu thị, dịch vụ,… lập tức xảy ra ùn tắc giao thông.",
+    "Sau đó, chúng tôi cũng đã báo cáo và UBND TP đã có văn bản chỉ đạo, giao Sở QH-KT chủ trì họp liên ngành để bàn phương án cụ thể hóa chỉ đạo của Thành ủy.",
+    "Với tốc độ đô thị hóa, gia tăng dân số, phương tiện giao thông tại Hà Nội, nhất là ở khu vực nội thành mạnh như hiện nay, nếu không sớm thực hiện chủ trương này thì nguy cơ ùn tắc là không thể tránh khỏi, thậm chí đường phố không còn lối đi.",
+    "Với những chủ trương mới, chúng tôi nghĩ sự phản biện của dư luận xã hội là đương nhiên.",
+    "Để giải quyết vấn đề này, Nhà nước không thể đủ vốn đầu tư nên chủ trương của thành phố là tất cả các nhà đầu tư cùng tham gia vào việc này.",
+    "Nếu là các nhà đầu tư nộp hồ sơ xây dựng nhà cao tầng, chúng tôi tiếp nhận bình thường, đồng thời hướng dẫn, khuyến khích họ nên làm 3 tầng hầm."
+  ],
+  "final_summary": "<extra_id_0> Thành ủy đã có văn bản chỉ đạo chung các nhiệm vụ trọng tâm của UBND Tp Hà Nội. Theo đó, UBND TP đã báo cáo và nghe các đề xuất và đề nghị các chủ đầu tư và Ban quản lý giao thông để bàn thông báo các doanh nghiệp trong các dự án trong thời gian tới để xác định các"
+}

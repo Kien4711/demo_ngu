@@ -1,0 +1,19 @@
+{
+  "cluster_id": "Cluster_111",
+  "num_documents": 7,
+  "num_preprocessed_sentences": 96,
+  "num_selected_sentences": 10,
+  "selected_sentences": [
+    "Sau khi nhận vàng từ đối tượng Đặng Xuân Hoa Diễm, chủ tiệm vàng tiến hành thử thì phát hiện vàng giả và báo ngay công an bắt giữ các đối tượng này.",
+    "Được biết, 3 đối tượng trên đều không có nghề nghiệp, đi lang thang nhiều nơi để lừa đảo.",
+    "Theo kết quả điều tra ban đầu, từ ngày 9-4 đến ngày 11-5, các đối tượng trên đã cùng với Phan Văn Hoàn (31 tuổi, ngụ thôn 3, xã Biển Hồ, TP Pleiku) thực hiện 8 vụ lừa đảo bằng thủ đoạn bán vàng giả cho các tiệm vàng trên địa bàn tỉnh Quảng Nam, để chiếm đoạt tài sản.",
+    "(thị trấn Tiên Kỳ, huyện Tiên Phước) cũng có một đối tượng nữ mang 1 lượng vàng giả đến bán với giá 30 triệu đồng.",
+    "Bọn chúng gồm Đặng Xuân Hoa Diễm (31 tuổi, ngụ thôn 1, xã Tân Sơn, TP Pleiku, tỉnh Gia Lai) và Phạm Ngọc Tuấn (22 tuổi, thôn Mỹ Thạch 3, thị trấn Chư Sê, huyện Chư Sê, tỉnh Gia Lai) - tin tức đăng tải trên báo Công an nhân dân.",
+    "Sau khi thực hiện trót lọt nhiều vụ lừa đảo, đến ngày 11/5, các đối tượng này tiếp tục đến tiệm vàng N.Tr.",
+    "Tuy nhiên, sau khi kiểm tra và phát hiện vàng giả, chủ tiệm đã nhanh chóng báo cho cơ quan công an đến bắt giữ.",
+    "Content: Công an tỉnh Quảng Nam vừa tạm giữ hai nghi can bán vàng giả gồm Đặng Xuân Hoa Diễm (31 tuổi) và Phạm Ngọc Tuấn (22 tuổi).",
+    "Thời gian qua, nhiều chủ tiệm vàng ở các huyện Núi Thành, Tiên Phước, Bắc Trà My… bị một số đối tượng mang vàng giả đến bán trót lọt.",
+    "Đến ngày 21/4, chủ tiệm dùng hóa chất để kiểm tra sợi dây chuyền này thì phát hiện dây chuyền bằng bạc, được mạ vàng bên ngoài."
+  ],
+  "final_summary": "<extra_id_0> biết, từ ngày 9-4 đến ngày 11-5, các đối tượng trên đã trót lọt nhiều vụ lừa đảo bằng thủ đoạt tài ản. Trong đó, Phan Văn Hoàn (31 tuổi, ngụ thôn 1, xã Tân Hồ, TP Pleiku) và Phạm Ngọc Tuấn (22 tuổí, thôn 3, thị trấn Tiên Kỳ, huyện Tiên Phước,"
+}

@@ -1,0 +1,19 @@
+{
+  "cluster_id": "Cluster_190",
+  "num_documents": 9,
+  "num_preprocessed_sentences": 86,
+  "num_selected_sentences": 10,
+  "selected_sentences": [
+    "Vào thời điểm trên, chiếc ô tô 7 chỗ hiệu Toyota Fortuner mang BKS 30P - 2153 đang lưu thông theo hướng Đại Cồ Việt - Xã Đàn, đoạn ngang qua số nhà 176 Xã Đàn, đã bất ngờ mất lái, tông vào sau 1 xe máy đang chạy cùng chiều.",
+    "Theo kết quả điều tra ban đầu, nguyên nhân vụ tai nạn được xác định do chiếc ôtô đang lưu thông từ đường Đại Cồ Việt về hướng ngã tư Ô Chợ Dừa, khi đến nút giao thông Xã Đàn thì xe bị nổ lốp, mất lái rồi tông vào 9 xe máy trên đường.",
+    "Có tất cả 9 xe máy bị chiếc ôtô này mất lái tông vào, bốn người phụ nữ bị thương nhẹ được đưa vào bệnh viện sơ cứu.",
+    "Content: Đội CSGT số 3 (Phòng CSGT Hà Nội - CA thành phố Hà Nội) cho biết, chiếc xe ô tô 7 chỗ mang BKS 30P–2153 đang lưu thông trên đường Xã Đàn thì bất ngờ mất lái, đâm liên tiếp 8 xe máy đang lưu thông trên đường.",
+    "Ngay sau khi sự việc xảy ra, lực lượng CSGT số 3 đã có mặt tại hiện trường đưa người bị nạn đi cấp cứu và phân làn giao thông.",
+    "Theo lãnh đạo Đội CSGT số 3 (Phòng CSGT - Công an TP Hà Nội) cho hay, chiếc xe ô tô bảy chỗ đã đâm vào tám chiếc xe máy trên đường, trong số này có tới bốn chiếc bị hư hỏng nặng.",
+    "Content: Cụ thể, vào khoảng thời gian trên, chiếc xe ô tô 7 chỗ nhãn hiệu Fortuner mang BKS 30P-2153 đang lưu thông theo hướng Đại Cồ Việt – Xã Đàn, khi đến ngã 4 Xã Đàn – Phạm Ngọc Thạch thì bất ngờ đâm vào 9 chiếc xe máy đang dừng đèn đỏ phía trước.",
+    "Title: Ôtô nổ lốp tông 9 xe máy, 4 người bị thương Source: Link: http://www.",
+    "Content: Vào khoảng 17h30 ngày 31/5, tại đối diện số nhà 184 phố Xã Đàn, quận Đống Đa (Hà Nội) xảy ra vụ đâm xe liên hoàn giữa xe ô tô và 9 xe máy, khiến các xe máy bị hư hỏng nặng, nhiều người bị thương.",
+    "Theo người dân chứng kiến, vào thời điểm trên, chiếc xe ô tô 7 chỗ đang lưu thông trên đường Xã Đàn thì bất ngờ mất lái rồi đâm liên tiếp vào hàng loạt xe máy khác, khiến nhiều người bị thương."
+  ],
+  "final_summary": "<extra_id_0> lãnh đạo Đội CSGT số 3 cho biết, chiếc xe ô tô 7 chỗ mang BKS 30P–2153 đang lưu thông trên đường Đại Cồ Việt về hướng ngã tư Ô Chợ Dừa, đã bất ngờ mất lái tông vào 9 xe máy đang chạy và đang giao thông từ đường Xã Đàn, đoạn ngang qua nhà 176 Xã đàn. Theo kết quả"
+}

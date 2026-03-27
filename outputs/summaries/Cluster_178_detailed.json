@@ -1,0 +1,19 @@
+{
+  "cluster_id": "Cluster_178",
+  "num_documents": 6,
+  "num_preprocessed_sentences": 92,
+  "num_selected_sentences": 10,
+  "selected_sentences": [
+    "Vào thứ Năm tới, Messi sẽ có thời gian tự bào chữa để giúp bản thân tránh khỏi lời buộc tội của các công tố viên.",
+    "Các luật sư của Messi lập luận rằng ngôi sao bóng đá \"không bao giờ dành một phút nào trong đời để đọc, nghiên cứu hoặc phân tích\" các hợp đồng.",
+    "Cũng theo tờ báo này, mới đây Messi vẫn giữ nguyên lời khai của mình trước tòa.",
+    "Content: Hôm nay (31/5), siêu sao Lionel Messi sẽ có mặt tại tòa án ở Barcelona để tham dự phiên tòa cáo buộc anh và cha của mình, ông Jorge Messi trốn thuế số tiền lên tới 4,1 triệu euro diễn ra từ năm 2007 đến 2009.",
+    "Đó là nguyên văn những gì mà tờ El Periodico tiết lộ với công chúng, về buổi điều trần của Messi vào năm 2013.",
+    "Vào tháng 9/2015, Messi đáng lẽ đã tránh được việc phải ra hầu tòa khi cha anh là Jorge Messi đứng ra nhận trách nhiệm chính cho vụ trốn thuế.",
+    "Khi được thẩm phán hỏi tại sao lại dễ dàng kí vào những bản hợp đồng như vậy mà không hề đọc, Messi giải thích rất đơn giản: “Đó là cách làm việc của tôi”.",
+    "Tuy nhiên, dù bị xác định là có tội hay không, vụ việc liên quan đến thuế của Messi vẫn là lời cảnh tỉnh cho chính anh và các ngôi sao khác.",
+    "Messi tin tưởng vào ông bố Jorge Horacio đến nỗi không thèm đọc bất cứ điều khoản hợp đồng nào, dù có lẽ anh cũng phải hiểu nguyên tắc cơ bản của mọi chữ kí, đó là \"bút sa gà chết\".",
+    "Ông ấy nói gì thì tôi sẽ làm thế\", Messi chia sẻ khi nói với tờ El Periodico của xứ Catalan."
+  ],
+  "final_summary": "<extra_id_0> tờ El Periodico tiết lộ với công chúng về vụ việc Messi trốn thuế từ năm 2007 đến 2009. Đó là nguyên văn những gợi ý của Messi và các ngôi sao bóng đá. Messi sẽ có thời gian tự bào chữa để giúp bản thân tránh khỏi lời cảnh tỉnh khi cha anh là Jorge Messi đứng nhận trách nhiệm c"
+}

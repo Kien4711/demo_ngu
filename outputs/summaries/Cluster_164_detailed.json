@@ -1,0 +1,19 @@
+{
+  "cluster_id": "Cluster_164",
+  "num_documents": 5,
+  "num_preprocessed_sentences": 62,
+  "num_selected_sentences": 10,
+  "selected_sentences": [
+    "Content: Latam, hãng hàng không lớn nhất khu vực Mỹ Latin, tuyên bố tạm dừng các chuyến bay tới Venezuela do tình hình kinh tế ngày càng trở nên tồi tệ ở nước này, BBC đưa tin.",
+    "Chính phủ Venezuela cho biết sẽ sử dụng dự trữ ngoại hối để trả cho những mặt hàng cần thiết như thuốc men và máy móc phục vụ sản xuất công nghiệp.",
+    "Nền kinh tế Venezuela đang đối mặt với nhiều khó khăn trong bối cảnh giá dầu giảm và mức lạm phát lớn.",
+    "Dù ngừng vô thời hạn các chuyến bay, Lufthansa vẫn chưa có kế hoạch đóng cửa văn phòng tại thủ đô Caracas.",
+    "Một số hãng hàng không ở Venezuela hiện đã bắt đầu yêu cầu hành khách phải trả tiền vé bằng USD.",
+    "Cuộc khủng hoảng kinh tế đã làm thiếu hụt thực phẩm, thuốc men, khiến hàng loạt người lao động thất nghiệp.",
+    "Mới đây, hãng sản xuất nước ngọt Coca-Cola tuyên bố ngừng sản xuất ở Venezuela do thiếu đường.",
+    "Trước đó, Hãng hàng không Lufthansa ngày 29/5 thông báo sẽ ngừng các chuyến bay từ Đức tới thủ đô Caracas của Venezuela do cuộc khủng hoảng hiện nay ở quốc gia khu vực Nam Mỹ này.",
+    "Title: Thêm 1 hãng hàng không ngừng bay tới Venezuela do khủng hoảng kinh tế Source: Link: http://vtv.",
+    "Trong tuyên bố ra ngày 30/5, Latam nói hãng sẽ tạm dừng các chuyến bay tới sân bay quốc tế ở Caracas “trong một khoảng thời gian không xác định”."
+  ],
+  "final_summary": "<extra_id_0> hãng hàng không lớn nhất khu vực Mỹ Latin, tuyên bố tạm các chuyến bay tới Venezuela do khủng hoảng kinh tế ngày càng trở nên tồi tệ ở quốc gia này. Trong đó, Chính phủ Venezuela cho biết đã bắt đầu hành khách phải trả tiền vé từ Đức đến thủ đô Caracas do thiếu đường và mức lạm phát"
+}

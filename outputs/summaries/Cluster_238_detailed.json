@@ -1,0 +1,19 @@
+{
+  "cluster_id": "Cluster_238",
+  "num_documents": 5,
+  "num_preprocessed_sentences": 55,
+  "num_selected_sentences": 10,
+  "selected_sentences": [
+    "Tuyên bố của ông Macierewicz đến sau khi Tổng thống Nga Vladimir Putin vừa khẳng định vào tuần trước rằng, Romania và Ba Lan sẽ nằm trong tầm ngắm của tên lửa Nga vì đã đồng ý cho Mỹ xây dựng cơ sở phòng thủ tên lửa tại đây.",
+    "\"Xét dưới góc độ quân sự, vấn đề của toàn bộ thời gian này là chúng tôi được đảm bảo 100% - trong trường hợp xảy ra cuộc xâm lược, Liên minh dễ mất địa bàn tấn công và sẽ buộc phải giành giật lại sau đó.",
+    "Content: Theo trang tin tức quân sự Defense News, Ba Lan sẽ đề nghị NATO triển khai lực lượng cỡ một tiểu đoàn đến nước này trong hội nghị thượng đỉnh sắp diễn ra vào tháng tới.",
+    "Trước đó, Bộ trưởng Quốc phòng Mỹ Ashton Carter cho biết NATO đang xem xét khả năng thiết lập 4 tiểu đoàn thường trực ở các nước vùng Baltic và Ba Lan.",
+    "Bộ trưởng Quốc phòng Ba Lan hôm qua đã kịch bản chỉ cần dùng 1 tiểu đoàn để “cầm chân” Nga nếu xảy ra một cuộc tấn công.",
+    "Vào tháng 5, khối quân sự này cũng vừa chính thức đưa khu phòng thủ tên lửa ở Romania vào hoạt động và khởi công xây dựng một căn cứ tương tự tại Ba Lan.",
+    "Tuy nhiên, theo ông mục đích chính của tiểu đoàn NATO không phải là giành chiến thắng trước đối phương mà là trì hoãn làm chậm đà tấn công.",
+    "Tuy nhiên, theo ông mục đích chính của tiểu đoàn này không phải là giành chiến thắng mà làm chậm đà tấn công, tạo điều kiện cho NATO có đủ thời gian để chuẩn bị phản công.",
+    "NATO dự kiến sẽ đóng 4 tiểu đoàn ở khu vực này, gồm Ba Lan Lithuania, Estonia, và Latvia.",
+    "Bộ trưởng Macherevich hiểu rằng trong trường hợp xâm nhập, Nga sẽ có ưu thế về cơ số vượt trội mà các đơn vị đồng minh sẽ không thể đương đầu nổi."
+  ],
+  "final_summary": "<extra_id_0> ông Macierewicz cho biết NATO đang xem xét khả năng thiết lập 4 tiểu đoàn thường trực ở Ba Lan vào tháng tới. Theo ông Carter, tổng thống Nga Vladimir Putin vừa khẳng định rằng các nước vùng Baltic và Ba Lan đang nằm trong tầm ngắm tên lửa Nga trong hội nghị thượng đỉnh diễn ra tại Ba Lan."
+}

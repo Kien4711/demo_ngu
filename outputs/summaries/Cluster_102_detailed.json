@@ -1,0 +1,19 @@
+{
+  "cluster_id": "Cluster_102",
+  "num_documents": 5,
+  "num_preprocessed_sentences": 72,
+  "num_selected_sentences": 10,
+  "selected_sentences": [
+    "Mỹ dự kiến cung cấp cho Việt Nam 18 tàu tuần tra Metal Shark, đồng thời hỗ trợ công tác huấn luyện và trang thiết bị thực thi pháp luật trên biển cho lực lượng Cảnh sát Biển Việt Nam.",
+    "\"Mỹ sẽ giúp chính phủ Việt Nam xây dựng năng lực an ninh hàng hải bằng cách cung cấp 45,7 triệu USD từ tài khoá năm 2014, thông qua chương trình Tài chính Quân sự Nước ngoài của Bộ Ngoại giao, cùng các chương trình xây dựng năng lực thực thi pháp luật khác\", thông cáo viết.",
+    "Loại tàu này có thể dùng cho mục đích tuần tra bảo vệ cảng, sông nước, chữa cháy, bảo vệ bờ biển, thực thi pháp luật trên biển.",
+    "Thông cáo nhấn mạnh, hải quân hai nước đang hợp tác chặt chẽ hơn để đảm bảo an ninh và an toàn hàng hải.",
+    "Mỹ cũng đang củng cố mối hợp tác về an ninh với Việt Nam, trong đó có việc giúp chính phủ Việt Nam xây dựng năng lực an ninh hàng hải bằng cách cung cấp 45,7 triệu USD kể từ tài khóa 2014 cùng các chương trình xây dựng năng lực thực thi pháp luật khác.",
+    "Content: Thông cáo của Nhà Trắng ngày 23/5 cho biết đã mở rộng hợp tác trong lĩnh vực viện trợ nhân đạo và giảm nhẹ thiên tai, cùng hoạt động huấn luyện chung và đang củng cố hợp tác an ninh với Việt Nam.",
+    "“Chúng tôi có hợp đồng đóng 30 tàu tuần tra loại 45 feet”, ông Chris Allard, chủ tịch Metal Shark khi thăm cơ sở ở Franklin, cho hay.",
+    "Mỹ vừa quyết định dỡ bỏ hoàn toàn cấm vận vũ khí với VN hôm qua, khi Tổng thống Obama đang ở thăm Hà Nội.",
+    "Loại tàu này được thiết kế theo phương án người dùng có thể điều chỉnh được các khoang tàu đáp ứng yêu cầu sử dụng.",
+    "Tàu Metal Shark này có chiều dài 45 feet (13,7m), chiều ngang 15 feet (4,6m)."
+  ],
+  "final_summary": "<extra_id_0> sẽ giúp chính phủ Việt Nam xây dựng năng lực an ninh hàng hải bằng cách cung cấp 45,7 triệu USD kể từ tài khoá 2014, thông qua chương trình Tài chính Quân sự Nước ngoài. Trong đó có việc hỗ trợ công tác huấn luyện chung và đang hợp tác chặt chẽ hơn để đảm bảo an"
+}

@@ -1,0 +1,19 @@
+{
+  "cluster_id": "Cluster_028",
+  "num_documents": 5,
+  "num_preprocessed_sentences": 71,
+  "num_selected_sentences": 10,
+  "selected_sentences": [
+    "Hồi tháng 4 năm nay, công ty sản xuất thực phẩm và đồ uống lớn nhất của Venezuela - Polar đã thông báo dừng sản xuất bia với lý do thiếu lúa mạch.",
+    "Tuy nhiên, hãng sẽ tiếp tục sản xuất các đồ uống không đường như Coca-Cola dành cho người ăn kiêng.",
+    "Không chỉ đối với mặt hàng nước giải khát đóng chai, nhiều doanh nghiệp khác ở Venezuela đã phải ngừng sản xuất do thiếu nguyên liệu.",
+    "Tuần trước, ông Maduro dọa sẽ tịch thu tài sản của các nhà máy nào tại nước này hiện không hoạt động và bỏ tù chủ sở hữu của các nhà máy đó.",
+    "Content: Coca-Cola cho biết, 90% hoạt động sản xuất của hãng đòi hỏi phải có đường làm nguyên liệu đầu vào.",
+    "Thông báo được đưa ra chỉ hai ngày sau khi giá dầu của Venezuela giảm xuống còn 24 USD/thùng, mức thấp nhất trong 12 năm qua.",
+    "Title: Coca-Cola tại Venezuela ngừng sản xuất do thiếu đường Source: Viet Times Link: http://viettimes.",
+    "Sản lượng mía của Venezuela đã sụt giảm mạnh do chính sách kiểm soát giá, chi phí sản xuất tăng cao cũng như tình trạng khan hiếm phân bón.",
+    "Do đó, tình trạng thiếu đường và nhiều loại nguyên liệu khác đang khiến hoạt động của Coca-Cola tại Venezuela ngưng lại.",
+    "Cụ thể, hồi tháng 4, Polar - nhà sản xuất thực phẩm và đồ uống lớn nhất của Venezuela đã không thể tiếp tục sản xuất bia do thiếu lúa mạch."
+  ],
+  "final_summary": "<extra_id_0> Coca-Cola tại Venezuela ngừng sản xuất do thiếu đường và nhiều loại nguyên liệu khác đầu vào. Trong khi đó, nhiều doanh nghiệp khác ở Venezuela đã phải ngưng lại hoạt động trong tình trạng khan hiếm phân bón, chi phí tăng cao cũng như các nhà máy khác sẽ bỏ tù chủ sở hữu của hãng"
+}

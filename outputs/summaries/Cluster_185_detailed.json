@@ -1,0 +1,19 @@
+{
+  "cluster_id": "Cluster_185",
+  "num_documents": 6,
+  "num_preprocessed_sentences": 89,
+  "num_selected_sentences": 10,
+  "selected_sentences": [
+    "Content: Theo tin tức từ báo VnExpress, một thiếu niên Trung Quốc bị bắt vì đi lậu máy bay sang Dubai, Các tiểu vương quốc Arab Thống nhất, vì nghe nói có thể kiếm bộn tiền chỉ bằng việc ăn xin tại đây.",
+    "Cậu nói rẳng cảm thấy rất thoải mái khi ở trong đó mặc dù không có ghế ngồi, không dây bảo hiểm, áp suất thấp và không được ăn uống gì trong suốt gần 9 tiếng đồng hồ.",
+    "Người này cho biết, ông đã từng tiếp xúc với nhiều người lén nhập cảnh vào Dubai, tuy nhiên ít tuổi như Tiểu Dư thì đây là lần đầu tiên.",
+    "Cảnh sát Dubai xác nhận, chỉ trong quý I năm 2016, họ đã bắt giữ tổng cộng 59 người nước ngoài làm ăn xin.",
+    "Tuy nhiên, đời không như là mơ, Tiểu Dư nhanh chóng bị bắt giữ ngay khi máy bay hạ cánh chưa được bao lâu.",
+    "Content: Hãng hàng không Emirates hôm qua 31/5 cho biết đã phát hiện một chàng trai người Trung Quốc trốn trong khoang hàng của chuyến bay EK303 từ Thượng Hải tới Dubai hôm thứ sáu tuần trước.",
+    "Đây là vấn đề liên quan tới cảnh sát nên hiện tại chúng tôi không thể bình luận gì thêm” – trích thông báo của Emirates.",
+    "Trong quá trình thẩm vấn, chàng trai hồn nhiên chia sẻ, nguyên nhân khiến cậu ta sống chết cũng phải sang Dubai là vì cách đây không lâu từng được xem tin tức về mức thu nhập khổng lồ lên tới 470.",
+    "Hiện Xu đã được bàn giao cho cảnh sát Dubai để xử lý, trong khi nhân viên lãnh sự quán Trung Quốc tại Dubai đã tới sân bay để tìm hiểu thêm về vụ việc.",
+    "Chính quyền Dubai đang tiến hành chiến dịch kéo dài một năm trừ bỏ nạn ăn xin trên đường phố, Theo Gulf News, nhà chức trách Dubai đã bắt 59 người ăn xin trong quý I/2016 trong chiến dịch phối hợp với cảnh sát."
+  ],
+  "final_summary": "<extra_id_0> bị bắt giữ vì đi lậu máy bay sang Dubai, Các tiểuương quốc Arab Thống nhất vì nghe nói có thể kiếm bộn tiền chỉ bằng việc ăn xin tại đây. Theo tin tức từ báo VnExpress, một thiếu niên Trung Quốc bị phát hiện trong khoang hàng của chuyến bay EK303 tới Dubai hôm thứ sáu tuần trước, cảnh"
+}

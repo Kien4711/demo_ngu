@@ -1,0 +1,19 @@
+{
+  "cluster_id": "Cluster_125",
+  "num_documents": 5,
+  "num_preprocessed_sentences": 125,
+  "num_selected_sentences": 10,
+  "selected_sentences": [
+    "Thậm chí, bà mẹ này còn cho biết cô cứ nghĩ đến những cái bọt sữa tắm suốt cả ngày.",
+    "Cô cố giấu mọi người thói quen ăn uống kỳ lạ này nhưng một buổi tối nọ đã bị hôn phu Mark Smith, 34 tuổi, bắt gặp.",
+    "Cô Zoe Eastman, 33 tuổi, sống ở Liverpool, Anh chia sẻ: “trong thời kỳ mang thai, lúc đầu, tôi chỉ muốn tắm với những mùi hương nhẹ nhàng.",
+    "Content: Trong thời kỳ mang thai bé Indie, cô Zoe Eastman đã dành hàng tiếng đồng hồ nằm trong bồn tắm và thậm chí chăm chỉ tắm ngày 3 lần chỉ để ăn cho hết những đám bọt xà phòng tắm cuối cùng trong bồn.",
+    "Thời gian sau đó, Zoe vẫn tiếp tục ăn bọt, nhưng chỉ có mùi hương của sữa tắm Radox mới hấp dẫn cô.",
+    "Trong tuần đầu tiên khi cô bắt đầu ăn bọt xà phòng, cô đã phải dấu cơn nghiện kỳ quặc này với chồng chưa cưới của mình, anh Mark Smith, 34 tuổi.",
+    "Content: Bà mẹ Zoe Eastman, 33 tuổi, sinh sống tại Liverpool cho biết sở thích kỳ quái nhất của cô khi mang thai đó là được ngâm mình trong bồn tắm, thậm chí có thể là 3 lần một ngày chỉ để làm một việc khiến nhiều người “sốc” đó là thưởng thức bọt xà phòng.",
+    "Cơn nghiện tiếp tục cho tới khi cô sinh con trai Indie, hiện 2 tuổi.",
+    "Cũng thật may là cơn nghiện đó đã không còn, bởi nuôi một đứa trẻ tôi gần như chẳng còn thời gian mà ngâm mình trong bồn tắm nữa.",
+    "Khi cô đến gặp bác sỹ để kiểm tra, kết quả là lượng sắt trong máu hoàn toàn bình thường và cô không mắc bệnh PICA."
+  ],
+  "final_summary": "<extra_id_0> đã bị hôn phu Mark Smith, 34 tuổi, bắt gặp Cô Zoe Eastman đã phải dấu cơn nghiện kỳ quái nhất trong thời kỳ mang thai đó là được ngâm mình trong bồn tắm và thậm chí chỉ để ăn cho hết những đám bọt xà phòng từ ngày 3 lần một ngày. Cô đã dành hàng tiếng đồng hồ n"
+}

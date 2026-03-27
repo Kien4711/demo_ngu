@@ -1,0 +1,19 @@
+{
+  "cluster_id": "Cluster_110",
+  "num_documents": 5,
+  "num_preprocessed_sentences": 62,
+  "num_selected_sentences": 10,
+  "selected_sentences": [
+    "Trong khi kiểm tra, lực lượng chức năng phát hiện thấy chi nhánh của Feeling Tea tại số 137 Ngọc Hồi đã sử dụng nguồn nguyên liệu nhập ngoại không đảm bảo an toàn, vì không rõ nguồn gốc xuất xứ.",
+    "Các sản phẩm bị tạm giữ chủ yếu là: hạt trân châu, bột trà xanh, bộ cà phê, đường nước… Content: Nguồn tin từ Chi Cục Quản lý Thị trường thành phố Hà Nội, đơn vị này vừa thực hiện kiểm tra và phát hiện hàng loạt các cửa hàng trà sữa thuộc chuỗi cửa hàng Feeling tea vi phạm các quy định về vệ sinh an toàn thực phẩm.",
+    "Theo các giấy tờ được cung cấp, cơ sở sản xuất trà sữa trân châu Feeling Tea này có đầy đủ giấy chứng nhận đủ điều kiện an toàn thực phẩm.",
+    "Được biết, Công ty TNHH Cảm Xúc có chuỗi 16 cửa hàng kinh doanh trà sữa chân trâu (thương hiệu trà Feeling Tea).",
+    "Trước đó, ngày 12/5, Quản lý thị trường Hà Nội đã tiến hành kiểm tra xưởng sản xuất trà sữa trân châu tại Ngọc Hồi (Hoàng Mai) thuộc sở hữu của Công ty TNHH Cảm Xúc do người Đài Loan (Trung Quốc) làm chủ.",
+    "Sau vụ việc trên, đại diện Feeling tea cũng cho hay: “Feeling Tea cũng xin nhận lỗi về việc sử dụng nội bộ nguyên vật liệu mới khi chưa rõ nguồn gốc xuất xứ để nghiên cứu làm thử sản phẩm mới.",
+    "Các sản phẩm bị tạm giữ chủ yếu là: hạt trân châu, bột trà xanh, bộ cà phê, đường nước… Hiện tại, ở Hà Nội, trà sữa Feeling Tea là một thương hiệu đồ uống được rất nhiều người yêu thích, đặc biệt là giới trẻ.",
+    "Hiện cơ quan tạm giữ nhiều nguyên liệu pha chế trà sữa là 13 gói trà xanh 250g, 9 gói trà hồng 190g, 6 gói cà phê matte 250g, một can đường nước 23kg, 26kg hạt trân châu, 45 kg bột kem Coffemate.",
+    "Feeling tea là thương hiệu trà sữa nổi tiếng ở Hà Nội với nhiều chuỗi cửa hàng ở khắp nơi, mỗi ngày tiêu thu hàng nghìn cốc trà sữa.",
+    "Title: Thêm hàng loạt cửa hàng trà sữa Feeling Tea bị phát hiện có nguyên liệu không nguồn gốc Source: Link: http://tieudungplus."
+  ],
+  "final_summary": "<extra_id_0> tin từ Chi Cục Quản lý Thị trường thành phố Hà Nội, Công ty TNHH Cảm Xúc đã tiến hành kiểm tra và phát hiện hàng loạt các cửa hàng trà sữa trân châu Feeling Tea. Theo các giấy tờ được cung cấp, lực lượng chức ăng phát lỗi về việc sử dụng nguồn nguyên liệu nhập"
+}

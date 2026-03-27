@@ -1,0 +1,19 @@
+{
+  "cluster_id": "Cluster_004",
+  "num_documents": 6,
+  "num_preprocessed_sentences": 257,
+  "num_selected_sentences": 10,
+  "selected_sentences": [
+    "Nhiều đô thị trong khu vực có xuất phát điểm thấp hơn nhưng đã vượt qua TP HCM như Singapore, Thẩm Quyến… Do vậy, phải nhìn nhận thành phố đang tụt hậu rồi tìm vấn đề, trách nhiệm để giải quyết.",
+    "Đại biểu Nguyễn Hữu Thọ, chủ tịch Hiệp hội du lịch VN, cho rằng thành phố vẫn chưa có tầm nhìn dài, sự liên kết trong quan hệ chính quyền - người dân còn chưa thật sự ấn tượng và thành phố cần có khát vọng, chiến lược.",
+    "Trong đó, ông đề cập đến việc phải có giải pháp kinh tế ngăn chặn dòng người ồ ạt di cư vào thành phố một cách vô điều kiện, đặc biệt là lao động trình độ thấp, tránh quá tải dân số và tránh xu hướng “nông thôn hóa”.",
+    "Nói thêm về thể chế, ông Thiên dẫn chứng: “Tôi có trò chuyện với bí thư Thành ủy TP Đinh La Thăng; anh ấy bảo trong này còn nhiều nguồn lực mạnh.",
+    "500 ý kiến đóng góp thể hiện tấm lòng của người dân vì sự phát triển của thành phố, mong muốn thành phố tạo ra những chuyển động bứt phá hơn trong tương lai, đồng thời gửi gấm niềm tin của người dân với những lãnh đạo thành phố.",
+    "Content: Buổi hội thảo đã thu hút sự quan tâm tham gia đến phút cuối của đông đảo trí thức, nhà lãnh đạo, cộng đồng doanh nghiệp, chuyên gia trong và ngoài nước.",
+    "“TP.HCM phải là trung tâm dẫn dắt phát triển kinh tế của quốc gia” - TS Thiên khẳng định.",
+    "Từ việc kỳ vọng, nhiều bạn đọc cũng cho rằng chính những việc làm thiết thực, những chỉ đạo sâu sát của lãnh đạo TP.HCM đã tạo nên cảm hứng cho họ phấn đấu và hoàn thiện mình.",
+    "Phát biểu đặt hàng cho những thảo luận tại hội thảo, Phó trưởng ban kinh tế Trung ương Nguyễn Ngọc Bảo cho rằng TP.HCM cần có quy hoạch với tầm nhìn trong 20-30 năm tới, tạo môi trường và điều kiện cho doanh nghiệp tự do cạnh tranh thực sự, đặt mục tiêu TP.HCM phải nằm trong top 5 TP các chỉ số quản trị.",
+    "Có nhiều điều có thể học từ những kinh nghiệm của các nước khác, nhưng phải dựa trên hình thái đô thị và tập quán sinh hoạt của người dân..."
+  ],
+  "final_summary": "<extra_id_0> Nguyễn Hữu Thọ, chủ tịch Hiệp hội du lịch VN, cho rằng thành phố vẫn chưa có khátọng chiến lược trong quan hệ chính quyền - người dân trong khu vực có xuất phát điểm thấp nhưng đã vượt qua TP HCM. Trong đó, ông Thiên dẫn đến việc phải có giải pháp kinh tế để giải quyết"
+}

@@ -1,0 +1,19 @@
+{
+  "cluster_id": "Cluster_127",
+  "num_documents": 5,
+  "num_preprocessed_sentences": 60,
+  "num_selected_sentences": 10,
+  "selected_sentences": [
+    "Content: Trang TMZ đưa tin, Taylor Swift, Cara Delevingne và Gigi Hadid đang nhận được những tin nhắn đe dọa tính mạng từ cùng một người dùng Twitter.",
+    "Trong khi \"công chúa nhạc đồng quê\" nhận được tin nhắn với nội dung: \"Tôi sẽ giết các người\" thì Gigi Hadid lại mệt mỏi với những tin đại loại như: \"Những kẻ đáng chết sẽ phải chết\", còn Cara Delevingne thì phải chịu đựng sự khủng bố tinh thần với thông điệp: \"Ta sẽ giết những người bạn của ngươi, ta cảm thấy phấn khích vì điều đó\".",
+    "Nhận thấy tính nghiêm trọng của vụ việc, hiện cảnh sát đã được cấp giấy phép để điều tra dữ liệu người dùng Twitter nhằm nhanh chóng phát hiện ra danh tính thủ phạm.",
+    "Và Cara thì bị kẻ này nhắn nhủ: \"Tôi sẽ giết các bạn của cô và tôi thật phấn khích về điều đó\".",
+    "Một dòng tweet gửi đến Delevingne, 23 tuổi, thậm chí còn đe doạ thẳng thừng những người bạn của cô: \"Ta sẽ giết những người bạn của ngươi và ta rất vui vì điều đó\".",
+    "Ngoài ra, người mẫu Chrissy Teigen - vợ của John Legend - cũng bị kẻ \"biến thái\" này chú ý và nhắn tin đe dọa mạng sống rằng: \"Tôi sẽ thử giết cô nhưng có lẽ sau cùng tôi sẽ giết bạn bè cô\".",
+    "VN - Theo Dailymail Tags: Taylor Swift, Taylor Swift bị dọa giết Summary: Phía cảnh sát đã chính thức vào cuộc để tìm ra manh mối cũng như thủ phạm dọa giết Taylor Swift và hai người bạn của cô.",
+    "Điều đáng chú ý là cả Cara và Gigi đều trong hội bạn thân nổi tiếng của Taylor, hai người đẹp cũng từng xuất hiện trong MV \"Bad Blood\".",
+    "Title: Cảnh sát vào cuộc điều tra vụ Taylor Swift và bạn bị dọa giết Source: Link: http://vov.",
+    "Content: Thời gian gần đây, tài khoản của Swift và các cô bạn thân, gồm siêu mẫu Cara Delevingne và Gigi Hadid, bị tấn công bởi hàng loạt thông điệp đe doạ đáng sợ."
+  ],
+  "final_summary": "<extra_id_0> đã được cấp giấy phép để điều tra diện liệu người dùng Twitter. Theo TMZ, Taylor Swift, Cara Delevingne và Gigi Hadid đang nhận được tin nhắn với nội dung: \"Tôi sẽ giết những người bạn ủa cô và tôi thật phấn khích vì điều đó\". Trong khi đó, công chúa nhạc đồng quê cũng bị kẻ này nhắn tin đe dọa"
+}

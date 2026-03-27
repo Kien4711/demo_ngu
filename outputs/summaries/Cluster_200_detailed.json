@@ -1,0 +1,19 @@
+{
+  "cluster_id": "Cluster_200",
+  "num_documents": 5,
+  "num_preprocessed_sentences": 83,
+  "num_selected_sentences": 10,
+  "selected_sentences": [
+    "Đại diện cho Hội đồng Olympic Châu Á, ông Wei Jizhong, Phó Chủ tịch danh dự, tin tưởng ABG5 sẽ thành công rực rỡ: “ABG đã trở thành một sự kiện thể thao lớn không chỉ ở châu lục mà còn trên thế giới.",
+    "Content: Ông Lê Khánh Hải, Thứ trưởng Bộ Văn hóa, Thể thao và Du lịch, Trưởng Ban tổ chức Đại hội Thể thao Bãi biển châu Á lần thứ 5 - Đà Nẵng 2016 (ABG5) cho biết: Chỉ còn hơn 100 ngày nữa, ABG5 sẽ chính thức diễn ra tại TP Đà Nẵng của Việt Nam.",
+    "Thứ trưởng nhấn mạnh: “Tôi mong Ủy ban Olympic các quốc gia, vùng lãnh thổ sẽ cử những vận động viên tốt nhất tham gia ABG5, góp phần tạo nên một kỳ đại hội thành công, đạt chất lượng và góp phần thắt chặt tình bằng hữu giữa các quốc gia, vùng lãnh thổ trong khu vực.",
+    "Bốn khu vực thi đấu dự kiến gồm: công viên Biển Đông, bãi biển Mỹ Khê, khu dự án Phương Trang và bãi tắm Sơn Thuỷ.",
+    "Tiếp nối thành công của các ABG trước đây, Ban tổ chức nước chủ nhà đang nỗ lực hết mình để hoàn thành các công tác chuẩn bị cho ABG5, với mong muốn tất cả chúng ta sẽ được chứng kiến một kỳ Đại hội thể thao sôi động và hấp dẫn.",
+    "Đến thời điểm hiện tại, chỉ còn gần 100 ngày nữa là đến ngày khai mạc ABG5, Đà Nẵng đang gấp rút chuẩn bị chu đáo mọi cơ sở vật chất để phục vụ tốt nhất cho đại hội.",
+    "“Với thông điệp “Tỏa sáng đại dương, rực sáng tương lai”, hy vọng đại hội của chúng ta sẽ góp phần vào sự phát triển của các thế hệ tương lai, vì sự thịnh vượng chung của Châu Á và toàn nhân loại” - Trưởng Ban tổ chức ABG5 nói.",
+    "ABG5 sẽ tổ chức 14 môn thể thao thi đấu với 22 phân môn và 172 bộ huy chương, trong đó, có thể thao dưới nước, bóng nước, bóng chuyền, cầu mây, võ cổ truyền, điền kinh, võ thuật… Theo Ban Tổ chức, các địa điểm thi đấu đã được khảo sát, lựa chọn và chuẩn bị.",
+    "Phát biểu khai mạc Hội nghị, Thứ trưởng Lê Khánh Hải - Trưởng Ban tổ chức ABG5 cho biết, Ban Tổ chức nước chủ nhà đang nỗ lực hết mình để hoàn thành các công tác chuẩn bị cho ABG5, với mong muốn một kỳ Đại hội thể thao sôi động và hấp dẫn, tôn vinh tinh thần thể thao cao thượng.",
+    "Điều này hứa hẹn về một kỳ Đại hội thể thao bãi biển thành công với chất lượng chuyên môn cao, tôn vinh những giá trị thể thao cao thượng và góp phần thắt chặt tình bằng hữu giữa các quốc gia, vùng lãnh thổ trong khu vực."
+  ],
+  "final_summary": "<extra_id_0> ông Lê Khánh Hải, Thứ trưởng Ban tổ chức Đại hội Thể thao Bãi biển châu Á lần thứ 5 - Đà Nẵng 2016 (ABG5) cho biết: “ABG5 đã trở thành một kỳ Đại Hội thểthao lớn không chỉ ở châu lục mà còn ở thế giới, vùng lãnh thổ trong khu vực. ABG5 chính thức diễn ra tại TP"
+}

@@ -1,0 +1,19 @@
+{
+  "cluster_id": "Cluster_300",
+  "num_documents": 7,
+  "num_preprocessed_sentences": 89,
+  "num_selected_sentences": 10,
+  "selected_sentences": [
+    "Để đảm bảo an toàn, nhà chức trách sân bay Buôn Ma Thuột đã quyết định tạm dừng hoạt động cất hạ cánh của máy bay từ 6h đến 14h trong ngày để sửa chữa vết bong này.",
+    "Hãng hàng không Vietjet Air cho biết có 7 chuyến bay đến sân bay Buôn Ma Thuột bị chậm giờ cất/hạ cánh từ 6-7 giờ trong ngày hôm nay.",
+    "Đến khoảng 15h cùng ngày, Cảng HK đã tiếp nhận chuyến bay đầu tiên hạ cánh xuống sân bay an toàn.",
+    "Content: Chiều 3-6, ông Lê Thy Hà - Trưởng Đại diện Cảng Hàng không Miền Nam tại Cảng Hàng không Buôn Ma Thuột cho biết lực lượng chức năng đã khắc phục xong sự cố bong tróc trên đường băng và đảm bảo an toàn kỹ thuật cho hoạt động bay trở lại bình thường.",
+    "Trước đó, như Báo Người Lao Động đã phản ánh, khoảng 6 giờ sáng 3-6, sân bay Buôn Ma Thuột phát hiện một vạch bong tróc trên đường băng nên đã cho dừng mọi chuyến bay đến và đi để tiến hành khảo sát, đánh giá và sửa chữa.",
+    "Từ 13 giờ cùng ngày, Cảng hàng không Buôn Ma Thuột đã phục vụ trở lại các chuyến bay bình thường.",
+    "Tổ an toàn đường cất hạ cánh CHK Buôn Mê Thuột đã tổ chức kiểm tra và đánh giá công tác khắc phục đạt yêu cầu kỹ thuật, bảo đảm phục vụ an toàn các chuyến bay đi và đến Cảng hàng không Buôn Mê Thuột.",
+    "Ngay sau đó, CHK Buôn Ma Thuột đã báo cáo sự cố đến ACV, Cục hàng không Việt Nam và phát Notam thông báo cho các hãng hàng không biết về sự việc trên để điều chỉnh lịch bay tới CHK Buôn Mê Thuột.",
+    "Để đảm bảo an toàn, Cảng hàng không sân bay Buôn Ma Thuột đã cho dừng mọi hoạt động bay từ 6 giờ sáng đến 14 giờ trong ngày để sửa chữa vết bong này.",
+    "Đại diện Cảng vụ Hàng không Buôn Ma Thuột cũng cho biết, các chuyến bay đi và đến sân bay này vào buổi sáng sẽ bị chậm giờ cất, hạ cánh khoảng 5-6 giờ."
+  ],
+  "final_summary": "<extra_id_0> Cảng Hàng không Buôn Ma Thuột cho biết lực lượng chức ăng đã khắc phục xong sự cố bong tróc trên đường băng và đảm bảo an toàn kỹ thuật hoạt động bay trở lại bình thường. Chiều 3-6, ông Lê Thy Hà - Trưởng Đạiiện Cảng hàng không Miền Nam đã quyết định tạm đừng các chuyến bay đi và đi đến sân"
+}

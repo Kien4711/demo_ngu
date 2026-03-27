@@ -1,0 +1,19 @@
+{
+  "cluster_id": "Cluster_202",
+  "num_documents": 7,
+  "num_preprocessed_sentences": 89,
+  "num_selected_sentences": 10,
+  "selected_sentences": [
+    "Sau khi chém người, Trường rời khỏi hiện trường, ông Quân được đưa đi cấp cứu tại BV tỉnh Bạc Liêu trong tình trạng nguy kịch.",
+    "Trường đã dùng mã tấu chém ông Nguyễn Hồng Quân (52 tuổi, Chủ tịch Hội Nông dân thành phố Bạc Liêu, ngụ khóm 8, phường 5, thành phố Bạc Liêu) vào rạng sáng 1/6.",
+    "Theo hồ sơ điều tra ban đầu của cơ quan công an, khoảng 4h30 ngày 1/6, ông Nguyễn Hồng Quân từ nhà đi tập thể dục buổi sáng thì gặp Trần Văn Trường đang ngồi tại khu vực cầu Tôn Đức Thắng, khóm 10, phường 1.",
+    "Content: Chiều 1-6, Công an TP Bạc Liêu (Bạc Liêu) tạm giữ Trần Văn Trường (25 tuổi, ngụ phường 5) về hành vi cố ý gây thương tích.",
+    "Ngay sau đó Trường về nhà, lấy mã tấu giấu vào người, quay lại cầu Tôn Đức Thắng ngồi chờ ông Quân.",
+    "Khoảng 4 giờ cùng ngày, ông Quân đang đi tập thể dục gần cầu Tôn Đức Thắng (nối phường 5 với phường 1) thì thấy Trường đang ngồi gục trên dốc cầu.",
+    "Content: Đối tượng bị bắt là Trần Văn Trường, 22 tuổi (ngụ khóm 8, phường 5, thành phố Bạc Liêu).",
+    "Theo hồ sơ công an, năm 2011, Trường bị đưa đi cai nghiện bắt buộc do nghiện ma túy.",
+    "Khi vừa thấy ông Quân trên đường đi tập thể dục về, Trường liền khống chế ông Quân và rút mã tấu chém chục nhát vào người làm ông Quân bất tỉnh tại chỗ.",
+    "Nạn nhân là ông Nguyễn Hoàng Quân (52 tuổi, ngụ phường 5, TP Bạc Liêu) làChủ tịch Hội Nông dân TP Bạc Liêu."
+  ],
+  "final_summary": "<extra_id_0> Công an TP Bạc Liêu tạm giữ Trần Văn Trường (25 tuổi, ngụ khóm 8, phường 5, thành phố BạcLiêu) vào ngày 1/6. Theo hồ sơ điều tra ban đầu, cơ quan công an tỉnh Bạc liêu xác định hành vi cố  gây thương tích tại khu vực cầu Tôn Đức Thắng (nối phường 5 với phường 1) thì thấy Trường đ"
+}

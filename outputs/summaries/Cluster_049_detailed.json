@@ -1,0 +1,19 @@
+{
+  "cluster_id": "Cluster_049",
+  "num_documents": 5,
+  "num_preprocessed_sentences": 72,
+  "num_selected_sentences": 10,
+  "selected_sentences": [
+    "Cũng theo Công ty cổ phần cảng Đồng Nai, kế hoạch trong tháng 5-2016 này, cảng Gò Dầu tiếp tục đón ba tàu có trọng tải 30.",
+    "000 tấn vào Cảng Gò Dầu đánh dấu thành công của Công ty CP Cảng Ðồng Nai trong việc đầu tư mở rộng công suất, năng lực bốc dỡ, nắm bắt xu thế vận tải của khách hàng.",
+    "Content: Theo Công ty cổ phần cảng Đồng Nai (đơn vị quản lý cảng Gò Dầu) đây là tàu có trọng tải và chiều dài lớn nhất lần đầu tiên cập cảng kể từ khi cảng Gò Dầu đưa vào vận hành bến tàu 30.",
+    "000 tấn, đáp ứng nhu cầu làm hàng của các doanh nghiệp, KCN trong khu vực, giảm chi phí vận chuyển từ Đồng Nai đi Bà Rịa-Vũng Tàu, TP.HCM.",
+    "Content: Công ty cổ phần cảng Đồng Nai - đơn vị quản lý cảng Gò Dầu - cho biết, kể từ khi cảng này nâng cấp và đưa vào sử dụng bến tàu 30.",
+    "000 DWT, cảng Gò Dầu cũng đã đầu tư hệ thống phức hợp bồn chứa các loại hóa chất lỏng, khí gas với sức chứa trên 25.",
+    "Theo lãnh đạo cảng Đồng Nai trong tháng 5 này sẽ tiếp nhận thêm 3 tàu có trọng tải tương tự như tàu LOWLANDS SKY vào cảng Gò Dầu làm hàng.",
+    "Ðây là tàu có trọng tải và chiều dài lớn nhất lần đầu tiên cập cảng kể từ tháng 9-2015, khi Cảng Gò Dầu đưa vào vận hành bến tàu 30.",
+    "Công trình cầu cảng này có tổng mức đầu tư 190 tỷ đồng, nhằm nâng cao năng lực xếp dỡ hàng hóa cho Cảng Ðồng Nai.",
+    "Được biết, công suất cảng Gò Dầu tăng đáng kể khi được đầu tư 187 tỉ đồng xây dựng công trình bến tàu 30."
+  ],
+  "final_summary": "<extra_id_0> công ty cổ phần cảng Đồng Nai - đơn vị quản lý cảng Gò Dầu cho biết kế hoạch trong tháng 5 này, cảng sẽ tiếp tục đón ba tàu có trọng tải 30. 000 tấn vào cảng để làm hàng trong khu vực. Theo lãnh đạo Công ty CP Cảng Ðồng Nai, trong việc đầu tư hệ thống phức hợp bồn dỡ và"
+}

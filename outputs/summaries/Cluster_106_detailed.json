@@ -1,0 +1,19 @@
+{
+  "cluster_id": "Cluster_106",
+  "num_documents": 10,
+  "num_preprocessed_sentences": 131,
+  "num_selected_sentences": 10,
+  "selected_sentences": [
+    "Content: CNN cho biết, hỏa hoạn xảy ra vào lúc 23h ngày 22/5 (theo giờ địa phương) khi 38 nữ sinh trong độ tuổi từ 5-12, đang ngủ tại khu ký túc xá của trường.",
+    "Title: Cháy ký túc xá ở Thái Lan, 17 nữ sinh thiệt mạng Source: Link: http://news.",
+    "Theo cảnh sát, hai trong số 5 người bị thương đang ở trong tình trạng nguy kịch.",
+    "Trên Facebook, trường học trên đưa hình ảnh đội cứu hỏa đang dập tắt đám cháy và thông báo sẽ đóng cửa tới ngày 27.",
+    "Các nạn nhân thiệt mạng trong vụ tai nạn thương tâm này đều trong độ tuổi từ 5 - 12 tuổi, vốn là người ở khu vực miền núi ở Chiang Rai và Chiang Mai xuống thị trấn trọ học.",
+    "Ngôi trường, do một tổ chức địa phương điều hành chứ không thuộc quản lý của nhà nước, là nơi học tập của các bé gái từ 3-13 tuổi.",
+    "Báo Thái Lan cho biết thi thể các nạn nhân đã được đưa tới bệnh viện địa phương để nhận dạng, trong khi cuộc tìm kiếm các nạn nhân mất tích vẫn đang được khẩn trương tiến hành.",
+    "Hai mươi bé gái đã được giải cứu sau khi lính cứu hỏa dùng thang để vào tòa nhà, CNN dẫn lời chỉ huy đơn vị cứu hỏa ở Chiang Rai, ông Sawang Momdee.",
+    "2 trong số 5 học sinh bị thương đang trong tình trạng nguy kịch, ông Singsincho biết thêm.",
+    "Content: Ít nhất 17 nữ sinh thiệt mạng, 5 nữ sinh bị thương, trong khi 2 nữ sinh khác vẫn đang mất tích trong một vụ hỏa hoạn lớn thiêu rụi khu nhà ở của các nữ sinh này ở tỉnh Chiang Rai, miền Bắc Thái Lan."
+  ],
+  "final_summary": "<extra_id_0> CNN cho biết, vụ tai nạn thương tâm xảy vào lúc 23h ngày 22/5 (the giờ địa phương) khi 38 nữ sinh đang ngủ tại khu ký túc xá ở Chiang Rai và Chiang Mai xuống thị trấn học tập các bé gái từ 3-13 tuổi, đang ở trong tình trạng nguy kịch. Theo cảnh sát, trường học này đã"
+}

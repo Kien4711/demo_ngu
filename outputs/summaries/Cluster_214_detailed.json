@@ -1,0 +1,19 @@
+{
+  "cluster_id": "Cluster_214",
+  "num_documents": 5,
+  "num_preprocessed_sentences": 80,
+  "num_selected_sentences": 10,
+  "selected_sentences": [
+    "Hoạt động mua hàng tăng lên khiến tốc độ tăng chi phí đầu vào trong tháng 5 tăng tháng thứ hai liên tiếp và là nhanh nhất kể từ tháng 8/2014, áp lực lạm phát vì thế càng cao hơn.",
+    "Để đáp ứng lượng đơn đặt hàng mới, các công ty đã tăng mạnh sản xuất và tăng số lượng việc làm và hoạt động mua hàng.",
+    "Mức tăng số đơn đặt hàng mới là điểm nhấn của kết quả chỉ số PMI tháng 5 và sẽ dẫn đến sự cải thiện tiếp theo về sản lượng và việc làm trong những tháng tới\".",
+    "Trong khi đó, tốc độ tăng mua hàng hóa đầu vào đã gia tăng với mức tăng nhanh nhất kể từ tháng 7 năm ngoái.",
+    "Số lượng đơn đặt hàng mới cao hơn dẫn đến sản lượng ngành sản xuất tiếp tục tăng, và đây là lần tăng thứ sáu trong sáu tháng.",
+    "Title: Ngành sản xuất tháng 5 bật tăng mạnh mẽ, số đơn hàng mới tăng nhanh nhất 1 năm qua Source: Link: http://cafebiz.",
+    "Tuy nhiên, mức giảm là yếu nhất trong thời kỳ giảm kéo dài năm tháng hiện nay.",
+    "Số lượng đơn đặt hàng mới đã tăng với tốc độ nhanh nhất trong vòng 1 năm qua (kể từ tháng 7/2015) và là một trong những mức tăng nhanh nhất trong lịch sử khảo sát.",
+    "Nhờ đó, các công ty giảm lượng công việc tồn đọng trong tháng 5, mặc dù mức độ tăng của số lượng đơn đặt hàng mới làm cho lượng công việc chưa thực hiện chỉ giảm nhẹ.",
+    "Số lượng đơn đặt hàng mới cao hơn đã kéo sản lượng ngành sản xuất tiếp tục tăng, giữ đà tăng tháng thứ 6 liên tiếp."
+  ],
+  "final_summary": "<extra_id_0> tốc độ tăng mua hàng hóa đầu vào tháng 5 và là một trong những mức giảm nhanh nhất trong vòng 1 năm qua (kể từ tháng 7 năm ngoái). Trong khi đó, áp lực lạm phát vì lượng đơn đặt hàng mới cao hơn dẫn đến sự cải thiện tiếp theo của ngành sản xuất và hoạt động mua hàng"
+}

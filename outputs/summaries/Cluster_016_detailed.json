@@ -1,0 +1,19 @@
+{
+  "cluster_id": "Cluster_016",
+  "num_documents": 5,
+  "num_preprocessed_sentences": 77,
+  "num_selected_sentences": 10,
+  "selected_sentences": [
+    "Trong buổi họp báo trước hội nghị ngoại trưởng họp 2 ngày tại bản doanh Brussels, ông Stoltenberg xác nhận: đây là tín hiệu cho hay các thành viên NATO tiếp tục củng cố ổn định và an ninh tại miền tây Balkan.",
+    "Content: Ngày 19-5, Khối hiệp ước Bắc Đại Tây Dương (NATO) đã chính thức mời quốc gia vùng Balkan Montenegro tham gia vào khối, trở thành thành viên thứ 29 của NATO, tin từ báo New York Times (Mỹ).",
+    "Bộ Ngoại giao Nga ngày 19-5 phản đối động thái này của NATO và đe doạ sẽ trừng phạt Montenegro nếu gia nhập NATO.",
+    "Các nước trong vùng ảnh hưởng cũ của Liên Xô đã gia nhập NATO là Yugoslavia cũ, Croatia và Slovania – nhiều nước cựu CS Đông Âu cũng đã trở thành hội viên NATO trong thời gian gần đây.",
+    "Bên cạnh đó, Nga chú ý đến vấn đề này không phải vì Montenegro sẽ gây thiệt hại, cản trở hay ảnh hưởng gì đến Nga, mà là vì NATO lôi kéo Montenegro gia nhập liên minh bất chấp ý kiến của người dân.",
+    "Content: Montenegro sẽ trở thành thành viên chính thức thứ 29 của NATO sau khi quốc hội các nước trong liên minh thông qua, theo AP ngày 19.",
+    "“Montenegro đã và đang đóng góp cho các chiến dịch của NATO, Liên minh châu Âu, và LHQ, thúc đẩy hợp tác ở khu vực Balkan, đồng thời thực hiện cải cách lớn.",
+    "Theo ông Bondarev, các đảng đối lập Montenegro muốn một cuộc trưng cầu ý dân về vấn đề này trong khi các lãnh đạo thì dứt khoát phản đối.",
+    "Bà Zakharova cáo buộc NATO “đi đêm” với các quan chức hàng đầu Montenegro để “lôi kéo” nước này gia nhập NATO bất chấp ý kiến của người dân và bỏ qua các nguyên tắc dân chủ.",
+    "Montenegro sẽ chỉ trở thành thành viên NATO sau khi Quốc hội các nước thông qua nghị định thư này."
+  ],
+  "final_summary": "<extra_id_0> ông Stoltenberg xác nhận: Montenegro đã và đang đóng góp các chiến ịch vào khối hiệp ước Bắc Đại Tây Dương (NATO) đã chính thức trở thành thành viên thứ 29 của NATO sau khi quốc hội các nước trong liên minh thông qua. Trong buổi họp báo trước hội nghị ngoại trưởng họp 2 ngày tại bản doanh Brussels, ông Bondarev"
+}

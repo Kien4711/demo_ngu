@@ -1,0 +1,19 @@
+{
+  "cluster_id": "Cluster_288",
+  "num_documents": 6,
+  "num_preprocessed_sentences": 67,
+  "num_selected_sentences": 10,
+  "selected_sentences": [
+    "Lúc qua địa bàn phường Tân Phú (quận 7), xe đột ngột thắng gấp khiến cuộn thép nặng hàng chục tấn ở rơ-moóc phía sau theo quán tính bị dồn lên, đè nát cabin xe trước khi rớt xuống đường.",
+    "Khi qua ngã tư gò Ô Môi được 300m, đến địa bàn thuộc phường Phú Thuận, quận 7 thì bất ngờ xe này gặp chướng ngại vật, phanh gấp.",
+    "Title: Hi hữu: Cuộn sắt đứt dây đè nát đầu xe container giữa đường Source: Link: http://soha.",
+    "6, tài xế (khoảng 35 tuổi) điều khiển xe container chở theo cuộn thép nặng gần chục tấn lưu thông trên đường Huỳnh Tấn Phát hướng từ quận 7 về huyện Nhà Bè, TP.HCM.",
+    "Không may xích chằng giữ cuộn sắt bị đứt, khiến cuộn sắt theo quán tính lăn thẳng về phía trước, khiến ca-bin xe bị phá vỡ.",
+    "Nhận tin báo, lực lượng chức năng quận 7 có mặt xử lý hiện trường, xe cẩu và xe container khác được điều đến để di dời cuộn thép và phương tiện gặp nạn.",
+    "Cuộn sắt hàng chục tấn đổ dồn phía trước, đè nát cabin, rớt xuống đường.",
+    "Tại hiện trường, phần cabin xe container nứt toác, phía dưới đường cuộn thép nặng cả chục tấn án ngữ.",
+    "Một phần cabin xe container bị xé toạc, nghiêng hẳn về một phía sau vụ va chạm nhưng may mắn tài xế không bị thương.",
+    "Chiếc xe nằm chắn hơn nửa mặt đường sau sự cố khiến giao thông qua khu vực này bị ùn ứ cục bộ cho đến gần 13 giờ, khi hiện trường được lực lượng chức năng giải tỏa."
+  ],
+  "final_summary": "<extra_id_0> tài xế (khoảng 35 tuổi) điều khiển xe container chở theo cuộn thép nặng hàng chục tấn lưu thông tại đường Huỳnh Tấn Phát hướng từ quận 7 đến huyện Nhà Bè, TPHCM. Trong khi qua địa bàn phường Phú Thuận, quận 7, xe đột ngột thắng gấp khiến cuộn sắt đứt toạc phía trước khi rớt"
+}

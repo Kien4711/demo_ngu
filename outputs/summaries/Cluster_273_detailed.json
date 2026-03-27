@@ -1,0 +1,19 @@
+{
+  "cluster_id": "Cluster_273",
+  "num_documents": 6,
+  "num_preprocessed_sentences": 68,
+  "num_selected_sentences": 10,
+  "selected_sentences": [
+    "Trong lúc mâu thuẫn lên đỉnh điểm, thanh niên này đã dùng dao chém trọng thương anh Toàn và một người phụ nữ tên H. Gây án xong, đối tượng bỏ trốn khỏi hiện trường.",
+    "6, anh Toàn đến dự đám giỗ của gia đình người quen trên đường Đặng Văn Thụy, khối 15, phường Cửa Nam, TP.Vinh.",
+    "Content: Nạn nhân tử vong được xác định là anh Võ Đình Toàn (SN 1988, phường Vinh Tân,TP.Vinh), còn người bị thương là một bạn gái Toàn.",
+    "Trong đêm 2/6, phòng giám định pháp y Công an tỉnh Nghệ An vẫn có mặt tại hiện trường tiến hành khám nghiệm tử thi điều tra làm rõ nguyên nhân vụ việc.",
+    "Sau khi hoàn tất việc khám nghiệm, thi thể nạn nhân được bàn giao cho gia đình để làm thủ tục mai táng.",
+    "Sau nhiều giờ cấp cứu nhưng do vết thương quá nặng, đến khoảng 21h35’ tối 2/6, anh Toàn tử vong và được người thân đưa về nhà.",
+    "Sau khi bị chém, anh Toàn và bạn gái được người thân đưa đi bệnh viện cấp cứu trong tình trạng bị thương ở vùng đầu, mặt với nhiều vết chém.",
+    "Trong lúc xô xát, nam thanh niên này dùng dao chém trọng thương anh Toàn và chị H, sau đó bỏ trốn khỏi hiện trường.",
+    "\"Chúng tôi vẫn đang tiếp tục truy bắt nghi phạm nên danh tính nghi phạm sẽ được tiết lộ cho báo chí sau\", một điều tra viên cho hay.",
+    "Tại đây, anh Toàn mâu thuẫn với một nam thanh niên khác cũng đến dự đám giỗ, nên cả hai xảy ra cãi cọ."
+  ],
+  "final_summary": "<extra_id_0> Công an tỉnh Nghệ An đã tiến hành khám nghiệm tử thi điều tra làm rõ nguyên nhân vụ việc tại hiện trường. Trong đêm 2/6, phòng giám định pháp y công an TP.Vinh vẫn có mặt và được người thân đưa đi bệnh viện cấp cứu. Theo đó, đối tượng bị chém trọng thương anh Toàn và bạn"
+}

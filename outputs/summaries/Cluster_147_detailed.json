@@ -1,0 +1,19 @@
+{
+  "cluster_id": "Cluster_147",
+  "num_documents": 9,
+  "num_preprocessed_sentences": 124,
+  "num_selected_sentences": 10,
+  "selected_sentences": [
+    "Lúc về đến nhà, anh Rachid và chị Trang bước xuống xe thì bất ngờ có 2 thanh niên đi xe máy áp sát, một tên tiến lại giật chiếc bóp trên tay chị Trang rồi nhảy lên xe đồng bọn.",
+    "Chiều cùng ngày, anh Rachid (SN 1982, quốc tịch Ma rốc) vẫn đang còn điều trị vết thương trên mặt và ngực tại bệnh viện Chợ Rẫy, TP.HCM do tên cướp gây ra.",
+    "Anh Rachid thấy vậy, liền đặt con xuống đất, chạy đến hỗ trợ vợ giằng co với 2 kẻ cướp.",
+    "Thấy vậy, anh Rachid (34 tuổi, quốc tịch Ma Rốc), chồng chị Trang, truy đuổi thì bị một trong hai thanh niên đi xe máy dùng vật nhọn đâm ở ngực và trán.",
+    "Khi bọn cướp tháo chạy, chị Trang tìm thấy được bóp mình tại hiện trường.",
+    "“Lúc chồng tôi đuổi theo thấy có hai thanh niên khác đi xe máy cản đường” - chị Trang kể.",
+    "Nhưng người chồng, là 1 công dân nước ngoài chạy đến hỗ trợ vợ giằng co lại túi xách thì bị các đối tượng đâm thương tích.",
+    "Ngoài ra còn có 2 tên xông đến làm nhiệm vụ cản chúng tôi lại, rồi cả 4 tên tẩu thoát”, chị Trang kể lại.",
+    "Khi chị Trang bước xuống xe và anh Rachid bồng con nhỏ bất ngờ có 2 nam thanh niên mặc áo mưa đi trên 1 chiếc xe máy áp sát, giật chiếc ví của chị Trang đang cầm trên tay.",
+    "Nhìn thấy vợ mình bị tấn công anh Rachid vội bỏ con xuống đất, xông vào ứng cứu thì bị một nam thanh niên khác lao tới dùng dao đâm tới tấp vào mặt, ngực khiến nạn nhân trọng thương."
+  ],
+  "final_summary": "<extra_id_0> chị Trang bước xuống xe thì bất ngờ có 2 thanh niên đi xe máy áp sát. “Lúc chồng tôi đuổi theo thấy có 2 kẻ xông đến làm nhiệm vụ cản chúng tôi lại túi xách và bị một trong các đối tượng đâm ở ngực và trán rồi nhảy lên xe đồng bọn đến hỗ trợ vợ giằng lại chiế"
+}

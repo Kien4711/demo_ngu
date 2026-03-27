@@ -1,0 +1,19 @@
+{
+  "cluster_id": "Cluster_020",
+  "num_documents": 5,
+  "num_preprocessed_sentences": 107,
+  "num_selected_sentences": 10,
+  "selected_sentences": [
+    "Đoạn kênh từ cầu Kiệu đến khu vực Q.Tân Bình cá chết ít hơn, trôi lác đác ở dọc kênh và được các công nhân Công ty TNHH môi trường đô thị túc trực liên tục vớt lên.",
+    "Về lâu dài, người đứng đầu Sở Nông nghiệp nói rằng sẽ nghiên cứu đầu tư, tăng cường xử lý nước, đặc biệt là sau các cơn mưa đầu mùa.",
+    "Để hạn chế tình trạng cá chết, Sở Nông nghiệp và Phát triển Nông thôn bỏ xuống kênh 5 tấn Zeolite kết hợp vi sinh hữu cơ để tăng cường độ oxy hòa tan, giảm độ ô nhiễm nước dưới kênh.",
+    "Do khu vực từ cầu số 1 đến cầu số 6 (Q.Phú Nhuận) mực nước lên cao, các tàu không thể chui lọt qua cầu nên phải đợi đến 18 giờ cùng ngày mới có thể tiếp tục rải xuống kênh.",
+    "Theo đó, nguyên nhân ban đầu được ông Nguyễn Phước Trung, Giám đốc Sở Nông nghiệp & Phát triển Nông thôn TP.HCM cho biết là do ô nhiễm chất hữu cơ và khí độc.",
+    "Hiện cơ quan chức năng đang thử nghiệm rải hóa chất kết hợp vi sinh để thanh lọc nước những khu vực ô nhiễm trên kênh làm giảm tình trạng ô nhiễm nước và hạn chế cá chết ở những cơn mưa sau.",
+    "Kinh khủng hơn, có những đoạn đặt đường ống dẫn nước từ thành phố đưa ra nước đen sì, có lẫn tạp chất sinh hoạt của con người như bao bì, nắm chai, uống hút.",
+    "Title: Cá chết, rải 30 tấn chế phẩm sinh học làm sạch nước kênh Nhiêu Lộc Source: Thanh Niên Link: http://thanhnien.",
+    "UBND TP.HCM đã nhận trách nhiệm và xác định nguyên nhân là do ô nhiễm cục bộ nước thải, rác thải sinh hoạt và tìm hướng xử lí.",
+    "Mới đây, UBND TP.HCM đã được vào du lịch tuyến thủy nội bộ bằng du thuyền trên kênh Nhiêu Lộc – Thị Nghè."
+  ],
+  "final_summary": "<extra_id_0> ông Nguyễn Phước Trung, Giám đốc Sở Nông nghiệp TPHCM cho biết là do cá chết ít hơn, trôi lác đác ở dọc kênh. Theo đó, cơ quan chức ăng đang thử nghiệm rải hóa chất kết hợp vi sinh hữu cơ và khí độc và oxy hòa tan, giảm độ ô nhiễm nước dưới kênh, các tàu không thể chui lọ"
+}

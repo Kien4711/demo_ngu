@@ -1,0 +1,19 @@
+{
+  "cluster_id": "Cluster_279",
+  "num_documents": 6,
+  "num_preprocessed_sentences": 66,
+  "num_selected_sentences": 10,
+  "selected_sentences": [
+    "Đối thủ của Uber tại thị trường Trung Quốc Didi Chuxing cũng vừa cho hay họ kỳ vọng đợt gọi vốn đầu tư hiện tại, đã có được 1 tỉ USD từ hãng công nghệ Apple của Mỹ, sẽ lớn hơn con số 3,5 tỉ USD vừa đạt được của Uber, theo CNN.",
+    "Đồng thời, Uber cũng bổ sung thêm một thành viên vào Ban quản trị, Giám đốc quỹ đầu tư công Saudi Arabia Yasir Al Rumayyan.",
+    "Ông Rumayyan sẽ được nhận một vị trí trong Hội đồng Quản trị Uber theo như hợp đồng giữa hai bên, tuy nhiên hiện tại Uber vẫn chưa có mục tiêu cụ thể nào cho số tiền đầu tư mới nhận.",
+    "Content: Đây là khoản đầu tư bằng tiền mặt lớn nhất từ một nhà đầu tư riêng lẻ cho Uber từ trước tới nay.",
+    "Các ứng dụng đi chung xe đang phát triển mạnh trên thế giới, bất chấp lệnh cấm của nhiều thành phố do lo ngại an ninh và trình độ của lái xe.",
+    "Ông Yasir Al Rumayyan – Giám đốc điều hành của Quỹ Đầu tư này cho biết, đây là một phần trong kế hoạch về tầm nhìn đến 2030 của đất nước nhằm giảm sự phụ thuộc vào ngành công nghiệp dầu mỏ của nền kinh tế.",
+    "Và hồi tháng 3, General Motors cũng rót 500 triệu USD vào Lyft - đối thủ của Uber tại Mỹ, để phát triển mạng lưới xe tự lái theo yêu cầu.",
+    "Dịch vụ gọi xe của Mỹ hiện có giá trị 62,5 tỉ USD, được biết đến là công ty khởi nghiệp lớn nhất thế giới.",
+    "Tuy nhiên, nó không làm thay đổi giá trị vốn hóa 62,5 tỷ USD của Uber.",
+    "Một thông tin thú vị là mặc dù bị cấm lái xe tại Ả Rập, tuy nhiên Uber cho biết có tới 80% số tài xế nơi đây là nữ giới, và việc thay đổi được lệnh cấm rất có thể sẽ thành hiện thực trong tương lai."
+  ],
+  "final_summary": "<extra_id_0> vừa cho biết, đợt gọi vốn đầu tư hiện tại đã có được 1 tỉ USD từ hãng công nghệ Apple của Mỹ để giảm sự phụ thuộc vào ngành công nghiệp dầu tỏ. Theo CNN, Uber cũng bổ sung thêm một thành phần trong kế hoạch về tầm hìn đến 2030 và các ứng dụng đi chung"
+}

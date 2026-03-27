@@ -1,0 +1,19 @@
+{
+  "cluster_id": "Cluster_001",
+  "num_documents": 10,
+  "num_preprocessed_sentences": 249,
+  "num_selected_sentences": 10,
+  "selected_sentences": [
+    "Trong khi đó, phát biểu trong một cuộc họp báo tại thủ đô Cairo, Bộ trưởng Hàng không dân sự Ai Cập Sherif Fathi cho biết khả năng khủng bố tấn công khiến máy bay của hãng EgyptAir gặp nạn “lớn hơn nhiều” so với khả năng máy bay bị trục trặc kỹ thuật.",
+    "Bạn bè của Hess cho biết, ông ấy gần như không thể đáp được chuyến bay MS804 của EgyptAir vì bị mất hộ chiếu.",
+    "Tuy không loại trừ bất cứ giả thiết nào dẫn đến việc mất tích của máy bay MS804 nhưng giới chức địa phương và quốc tế đều thiên về giả thiết máy bay bị tấn công khủng bố.",
+    "Về phía Hy Lạp, Bộ Quốc phòng nước này mới đây thông báo Athens cùng với Pháp và Ai Cập đang phối hợp để truy tìm dấu vết của máy bay mất tích trên Địa Trung Hải.",
+    "Trước đó, sân bay quốc tế Brussels, Bỉ bị đánh bom vào tháng 3 khiến 31 người thiệt mạng và khoảng 200 người bị thương.",
+    "Theo BBC, một cuộc điều tra quy mô lớn đang được tiến hành sau khi chiếc A320 của hãng hàng không Ai Cập biến mất cùng 69 người trên khoang vào sáng sớm hôm 19-5.",
+    "Ngoài ra, các chuyên gia cũng xem xét khả năng đây là một hành động tội phạm hình sự, mặc dù không có cảnh báo về trục trặc kỹ thuật hoặc thời tiết nào đã được gửi đi trước khi chiếc máy bay MS804 biến mất.",
+    "Mảnh vỡ tìm thấy không phải của MS804 Trả lời phỏng vấn hãng tin CNN, ông Ahmed Adel, Phó chủ tịch EgyptAir, nói rằng những tuyên bố trước đó của ông rằng đã tìm thấy mảnh vỡ của MS804 là không chính xác.",
+    "Trong khi đó, một số nhân chứng ở Hy Lạp đã quay được 1 video cho thấy khoảnh khắc một quả cầu lửa khổng lồ xuất hiện trên bầu trời tại khu vực máy bay Ai Cập mang số hiệu MS804 bị mất tích.",
+    "Hai nhân viên sân bay không hiểu bằng cách nào đã mang được một chiếc máy tính xách tay cài thiết bị nổ đi qua máy quét tia X mà không bị phát hiện."
+  ],
+  "final_summary": "<extra_id_0> tại thủ đô Cairo, Bộ Quốc phòng nước này mới đây thông báo EgyptAir đang phối hợp để truy tìm dấu vết của máy bay MS804. Theo BBC, một cuộc điều tra quy mô lớn đang được tiến hành vào ngày 19-5, các chuyên gia địa phương và quốc tế đều thiên về việc mất tích ở sân bay Brussels, B"
+}

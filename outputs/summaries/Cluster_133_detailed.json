@@ -1,0 +1,19 @@
+{
+  "cluster_id": "Cluster_133",
+  "num_documents": 5,
+  "num_preprocessed_sentences": 66,
+  "num_selected_sentences": 10,
+  "selected_sentences": [
+    "Ngày 23/6, do nhân viên cũ xin nghỉ việc nên hai người đàn ông này đã nhờ Lô Thị Xuân Lý (30 tuổi, trú huyện Thanh Chương, Nghệ An) tìm giúp một nhân viên mới phục vụ tại quán.",
+    "Đón nhân viên mới về quán cơm tại xã Kỳ Phong, sau chầu nhậu, Trinh và Kỳ ép Thảo đi vào phòng ở phía sau quán rồi khống chế hiếp dâm mặc mọi lời van xin.",
+    "Content: Ngày 9/8, Công an huyện Kỳ Anh (Hà Tĩnh) cho biết vừa ra quyết định khởi tố bị can với Nguyễn Thành Trinh (36 tuổi) và Lê Xuân Kỳ (46 tuổi, trú xã Kỳ Phong) về tội Hiếp dâm trẻ em.",
+    "Sau một thời gian điều tra, Công an huyện Kỳ Anh bắt giữ đối tượng Lô Thị Xuân Lý về hành vi mua bán người.",
+    "Ngày 26/6, sau khi dụ dỗ được Kha Thị Nhung (15 tuổi, trú huyện Thanh Chương) nhận lời đi làm bán quán cơm, Lý đưa em Nhung xuống TP. Vinh đồng thời gọi điện cho Kỳ và Trinh ra đón về.",
+    "8, do 2 nhân viên cũ nghỉ việc nên Trinh, Kỳ nhờ Lô Thị Lý tìm giúp một nhân viên mới về giúp việc, phục vụ tại quán cơm.",
+    "Vào ngày 26/6 tại quán cơm trá hình, sau khi Trinh và Kỳ nhậu xong đã ép Thảo - nhân viên phục vụ mới, đi vào phòng phía sau quán rồi khống chế hiếp dâm mặc mọi lời van xin.",
+    "Tiếp đó, Trinh đi vào phòng, dùng vũ lực, hiếp dâm em B. Sau đó, Trinh ra khỏi phòng, tiếp tục ngồi nhậu, còn Kỳ đi vào phòng, dọa nạt rồi thực hiện hành vi hiếp dâm em B. Tại cơ quan điều tra, bước đầu Trinh và Kỳ đã thừa nhận hành vi phạm tội của mình.",
+    "Theo thông tin điều tra, Trinh và Kỳ mở quán cơm trá hình tại xã Kỳ Phong để tổ chức hoạt động mại dâm.",
+    "Tại đây, Lý nhận từ Trinh và Kỳ 5 triệu đồng rồi “giao” B. cho hai người này đưa về xã Kỳ Phong."
+  ],
+  "final_summary": "<extra_id_0> Công an huyện Kỳ Anh (Hà Tĩnh) cho biết, vừa quyết định khởi tố bị can với Nguyễn Thành Trinh (36 tuổi, trú xã Kỳ Phong, Nghệ An) bắt giữ 2 người đàn ông này đã nhờ Lô Thị Xuân Lý tìm giúp một nhân viên mới phục vụ tại quán cơm. Ngày 23/6, sau khi dụ dỗ được Kha Thị"
+}

@@ -1,0 +1,19 @@
+{
+  "cluster_id": "Cluster_048",
+  "num_documents": 5,
+  "num_preprocessed_sentences": 166,
+  "num_selected_sentences": 10,
+  "selected_sentences": [
+    "SWIFT: ngân hàng đã bị thâm nhập Trong khi thông cáo ngày 15/5 của TPBank trích dẫn thông tin từ SWIFT cho rằng có thể đối tác của TPBank bị mã độc thâm nhập thì trước đó, thông cáo chính thức của SWIFT ngày 13/5 khẳng định tin tặc đã thâm nhập được vào môi trường của ngân hàng.",
+    "\"SWIFT không thể thay thế các thực hành ngân hàng thận trọng\", một cựu nhân viên SWIFT nói, nhấn mạnh rằng các ngân hàng nên xác thực các yêu cầu chuyển hoặc rút tiền như họ làm với các giao dịch ngoài hệ thống SWIFT.",
+    "Nếu hacker có thể đột nhập vào một ngân hàng yếu hơn, chúng có thể tạo yêu cầu giả để kéo tiền ra khỏi một nhà băng lớn.",
+    "BDA thừa nhận trong tài liệu nộp toà án hồi tháng Một vừa qua rằng họ đã phải mất hơn một tuần sau điện chuyển tiền lừa đảo đầu tiên mới phát hiện ra mất tiền.",
+    "Trong vụ trộm tại ngân hàng Banco del Austro, tiền được chuyển bởi ngân hàng Mỹ Wells Fargo dựa trên các tin nhắn SWIFT xác thực.",
+    "Hãng tin Reuters không thể xác định số lượng hoặc tần suất các vụ tấn công mạng liên quan đến SWIFT, hoặc các ngân hàng thường xuyên báo cáo với các quan chức SWIFT như thế nào.",
+    "SWIFT cảnh báo những kẻ tấn công rõ ràng là phải có kiến thức sâu sắc, tinh tế về các biện phát kiểm soát cụ thể trong các ngân hàng mục tiêu.",
+    "Tuy nhiên, SWIFT không có quy định đặc biệt nào yêu cầu các ngân hàng khách hàng của họ báo cáo về các vụ cướp tiền qua mạng.",
+    "Trong thông tin báo chí phát đi ngày Chủ nhật 15/5, ngân hàng TPBank giải thích trước đây họ sử dụng \"dịch vụ thuê ngoài của một đối tác để kết nối với hệ thống SWIFT qua các máy chủ của đối tác này đặt tại nước ngoài từ các máy trạm độc lập\".",
+    "Những kẻ tội phạm đứng sau các vụ cướp tiền như vậy đang khai thác sự sẵn sàng của các ngân hàng chấp thuận các yêu cầu của SWIFT thay vì thực hiện các thao tác bằng tay bổ sung hoặc kiểm tra tự động."
+  ],
+  "final_summary": "<extra_id_0> thông tin từ SWIFT cho rằng các ngân hàng đã bị thâm nhập vào môi trường tiền lừa đảo đầu tiên. Trong vụ trộm tại Ngân hàng Banco del Austro, tài liệu thông cáo ngày 13/5 cho biết có thể đối tác ủa TPBank bị mã độc tập xác thực các yêu cầu chuyển hoặc rút t"
+}

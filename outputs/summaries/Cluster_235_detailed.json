@@ -1,0 +1,19 @@
+{
+  "cluster_id": "Cluster_235",
+  "num_documents": 8,
+  "num_preprocessed_sentences": 101,
+  "num_selected_sentences": 10,
+  "selected_sentences": [
+    "Theo nhiều người dân chứng kiến vụ việc, vào thời điểm trên ngọn lửa bốc cháy dữ dội ở tầng 2 tòa nhà của siêu thị điện máy Kim Nguyên, ngọn lửa lớn kèm theo những tiếng nổ, khiến người dân vô cùng hoang mang.",
+    "Content: Vụ cháy xảy ra vào khoảng 1h ngày 2/6, tại siêu thị điện máy Kim Nguyên (nằm trên đường Trần Hưng Đạo, TP Đông Hà, tỉnh Quảng Trị).",
+    "Ngoài việc cứu được một phần máy móc thiết bị trong siêu thị điện máy, lực lượng chức năng còn ngăn không cho ngọn lửa lan sang các nhà xung quanh.",
+    "Siêu thị chứa hàng điện máy, điện lạnh, đồ gia dụng với chất liệu nhựa, xốp dễ bắt lửa khiến công tác chữa cháy gặp nhiều khó khăn.",
+    "Được biết, siêu thị điện máy Kim Nguyên là siêu thị lớn bậc nhất tỉnh Quảng Trị, được thành lập từ năm 1989.",
+    "Tuy nhiên, tại khu vực tầng 2 và 3 do ngọn lửa lớn và cấu trúc tòa nhà đặc biệt nên việc chữa cháy khó khăn.",
+    "Bên cạnh việc chữa cháy, lực lượng chức năng đã cố gắng đưa nhiều thiết bị, máy móc, hàng hóa (tivi, máy giặt…) chưa bị ngọn lửa làm hư hỏng ra bên ngoài nhằm giảm thiểu thiệt hại.",
+    "Theo thông tin ban đầu, ngon lửa bùng phát ở tầng hai sau đó lan sang tầng ba của siêu thị điện máy kể trên và thiêu rụi nhiều đồ điện tử - điện lạnh.",
+    "Nguyên nhân xảy ra vụ cháy siêu thị đang được lực lượng chức năng tỉnh Quảng Trị làm rõ.",
+    "Nhận tin báo, cảnh sát chữa cháy Quảng Trị điều nhiều phương tiện cùng khoảng 100 lính cứu hỏa đến hiện trường."
+  ],
+  "final_summary": "<extra_id_0> vụ cháy xảy vào khoảng 1h ngày 2/6, tại siêu thị điện máy Kim Nguyên (nằm trên đường Trần Hưng Đạo, TP Đông Hà) tỉnh Quảng Trị. Theo nhiều người dân chứng được vụ việc, lực lượng chức ăng đã cố gắng đưa nhiều máy móc thiết bị trong công tác chữa cháy khó kh"
+}

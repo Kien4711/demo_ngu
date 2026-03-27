@@ -1,0 +1,19 @@
+{
+  "cluster_id": "Cluster_203",
+  "num_documents": 5,
+  "num_preprocessed_sentences": 126,
+  "num_selected_sentences": 10,
+  "selected_sentences": [
+    "Tuy nhiên, mới đây một đề thi môn Kỹ năng chung về tư vấn pháp luật của trường Đại học Luật Hà Nội đã sử dụng chất liệu thơ vào đề thi khiến ai nấy đều bất ngờ.",
+    "Content: Đề thi ra một tình huống sau: Anh A, trong tâm trạng rất bất ổn đến Trung tâm Tư vấn pháp luật có yêu cầu tư vấn về vụ việc vừa xảy ra tại nhà anh.",
+    "Bên cạnh một số ý kiến băn khoăn, không ít người cho rằng người ra đề thi có óc hài hước và tình huống đưa ra cực kỳ hóc hiểm.",
+    "Theo ông Cương cho biết: “Đây là chuyên ngành khi ra đề thi phải có tình huống, có thể thông thường sẽ mô tả tình huống bằng văn xuôi truyền thống.",
+    "Tuy nhiên, chỉ khác nhau ở cách thức thể hiện phần tình huống được biến tấu cho khác lạ và thú vị, kích thích sự sáng tạo của người làm bài.",
+    "Đề thi được đưa lên mạng và đã thu hút sự quan tâm của nhiều người bởi lẽ từ trước đến nay, những bộ môn khô khan của ngành Luật ít khi có những đề thi dí dỏm như vậy.",
+    "Nếu đọc qua đề thì 99% người không có chuyên môn pháp luật sẽ suy luận ngay vấn đề ngoại tình, vấn đề nhảm nhí của xã hội.",
+    "Đây là đề thi hết học phần, môn “Kĩ năng chung về tư vấn pháp luật”,dành cho các sinh viên đang theo học văn bằng hai của trung tâm.",
+    "Chia sẻ về lý do vì sao Trung tâm quyết định ra đề thi cho một môn học khô khan bằng thơ, ông Cương cho biết, đề có thể viết bằng văn xuôi hoặc bằng thơ.",
+    "/ Anh A. cười ha hả…”… đó là một trong những khẩu thơ của Đề thi học phần môn Kỹ năng chung về tư vấn pháp luật của Trung tâm tư vấn Pháp luật - trường ĐH Luật Hà Nội."
+  ],
+  "final_summary": "<extra_id_0> đề thi ra một tình huống: Anh A, trong tâm trạng bất ổn đến Trung tâm Tư vấn pháp luật Hà Nội đã đưa lên mạng và đã thu hút nhiều người băn khoăn về vụ việc vừa xảy ra tại nhà anh. Đề thi được đưa ra lên Mạng với sự quan tâm của các người không có chuyên môn pháp"
+}

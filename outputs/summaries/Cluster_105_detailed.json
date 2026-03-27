@@ -1,0 +1,19 @@
+{
+  "cluster_id": "Cluster_105",
+  "num_documents": 6,
+  "num_preprocessed_sentences": 63,
+  "num_selected_sentences": 10,
+  "selected_sentences": [
+    "Content: Chiếc máy bay dự kiến có lịch trình bay từ thành phố lớn nhất của Thổ Nhĩ Kỳ, Istanbul, đến thành phố Kayseri, miền Trung nước này.",
+    "Hồi năm ngoái, một nhánh của lực lượng Đảng Công nhân người Kurd (PKK) nã pháo vào một sân bay ở Istanbul, làm một công nhân vệ sinh thiệt mạng và một người khác bị thương.",
+    "Content: Theo Reuters, 134 hành khách và phi hành đoàn trên chuyến bay đã được sơ tán, sau khi một lời nhắn đe dọa đánh bom đã được tìm thấy trên máy bay ngay trước khi máy bay cất cánh.",
+    "Hồi năm 2011, máy bay của Turkish Airlines khi đang trên hành trình Oslo đến Istanbul cũng đã bị không tặc tấn công buồng lái, đòi quay lại Oslo và dọa có bom.",
+    "Nhiều vụ nổ đã diễn ra tại các thành phố của Thổ Nhĩ Kỳ trong những tháng gần đây, bao gồm cả những khu đô thị lớn.",
+    "Máy bay dự kiến khởi hành vào lúc 15h50 (theo giờ địa phương) từ Istanbul tới Kayseri (miền trung Thổ Nhĩ Kỳ)”, thông cáo của hãng hàng không Turkish Airlines cho biết.",
+    "Hồi tháng 3 năm nay, 37 người đã thiệt mạng trong một vụ đánh bom gần xe buýt công cộng ở thủ đô Ankara của Thổ ​​Nhĩ Kỳ.",
+    "Khi máy bay chuẩn bị cất cánh, mẩu giấy ghi chú đã được phát hiện,ngay sau sau đó chiếc máy bay đã được chuyển hướng đến một khu vực đỗ tại sân bay, CNN Turk cho hay.",
+    "Vụ việc chỉ kết thúc khi tên không tặc bị các hành khách trên máy bay quật ngã và máy bay hạ cánh an toàn ở sân bay Ataturk.",
+    "Theo người phát ngôn trên, toàn bộ 134 người trên máy bay, bao gồm cả phi hành đoàn, đã được sơ tán."
+  ],
+  "final_summary": "<extra_id_0> hãng hàng không Turkish Airlines cho biết, máy bay dự kiến có lịch trình bay vào lúc 15h50 (the giờ địa phương) từ Istanbul đến thành phố Kayseri, miền Trung Thổ Nhĩ Kỳ. Hồi tháng 3 năm, một nhánh lực lượng Đảng Công nhân người Kurd (PKK) nã pháo ở một xe buýt công cộng ở thủ đô Ankara và dọa có"
+}

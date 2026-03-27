@@ -1,0 +1,19 @@
+{
+  "cluster_id": "Cluster_266",
+  "num_documents": 7,
+  "num_preprocessed_sentences": 102,
+  "num_selected_sentences": 10,
+  "selected_sentences": [
+    "Phát hiện đám cháy, người dân trong khu vực đã ngắt hệ thống điện khiến cánh cửa cuốn trong nhà này không mở ra được, vợ chồng cụ ông 70 tuổi mắc kẹt bên trong la hét, kêu cứu.",
+    "Các chiến sĩ vác dây ống, máy bơm chạy đến họng cứu hỏa cách căn nhà đang cháy hơn 100m để lấy nước chữa cháy.",
+    "Rất đông người dân đã dùng xà beng, búa phá cánh cửa hông, lao vào đám cháy nghi ngút khói cứu 2 người ra ngoài an toàn.",
+    "Sáng nay (3-6), công tác khám nghiệm hiện trường, điều tra nguyên nhân vụ cháy đang được cơ quan chức năng tiến hành.",
+    "Tuy nhiên, con hẻm nhỏ khiến xe chữa cháy phải đậu cách xa hiện trường hơn 500m.",
+    "Do hiện trường vụ cháy nằm sâu trong con hẻm nhỏ, xe chữa cháy không thể vào được nên cảnh sát phải kéo vòi rồng vào để chữa cháy.",
+    "Do điện bị ngắt nên cánh cửa cuốn của căn nhà không hoạt động, hai vợ chồng cụ già 70 tuổi bị mắc kẹt bên trong cầu cứu.",
+    "Content: Đêm 2/6, khói lửa bốc lên ngùn ngụt từ căn nhà trong hẻm 80, đường Dương Quảng Hàm, (quận Gò Vấp, TP.HCM).",
+    "Ngay sau đó người dân quanh đây liền dùng xà beng, búa phá cảnh cửa hông, lao vào đám cháy đưa vợ chồng cụ ông ra ngoài an toàn.",
+    "Thấy cháy lớn, người dân đã nhanh chóng ngắt hệ thống điện tổng bên ngoài khiến cửa cuốn của ngôi nhà không thể mở ra được, 2 vợ chồng cụ ông 70 tuổi bị kẹt lại bên trong la hét, kêu cứu giữa biển lửa rợp trời."
+  ],
+  "final_summary": "<extra_id_0> dân trong khu vực đã ngắt hệ thống điện khiến cánh cửa cuốn không mở ra được nên cảnh sát phải kéo dây ống, máy bơm chạy đến hiện trường hơn 500m để lấy nước chữa cháy. Đêm 2/6, khói lửa bốc lên ngùn ngụt từ căn nhà trong hẻm 80, đường Dương Quảng Hàm, (quận Gòấp"
+}

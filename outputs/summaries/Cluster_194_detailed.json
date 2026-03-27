@@ -1,0 +1,19 @@
+{
+  "cluster_id": "Cluster_194",
+  "num_documents": 6,
+  "num_preprocessed_sentences": 67,
+  "num_selected_sentences": 10,
+  "selected_sentences": [
+    "5, Tập đoàn Điện lực Việt Nam (EVN) phát đi thông cáo báo chí xin lỗi khách hàng sử dụng điện vì sự cố làm điện ở khu vực miền Trung và miền Nam bị gián đoạn đêm qua.",
+    "Sáng 31-5, Tổng Công ty truyền tải điện Quốc gia đã phát hiện được nguyên nhân có phóng điện do sét tại cột số 1903 khu vực Huế.",
+    "Content: Gần 20h ngày 30/5, do mưa to gió lớn đi kèm với sét đã làm bật 2 đường dây 500kV Hà Tĩnh – Đà Nẵng và Vũng Áng – Đà Nẵng khiến mất liên kết hệ thống điện.",
+    "Ngay sau sự cố, EVN cũng đã chỉ đạo các đơn vị khẩn trương kiểm tra và khắc phục sự cố, khôi phục lại việc cung cấp điện cho khách hàng.",
+    "Sau khi kiểm tra thực tế, Tổng công ty truyền tải điện Quốc gia cho biết, đoạn đường dây này do Công ty Cổ phần Sông Đà 11 thi công.",
+    "Đến 20 giờ 10 phút, được sự cho phép của Trung tâm Điều độ Hệ thống điện Miền Nam, EVN đã bắt đầu tái lập phụ tải các tuyến trung thế và thực hiện tái lập hoàn tất vào lúc 21 giờ 17 phút.",
+    "Content: Sáng 31-5, Tập đoàn Điện lực Việt Nam (EVN) đã phát đi thông cáo về sự cố đường dây 500kV Hà Tĩnh – Đà Nẵng và Vũng Áng – Đà Nẵng.",
+    "Ngay sau sự cố, Tập đoàn Điện lực Việt Nam (EVN) đã chỉ đạo các đơn vị khẩn trương kiểm tra và khắc phục sự cố, khôi phục lại cung cấp điện nhanh nhất cho khách hàng.",
+    "Sáng 31/5, Tập đoàn điện lực Việt Nam (EVN) đã phát đi thông tin xác nhận sự việc trên và cho biết nguyên nhân là do sét đánh.",
+    "Title: EVN xin lỗi khách hàng, tiết lộ nguyên nhân sự cố đường dây 500kV Source: Link: http://www."
+  ],
+  "final_summary": "<extra_id_0> ngày 30/5, Tập đoàn Điện lực Việt Nam (EVN) phát đi thông cáo báo chí xin lỗi khách hàng vì sự cố làm điện ở khu vực miền Trung và miền Nam bị gián đo đêm qua. Content: Sáng 31-5, Tổng công ty truyền tải điện Quốc gia đã công bố các đường dây 500kV Hà Tĩnh – Đà Nẵng và Vũ"
+}

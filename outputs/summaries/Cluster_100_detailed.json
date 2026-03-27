@@ -1,0 +1,19 @@
+{
+  "cluster_id": "Cluster_100",
+  "num_documents": 5,
+  "num_preprocessed_sentences": 72,
+  "num_selected_sentences": 10,
+  "selected_sentences": [
+    "Cầu Ô Rô thuộc dự án đầu tư xây dựng đường ô tô đến trung tâm xã Đất Mũi, cầu mới thông xe kỹ thuật đầu năm 2016, chưa được nghiệm thu.",
+    "Mặt khác, cầu Ô Rô xây cách ngã ba Đình khoản 150 m, sông sâu, nước chảy siết đã gây mất ổn định, kéo gãy trụ cầu, dịch chuyển lớn khối lượng đất đá sạt lở.",
+    "Content: Chiều ngày 9/8, nguồn tin của PV Dân trí cho biết, ông Lê Thành Huấn- Phó Giám đốc Sở Giao thông Vận tải (GTVT) tỉnh Cà Mau- vừa ký báo cáo gửi UBND tỉnh Cà Mau, đồng thời đề xuất hướng xử lý công trình cầu Ô Rô bị đổ sập vào ngày 5/8.",
+    "Theo đánh giá sơ bộ, nguyên nhân xảy ra sự cố sập cầu là do mố A cầu Ô Rô chỉ cách mố B cầu Cái Dày (cũng thuộc dự án này) khoảng hơn 50 m, đường đầu cầu đi trên bãi bồi giữa hai tuyến sông có địa chất rất yếu.",
+    "\"Với chiều cao đắp khá lớn, khi đường đầu cầu bị sạt lở với khối lượng lớn, đất đẩy ra phía sông làm mất ổn định và gãy cọc, kéo theo sập 2 nhịp cầu\", báo cáo 1179 nêu.",
+    "Theo báo cáo nhà thầu thi công là Cty TNHH Sử Thành Phú và người dân xung quanh, sự cố sụp đổ cầu Ô Rô xảy ra lúc 1 giờ 25 phút ngày 5/8.",
+    "Cán bộ khảo sát đưa ra nhận định ban đầu là cầu Ô Rô xây trên nền địa chất yếu, cách cầu Cái Dày 50 m thuộc chung dự án đường ô- tô về Đất Mũi.",
+    "Tại hiện trường, một mố cầu, trụ cầu và 2 nhịp cầu đã bị gãy, đổ xuống sông.",
+    "Từ đó, Sở GTVT đề xuất UBND tỉnh Cà Mau xem xét, chỉ đạo thành lập tổ điều tra sự cố để giám định nguyên nhân sập cầu Ô Rô.",
+    "Hơn nữa, cầu bắc qua kênh Ô Rô chỉ cách ngã ba Đình khoảng 150 m, do sông sâu, nước chảy mạnh nên đường đầu cầu có nguy cơ mất ổn định cao."
+  ],
+  "final_summary": "<extra_id_0> ông Lê Thành Huấn- Phó Giám đốc UBND tỉnh Cà Mau- đề xuất hướng xử lý công trình cầu Ô Rô bị đổ ập vào ngày 5/8. Theo báo cáo 1179, nhà thầu công xây dựng đường ô tô đến trung tâm xã Đất Mũi (Cà Mau) đã đề nghị điều tra về nguyên nhân xảy cố"
+}

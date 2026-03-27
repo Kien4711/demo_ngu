@@ -1,0 +1,19 @@
+{
+  "cluster_id": "Cluster_278",
+  "num_documents": 7,
+  "num_preprocessed_sentences": 76,
+  "num_selected_sentences": 10,
+  "selected_sentences": [
+    "Content: Ngân hàng Nhà nước đã chính thức phát đi thông báo cho biết từ ngày 6/6/2016, việc bán tiền lưu niệm \"Kỷ niệm 65 năm thành lập Ngân hàng Việt Nam\" tại tất cả các điểm bán sẽ kết thúc.",
+    "Không công bố số lượng tiền bán ra cụ thể, nhưng NHNN cho biết: “Số lượng tiền lưu niệm phát hành lần này chủ yếu được bán rộng rãi cho nhiều tổ chức, đơn vị trong, ngoài ngành và trên 20.",
+    "Các đơn vị cũng tài trợ kinh phí về giấy, mực in, thiết bị bảo an… Tiền lưu niệm được in tại Nhà máy In tiền Quốc gia Việt Nam.",
+    "Kể từ ngày 12/4 tại Hà Nội và từ 22/4 tại TPHCM, NHNN Việt Nam đã tổ chức bán tiền lưu niệm mệnh giá 100 đồng, phát hành vào dịp kỷ niệm 65 năm thành lập ngành Ngân hàng Việt Nam.",
+    "Tiền lưu niệm 100 đồng được phát hành nhân kỷ niệm 65 năm ngày thành lập Ngân hàng Nhà nước Việt Nam (6/5/1951-6/5/2016).",
+    "Content: Theo NHNN, trong thời gian NHNN tổ chức bán tiền lưu niệm, tờ tiền mệnh giá 100 đồng nhận được sự quan tâm và đánh giá cao của nhiều tổ chức, cá nhân trong và ngoài nước.",
+    "Ngay sau khi có thông tin NHNN tổ chức bán tiền lưu niệm, rất đông người dân đã đổ xô đến các điểm bán tại số 16 Tông Đản (Hà Nội), thậm chí liên lục có đoàn người xếp hàng từ sáng sớm để được vào mua tiền.",
+    "Content: Đồng tiền lưu niệm đã nhận được sự quan tâm và đánh giá cao của nhiều tổ chức, cá nhân trong và ngoài nước.",
+    "Trước đó, Ngân hàng Nhà nước đã tổ chức bán tiền lưu niệm tại thành phố Hà Nội từ ngày 12/4/2016 và tại thành phố Hồ Chí Minh từ ngày 22/4/2016.",
+    "Theo đánh giá của Ngân hàng Nhà nước, đồng tiền lưu niệm đã nhận được sự quan tâm và đánh giá cao của nhiều tổ chức, cá nhân trong và ngoài nước."
+  ],
+  "final_summary": "<extra_id_0> tổ chức bán tiền lưu niệm mệnh giá 100 đồng, phát hành vào ngày 6/6/2016. Từ ngày 12/4 tại Hà Nội và TPHCM, NHNN Việt Nam đã chính thức phát đi thông báo từ 22/4, việc bán gần 100 đồng được bán rộng rãi cho nhiều đơn vị trong và ngoài ngành và trên 20. Các điểm bán đã kết thúc"
+}

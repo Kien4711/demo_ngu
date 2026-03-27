@@ -1,0 +1,19 @@
+{
+  "cluster_id": "Cluster_107",
+  "num_documents": 9,
+  "num_preprocessed_sentences": 146,
+  "num_selected_sentences": 10,
+  "selected_sentences": [
+    "Trong khi đó, theo truyền hình quốc gia Syria, một trong số các vụ nổ ở Tartus là đánh bom xe, một vụ khác là đánh bom liều chết.",
+    "Theo Ikhbariya TV, ba vụ nổ xảy ra gần ga tàu thành phố Jableh, trong khi hãng thông tấn RIA Novosti đưa tin về vụ nổ thứ tư xảy ra ở khoa cấp cứu một bệnh viện địa phương.",
+    "Content: Phiến quân Nhà nước Hồi giáo tự xưng (IS) đã lên tiếng nhận trách nhiệm, tuyên bố mục điêu mà nhóm nhắm tới là các thành viên cộng đồng dân tộc thiểu số Alawite, theo Reuters.",
+    "Latakia là vùng lãnh thổ do chính quyền Syria kiểm soát, đồng thời là nơi đặt các căn cứ quân sự của Nga ở nước này.",
+    "Content: Kênh truyền hình Ikhbariya TV của Syria đưa tn, hơn 20 người bị nghi đã thiệt mạng sau khi 7 vụ nổ liên tiếp xảy ra ở 2 thành phố duyên hải Jableh và Tartus, thuộc tỉnh Latakia của Syria hôm nay.",
+    "Tôi sốc khi thấy rằng chúng tôi vẫn đang ở trung tâm của cuộc chiến\" - sinh viên Mohsen Zayyoud tại Jableh chia sẻ.",
+    "Bộ trưởng thông tin Syria Omran al-Zoubi cho hay quân khủng bố đã phải chuyển hướng dùng bom để tấn công dân thường thay vì đối đầu trực tiếp trên chiến trường.",
+    "Đài truyền hình quốc gia Ikhbariya của Syria quay hiện trường một vụ đánh bom cho thấy khói bóc lên và nhiều xe cộ bị cháy.",
+    "Đài quan sát này cũng cho biết, ba trong bốn vụ nổ còn lại được ghi nhận ở gần 1 nhà ga xe lửa địa phương tại thành phố ven biển Jableh.",
+    "Còn Jableh, nằm giữa Tartus và TP Latakia, nơi có căn cứ không quân Hmaimim mà Nga đã sử dụng tiến hành các cuộc không kích các nhóm phiến quân."
+  ],
+  "final_summary": "<extra_id_0> Syria đưa tin về vụ nổ thứ tư xảy gần ga tàu thành phố Jableh và Tartus, thuộc tỉnh Latakia, Syria hôm nay. Theo RIA Novosti, một trong số các vụ đánh bom liều chết đã thiệt thiệt mạng ở Jableh. Theo Reuters, các người bị nghi đã tại trung tâm của Syria đã phải chuyển hướng bom"
+}

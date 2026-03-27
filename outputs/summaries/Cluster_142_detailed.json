@@ -1,0 +1,19 @@
+{
+  "cluster_id": "Cluster_142",
+  "num_documents": 8,
+  "num_preprocessed_sentences": 255,
+  "num_selected_sentences": 10,
+  "selected_sentences": [
+    "Người làm dự án thì vẽ ra hoành tráng, trong khi người trả nợ thì còng lưng mà trả, dự án chậm là phải”, Bí thư Thành ủy Đinh La Thăng nhận định.",
+    "Ông Long trả lời: “Hiện nay các trường thuộc ĐHQG TPHCM cung cấp nhân lực.",
+    "Một lần nữa, Bí thư Thăng nhấn mạnh Công viên phần mềm Quang Trung phải kết hợp với các trường đại học để đào tạo nguồn nhân lực để đáp ứng nhu cầu hội nhập.",
+    "Bí thư Thăng nhấn mạnh: “Không phải các trường bảo thủ mà mình chưa có cơ chế.",
+    "Tại công trường ga Nhà hát lớn TP, ông Hoàng Như Cương, Phó trưởng BQL đường sắt đô thị TP HCM, báo cáo tiến độ toàn tuyến metro số 1 đã hoàn thành được 50% nhưng gói thầu ga Bến Thành vẫn chưa triển khai được.",
+    "Content: Tại buổi làm việc với Công viên phần mềm Quang Trung ngày 28/5, nghe Giám đốc Lâm Nguyễn Hải Long báo cáo khó khăn do vướng mắc cơ chế, Bí thư Thành uỷ Đinh La Thăng nói: \"Nếu vướng thì các anh phải trình bày chứ.",
+    "Bí thư Thành uỷ cũng đánh giá cơ chế phối hợp của doanh nghiệp hiện chưa tốt: \"Người ta nói 2 người Nhật làm việc tốt hơn 2 người Việt Nam, vì chúng ta phối hợp không tốt.",
+    "Ông Long phân trần: “Mấy năm trước ngành bất động sản “nóng” quá nên sinh viên không hướng vào đây”.",
+    "Bởi TP HCM là thị trường rất lớn đang triển khai chính quyền điện tử, áp dụng công nghệ thông tin trong y tế, giao thông, đô thị, chống tội phạm\", ông Thăng cho hay.",
+    "Nhà nước thì mới thụ động như thế Ông Long cũng cho biết, việc đầu tư hạ tầng công nghệ vẫn chưa hoàn chỉnh do cơ chế xin vốn phải chạy “lòng vòng” khắp các sở-ngành."
+  ],
+  "final_summary": "<extra_id_0> Công viên phần mềm Quang Trung ngày 28/5, nghe Giám đốc Lâm Nguyễn Hải Long, Phó trưởng BQL đường sắt đô thị TPHCM, báo cáo khó khăn vướng cơ chế, Bí thư Thành uỷ Đinh La Thăng nhấn mạnh: “Nếu vướng thì các anh phải trình bày được các trường đại học để đào tạo nguồn nhân lực"
+}

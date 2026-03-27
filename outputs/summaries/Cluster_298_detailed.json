@@ -1,0 +1,19 @@
+{
+  "cluster_id": "Cluster_298",
+  "num_documents": 6,
+  "num_preprocessed_sentences": 81,
+  "num_selected_sentences": 10,
+  "selected_sentences": [
+    "Sau khi hạ cánh tại sân bay Domodedovo vào lúc 13h50 chiều 2-6, điều phối viên đã thông báo với các phi công rằng, nên chờ đợi khi một máy bay khác cũng bay từ St Petersburg rời khỏi đường băng.",
+    "Theo số liệu sơ bộ, sự cố đã xảy ra vì chiếc máy bay Airbus 319 với tất cả các hành khách đã đứng quá lâu trên đường băng với các động cơ bị tắt.",
+    "Title: Máy bay chở gần 150 hành khách sụt xuống hố ngay khi đáp xuống sân bay Source: Link: http://dantri.",
+    "Các nhân viên sân bay đã quyết định sơ tán toàn bộ hành khách và máy bay sau đó mới được kéo về bãi đỗ.",
+    "Pravda dẫn lời cảnh sát cho biết: “Máy bay đã nhường cho máy bay khác cất cánh trước và đang trong lúc đợi để được hướng dẫn đỗ vào vị trí.",
+    "Theo đó, sự cố xảy ra khi chiếc máy bay Airbus 319 của Hãng hàng không S7 Airlines hoàn thành chuyến bay từ St Petersburg đến Matxcơva với 147 hành khách.",
+    "Sau 2 phút chờ đợi, đường băng dưới bánh máy bay bắt đầu bị sụp xuống, khiến máy bay bị tụt xuống hố.",
+    "Content: Theo những tin tức mới nhất báo Dân Trí trích từ nguồn Pravda, vụ tai nạn hy hữu xảy ra vào hôm qua ngày 2/6, kkhi đường băng ở sân bay quốc tế Domodedovo ở Moscow (Nga) bất ngờ sụt lún thành hố lớn dưới sức nặng của một máy bay chở 147 hành khách.",
+    "Các chuyên gia cho biết, lợp nhựa của đường băng đã bị hỏng do máy bay đỗ quá lâu với động cơ đã bị tắt.",
+    "Các nhân viên của sân bay đã quyết định sơ tán các hành khách, đưa họ đến nhà ga."
+  ],
+  "final_summary": "<extra_id_0> bị tắt khi đáp xuống sân bay quốc ế Domodedovo ở Moscow. Theo những tin tức báo dân Trí trích từ nguồn Pravda, vụ tai nạn hy hữu xảy vào lúc 13h50 chiều 2-6, điều phối viên đã thông báo với các phi công cho biết nên chờ đợi khi một máy bay khác rời khỏi đường băng và"
+}

@@ -1,0 +1,19 @@
+{
+  "cluster_id": "Cluster_152",
+  "num_documents": 10,
+  "num_preprocessed_sentences": 241,
+  "num_selected_sentences": 10,
+  "selected_sentences": [
+    "Vụ hãm hiếp gây sốc này đã lan truyền rộng rãi sau khi một số tài khoản Twitter đã đăng tải hình ảnh và video cô gái trong tình trạng khỏa thân, khiến dư luận sục sôi.",
+    "Ngày 27/5, cảnh sát Brazil đã bắt giữ 4 người đàn ông, trong đó có cả người yêu của cô gái.",
+    "Theo một tuyên bố mà người ta nói là cô gái đã cung cấp cho cảnh sát thì cô tỉnh dậy vào Chủ Nhật, thân thể bị thương tổn và trần truồng, và đã tự tìm đường về nhà.",
+    "Một chiến dịch trực tuyến chống lại những gì các nhà vận động gọi là “văn hóa hiếp dâm ở Brazil” đã được phát động.",
+    "Phát biểu với các phương tiện truyền thông địa phương, bà của thiếu nữ cho biết gia đình cô bé đã xem đoạn video và khóc.",
+    "Vài ngày sau, một đoạn băng kéo dài 40 giây về vụ cưỡng bức đã được tung lên mạng xã hội, trong đó các thủ phạm khoe khoang rằng cô gái đã bị hãm hiếp bởi khoảng 30 người đàn ông.",
+    "Đến nay, nhà chức trách mô tả vụ hiếp dâm xảy ra vào hôm 21.",
+    "Các nghi can được xác định là hơn 30 người đàn ông vũ trang, bao gồm bạn trai của thiếu nữ.",
+    "Thật đau khổ, thật là một chuyện đáng buồn\" bà trả lời tờ Folha de S.Paulo.",
+    "Việc sử dụng súng tại thành phố Rio khá phổ biến và gây ra nỗi lo cho phụ nữ tại đây."
+  ],
+  "final_summary": "<extra_id_0> vụ hiếp dâm xảy vào hôm 21/5, cảnh sát Brazil đã bắt giữ 4 người đàn ông vũ trang và bị thương tổn và trần truồng và đã tự tìm đường về nhà. Ngày 27/5, một đoạn băng kéo dài 40 giây và khóc lên mạng xã hội đã đăng tải hình ảnh và video cô gái trong"
+}

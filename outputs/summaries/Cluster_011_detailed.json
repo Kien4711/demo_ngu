@@ -1,0 +1,19 @@
+{
+  "cluster_id": "Cluster_011",
+  "num_documents": 5,
+  "num_preprocessed_sentences": 69,
+  "num_selected_sentences": 10,
+  "selected_sentences": [
+    "Các sinh viên cho biết, đã tự tay làm những đài sen bằng giấy để tỏ lòng tưởng nhớ, biết ơn những người hiến xác cho bộ môn Giải phẫu học.",
+    "Content: Ngày 19/5, Khoa Y dược (ĐH Đà Nẵng) tổ chức lễ Macchabée tri ân những người đã hiến xác cho công tác giáo dục và y khoa.",
+    "Bộ môn giải phẫu học được đưa vào giảng dạy thực hành cho sinh viên bác sĩ đa khoa, hệ liên thông, tại Khoa Y dược ĐH Đà Nẵng khóa 2011-2015 và khóa 2012-2016.",
+    "Tiếp đó, Khoa y dược tiếp tục nhận 2 tiêu bản nhân thể mới và với sự giúp đỡ của Trung tâm Pháp y TP, Đà Nẵng đã đặt 2 tiêu bản nhân thể mới vào bộ môn giải phẩu học.",
+    "Tại đây, các bạn sinh viên đã được thầy cô trong khoa ôn lại lịch sử phát triển của ngành y khoa và bộ môn giải phẫu học.",
+    "Được biết, từ năm 2007, Khoa Y dược – Đại học Đà Nẵng đã phối hợp với ĐH Y dược TPHCM tuyển sinh đào tạo y khoa.",
+    "Đây là lần đầu tiên khoa y dược Đại học Đà Nẵng tổ chức lễ Macchabée.",
+    "Tại Lễ tri ân, những cán bộ, giảng viên và sinh viên Khoa Y dược thành kính dâng hoa, hương tưởng nhớ công lao những người thầm lặng hiến xác vì sự phát triển y học.",
+    "Đặc biệt là sự đóng góp của những thi hài người hiến xác là rất lớn và có ý nghĩa đối với ngành y khoa.",
+    "Tên của lễ được đặt theo tên của bác sĩ Judas Macchabée người Pháp, người đã cùng đồng nghiệp và học trò lén đào mộ, lấy trộm tử thi mới đem chôn hoặc đưa xác chết vô thừa nhận ngoài đường về bí mật giấu trong hầm rượu để mổ xẻ, tìm hiểu các quy luật vận động..."
+  ],
+  "final_summary": "<extra_id_0> các sinh viên đã tự tay làm những đài bằng giấy để tỏ lòng tưởng nhớ công tác giáo tạo y khoa và bộ môn giải phẫu học tại Khoa Y dược ĐH Đà Nẵng tổ chức lễ Macchabée. Tại Lễ tri ân, các cán bộ, giảng viên Khoa y dược đã nhận 2 tiêu b"
+}

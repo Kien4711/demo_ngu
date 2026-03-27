@@ -1,0 +1,19 @@
+{
+  "cluster_id": "Cluster_212",
+  "num_documents": 7,
+  "num_preprocessed_sentences": 232,
+  "num_selected_sentences": 10,
+  "selected_sentences": [
+    "Theo các doanh nghiệp kinh doanh xăng dầu đầu mối, cần có lộ trình dài hơn để thực hiện chỉ đạo của Chính phủ về việc 100% cửa hàng trên địa bàn Hà Nội có kinh doanh xăng E5.",
+    "“Vì Chỉ thị là “phấn đấu” nên từ 1/6 chúng ta chưa thể loại bỏ hoàn toàn xăng RON A92, mà cần có thời gian để doanh nghiệp và người dân dần thay thế xăng RON A92 thành E5”, một lãnh đạo Bộ Công Thương nói.",
+    "Được biết, tháng 4-2016, nhà máy sản xuất ethanol Dung Quất (Quảng Ngãi), một trong 7 nhà máy đủ điều kiện sản xuất ethanol để phối trộn xăng sinh học E5 đã ngừng sản xuất.",
+    "Mặc dù triển khai từ cuối năm 2014, người tiêu dùng cũng đã bắt đầu quen với việc sử dụng xăng sinh học, nhưng đến nay, việc đẩy mạnh tiêu thụ loại xăng này vẫn còn gặp nhiều khó khăn.",
+    "Theo đánh giá, xăng sinh học E5 là sản phẩm có nhiều lợi thế về bảo vệ môi trường, chất lượng, giá bán...",
+    "Đối với các tỉnh, thành phố trực thuộc Trung ương khác, đến ngày 1/6/2016 đạt tối thiểu 50% số lượng cửa hàng bán lẻ xăng dầu tại địa phương bán xăng E5 và 50% lượng xăng RON A92 được thay thế bằng xăng E5.",
+    "Doanh nghiệp xin lùi thời gian Việc lắp đặt và tiêu thụ xăng E5 còn gặp nhiều khó khăn nên một số doanh nghiệp đã chuyển đổi ngược, ngừng bán xăng E5, quay lại bán xăng RON 92.",
+    "Trong khi đó, người dân vẫn chưa hiểu rõ chất lượng của xăng E5 và lo ngại trong quá trình sử dụng phương tiện.",
+    "Ông La Minh Chung, cửa hàng trưởng Cửa hàng xăng dầu số 1 cho biết, hiện nay sản lượng xăng E5 bán ra tăng gấp 3 lần so với thời điểm mới triển khai.",
+    "Tuy nhiên, Bộ Công Thương đã chỉ đạo các điểm kinh doanh xăng dầu tại 8 tỉnh, thành phố bắt buộc phải bán xăng E5 và hạn chế dần xăng RON A92."
+  ],
+  "final_summary": "<extra_id_0> cần có lộ trình dài hơn để thực hiện Chỉ đạo này. Theo đánh giá, xăng sinh học E5 là sản phẩm có nhiều lợi ích về bảo vệ môi trường, chất lượng, giá bán... Theo các doanh nghiệp kinh doanh ethanol đầu tối, từ 1/6, các nhà máy đủ điều kiện tại địa bàn Hà Nội và"
+}

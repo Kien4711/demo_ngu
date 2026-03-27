@@ -1,0 +1,28 @@
+# Core ML Libraries
+transformers>=4.30.0
+torch>=2.0.0
+sentencepiece>=0.1.99
+
+# Vietnamese NLP
+underthesea>=6.8.0
+py_vncorenlp
+vncorenlp
+
+# Evaluation Metrics
+rouge-score>=0.1.2
+sacrebleu>=2.3.0
+
+# Data Processing
+pandas>=2.0.0
+numpy>=1.24.0
+scikit-learn>=1.3.0
+
+# Utilities
+tqdm>=4.65.0
+jupyter>=1.0.0
+ipywidgets>=8.0.0
+matplotlib>=3.7.0
+seaborn>=0.12.0
+
+# Optional: For BARTpho
+fairseq>=0.12.0

@@ -1,0 +1,19 @@
+{
+  "cluster_id": "Cluster_103",
+  "num_documents": 6,
+  "num_preprocessed_sentences": 91,
+  "num_selected_sentences": 10,
+  "selected_sentences": [
+    "\"Điều đó tùy thuộc vào quyết định của lãnh đạo tối cao của tôi về việc có gặp mặt hay không nhưng tôi nghĩ ý kiến của ông Trump hay cuộc nói chuyện vừa qua là điều vô nghĩa\" - đại sứ Triều Tiên tại LHQ So Se Pyong nói với Hãng Reuters.",
+    "Content: Ngày 18/5, ứng viên Tổng thống Mỹ Donald Trump đã tuyên bố sẵn sàng gặp, đàm phán với Nhà lãnh đạo Triều Tiên Kim Jong-un trong trường hợp đắc cử.",
+    "Ông So nói Triều Tiên sẽ không chia sẻ công nghệ hạt nhân với những nước khác: “Là một quốc gia có trách nhiệm, chúng tôi gìn giữ và theo sát quy tắc không phổ biến công nghệ hạt nhân”.",
+    "Ông So, người cũng là đại sứ Triều Tiên tại hội nghị Liên Hợp Quốc về giải trừ quân bị, tái khẳng định rằng nước này đã sẵn sàng quay lại cuộc đàm phán 6 bên đang bị đình chỉ về chương trình hạt nhân.",
+    "Content: Trong một cuộc phỏng vấn với Reuters tuần trước, ông Trump cho hay sẵn sàng đàm phán với ông Kim để dừng chương trình hạt nhân của Triều Tiên.",
+    "Trước đó, trong một cuộc phỏng vấn với Reuters hồi tuần trước tại New York, tỉ phú Trump tuyên bố ông sẵn sàng nói chuyện với lãnh đạo Triều Tiên trong một nỗ lực nhằm ngăn chặn chương trình hạt nhân của nước này cũng như đề xuất một sự thay đổi lớn trong chính sách của Mỹ đối với quốc gia này.",
+    "\"Là một nhà nước hạt nhân có trách nhiệm, chúng tôi sẽ không bao giờ sử dụng vũ khí hạt nhân trước\", đại sứ cho biết.",
+    "Title: Đại sứ Triều Tiên bác đề xuất gặp lãnh đạo Kim Jong Un của tỷ phú Trump Source: Link: http://dantri.",
+    "Đối với Hàn Quốc, chúng tôi đã đề nghị một cuộc đàm phán quân sự cấp cao nhưng họ từ chối” – ông So tiết lộ.",
+    "Trong khi Trung Quốc và Nga ủng hộ ý tưởng này thì Mỹ và đồng minh gồm Hàn Quốc, Nhật Bản phản đối."
+  ],
+  "final_summary": "<extra_id_0> ông Trump tuyên bố sẵn sàng gặp mặt với ông Kim Jong-un trong trường hợp đắc tử. Ông Trump cho hay ông sẽ quay cuộc đàm phán 6 bên đang bị đình chỉ về chương trình hạt nhân với Triều Tiên để dừng quân bị. Tuy nhiên, điều đó tùy thuộc vào quyết định củ"
+}

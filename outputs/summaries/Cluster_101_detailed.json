@@ -1,0 +1,19 @@
+{
+  "cluster_id": "Cluster_101",
+  "num_documents": 5,
+  "num_preprocessed_sentences": 97,
+  "num_selected_sentences": 10,
+  "selected_sentences": [
+    "Content: Ngày 8-8, Công an TP Móng Cái cho biết đã mời những người liên quan, nhân chứng vụ cháy cây xăng Ka Long đến làm việc, lấy lời khai.",
+    "Sau khi kiểm tra, đối chiếu sổ sách và số lượng xăng trên xe bồn, Lê Văn Hải (nhân viên giao nhận hàng cây xăng) cùng với Hiếu (phụ xe bồn) tiến hành bơm xăng xuống bể chứa.",
+    "Sau đó, phụ xe bồn nhìn thấy ngọn lửa bắt vào đầu vòi bơm nên đã đóng van xăng và cùng anh Hải dùng bình bọt dập lửa, nhưng bất thành.",
+    "Tinh thần quên mình chữa cháy, đảm bảo an toàn tính mạng, tài sản nhân dân xung quanh khu vực, của cán bộ chiến sĩ Phòng Cảnh sát PCCC số 1 đã được đông đảo nhân dân thành phố Móng Cái ghi nhận, khâm phục.",
+    "Trước khi bơm, anh Hiếu phát hiện gia đình anh Trường đang làm lễ cúng trong nhà và trước đầu xe khách BKS 14B - 01439 nên đã hỏi anh Hải, anh Hải trả lời cứ bơm bình thường.",
+    "Sau hơn 3 giờ chữa cháy liên tục, đến khoảng 20h30 cùng ngày, đám cháy cơ bản đã được khống chế.",
+    "500 lít xăng A92 bốc cháy dữ dội, phía dưới đất là hầm hai bể chứa nhiên liệu của cây xăng, rất may không phát nổ.",
+    "Xe do anh Trường và vợ là Lại Thị Hằng (39 tuổi, trú xã Phương Trung, Thanh Oai, Hà Nội) cùng quản lý, điều hành.",
+    "Thông tin từ Công an TP Móng Cái cho biết, cửa hàng xăng dầu trên thuộc sở hữu của Công ty TNHH Hải Tân, từ trưa ngày 7/8, cửa hàng không còn xăng bán cho khách.",
+    "Qua khai thác nhanh, anh chị Trường - Hằng thừa nhận việc thắp hương, đốt vàng mã nhưng cho rằng sau khi đốt xong vàng mã đã đổ nước vào đống tro nên không còn tàn lửa."
+  ],
+  "final_summary": "<extra_id_0> Công an TP Móng Cái cho biết đã mời những người liên quan, nhân chứng vụ cháy cây xăng Ka Long đến làm việc lấy lời khai. Ngày 8-8, Phòng Cảnh sát PCCC số 1 đã tổ chức bơm xe bồn BKS 14B - 01439 và phụ xe khách Lê Văn Hải (nhân viên giao nhận hàng) và các nhân viên li"
+}

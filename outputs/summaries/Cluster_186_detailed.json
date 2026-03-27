@@ -1,0 +1,19 @@
+{
+  "cluster_id": "Cluster_186",
+  "num_documents": 6,
+  "num_preprocessed_sentences": 135,
+  "num_selected_sentences": 10,
+  "selected_sentences": [
+    "\"UBND TP cần nghiên cứu giải pháp xây dựng hệ thống hồ chứa nước gia đình, hồ điều tiết ở các cụm dân cư để giảm lượng nước mưa\", ông Cang đề xuất.",
+    "Phía công ty này đề xuất thành phố khẩn trương thực hiện mô hình “Kè hở áp lực cột nước thấp quy mô cận thực tế\" trên các nhánh sông phù hợp thuộc hệ thống sông Soài Rạp, Lòng Tàu và Đồng Tranh.",
+    "Mong đơn vị tiếp thu ý kiến của các sở, ngành và nhà khoa học để hoàn chỉnh và thành phố sẽ nghiệm thu, xem đây là một giải pháp kỹ thuật để chống ngập”, ông Phong nói.",
+    "Việc giảm triều để ngăn ngập chỉ là bước đầu, phía công ty chưa đưa ra con số cụ thể về kỹ thuật, hạ tầng và tác động đến kinh tế.",
+    "Kết luận buổi làm việc, ông Nguyễn Thành Phong - Chủ tịch UBND TP HCM cho rằng, ngập nước là bức xúc của người dân TP HCM và chống ngập là 1 trong 7 chương trình trọng tâm đột phá của thành phố.",
+    "Trước mắt, thành phố đã triển khai dự án xây dựng hệ thống cống thoát nước, nạo vét kênh rạch để giảm tình trạng ngập nước trong mùa mưa năm nay.",
+    "“Vì TP.HCM nằm trong vùng Đông Nam Bộ có liên kết hệ thống thủy văn phức tạp, địa chất phức tạp, ngoài ra còn phải đối mặt với hiện tượng nước biển dâng.",
+    "Vì vậy, vị Chủ tịch UBND TP HCM đã đề nghị công ty EPT tiếp thu ý kiến các sở ngành để hoàn thiện thêm đề án.",
+    "Ông Phong khẳng định, “đề án chống ngập” mới chỉ là ý tưởng khoa học chứ chưa phải là dự án để thành phố đưa vào triển khai thì hết ngập.",
+    "“Tôi đã lắng nghe rất kỹ phần trình bày nhưng đây chưa phải là dự án để thành phố hết ngập; cũng không nói rõ là giảm ngập bao nhiêu, tác động thế nào đến môi trường, người dân…Ý tưởng này chỉ là vấn đề nước triều lên."
+  ],
+  "final_summary": "<extra_id_0> ông Nguyễn Thành Phong - Chủ tịch UBND TP HCM cho rằng ngập nước là bức xúc của người dân TPHCM và chống ngập là một trong 7 chương trình trọng tâm đột phá trong thành phố. Theo đó, ông Cang đề xuất các công ty xây dựng hệ thống hồ chứa nước gia đình, hồ điều tiết ở các cụm dân cư"
+}

@@ -1,0 +1,19 @@
+{
+  "cluster_id": "Cluster_180",
+  "num_documents": 6,
+  "num_preprocessed_sentences": 115,
+  "num_selected_sentences": 10,
+  "selected_sentences": [
+    "Theo giới truyền thông, tiền vệ thuộc biên chế câu lạc bộ Dortmund đã bị dính chấn thương háng và không kịp bình phục để tham dự ngày hội bóng đá lớn nhất châu Âu.",
+    "Content: Ngày hôm qua, HLV J.Low đã chính thức chốt danh sách 23 cầu thủ Đức tham dự Euro 2016.",
+    "Trước đó, Marco Reus trong bối cảnh chấn thương háng nhưng vẫn góp mặt trong trận Chung kết Cúp Đức mà Bayern Munich vượt qua Dortmund sau loạt luân lưu.",
+    "Đây là lần thứ hai, Marco Reus lỡ hẹn một giải đấu lớn với tuyển Đức.",
+    "Sau đó, tiền vệ 27 tuổi này đã được HLV Joachim Low gọi lên tuyển và anh bắt đầu bước vào chế độ điều trị chấn thương đặc biệt.",
+    "Hồi 2014, anh cũng đã bỏ lỡ World Cup vì lí do tương tự: \"Cậu ấy có vấn đề lớn về sức khỏe và chỉ có thể chạy thẳng vào lúc này\" – HLV Joachim Low buồn bã thông báo với truyền thông.",
+    "Content: Marco Reus đã rất mong được đến Pháp cùng các đồng đội, sau khi buộc phải vắng mặt ở Brazil, tại ngày hội World Cup cách đây 2 năm vì chấn thương nặng.",
+    "Cách đây hai năm, tiền vệ này cũng đã không thể cùng đội tuyển Đức đến Brazil tham dự vòng chung kết World Cup 2014 với lý do tương tự.",
+    "Mùa giải vừa rồi, cầu thủ này có màn trình diễn tuyệt vời trong màu áo Dortmund, ghi được 20 bàn thắng.",
+    "Trong bản danh sách cuối cùng, HLV Joachim Low đã quyết định loại tiền vệ Marco Reus ra khỏi danh sách tham dự giải châu Âu."
+  ],
+  "final_summary": "<extra_id_0> vẫn góp mặt trong trận Chung kết Cúp Đức. Theo giới truyền thông, Marco Reus đã được HLV Joachim Low gọi lên tuyển Đức để tham dự ngày hội bóng đá lớn nhất châu Âu và đã bỏ lỡ World Cup 2014 vì chấn thương nặng. Tiền vệ 27 tuổi này đã chính thức chốt danh sách 23 cầu thủ Đức"
+}

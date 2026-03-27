@@ -1,0 +1,19 @@
+{
+  "cluster_id": "Cluster_177",
+  "num_documents": 8,
+  "num_preprocessed_sentences": 134,
+  "num_selected_sentences": 10,
+  "selected_sentences": [
+    "Content: “Người đặc biệt” đã nhận được sự chào đón nồng ấm từ Charlton trong chuyến “vi hành” khu tập luyện Carrington của M.U, người được cho là từng đặt dấu hỏi về kế hoạch bổ nhiệm Mourinho vào băng ghế huấn luyện tại Old Trafford.",
+    "Ông cho rằng, cá tính và lối chơi ưa thích của Mourinho sẽ phá hoại truyền thống đào tạo cầu thủ trẻ của M.U.",
+    "Mục tiêu chính của buổi làm việc giữa nhà cầm quân của người Bồ Đào Nha và lãnh đạo Quỷ đỏ là cố gắng đưa MU trở lại vinh quang thời Sir Alex Ferguson.",
+    "Content: Sáng qua, người đặc biệt Mourinho đã chính thức bắt tay vào công việc tại M.U và việc đầu tiên ông làm là ghé trung tâm huấn luyện của đội bóng.",
+    "Tại đây, cựu HLV Chelsea đã gặp tượng đài sống của Man Utd - Sir Bobby Charlton.",
+    "Sau đó, Mourinho cũng xác nhận đã gia hạn hợp đồng với 2 tài năng trẻ Marcus Rashford và Cameron Borthwich-Jackson.",
+    "Ông cũng xem xét giữ chân tiền vệ kỳ cựu Michael Carrick, ký hợp đồng từng năm một để giữ anh ở lại MU.",
+    "Mourinho chính thức được M.U xác nhận là HLV mới tại Old Trafford vào thứ Sáu tuần trước, gánh vác sứ mệnh khôi phục niềm tự hào là đội bóng giàu truyền thống nhất Premier League của Quỷ đỏ.",
+    "Mourinho đáp lại một cách khiêm tốn: \"Xin đừng chúc mừng tôi vào lúc này.",
+    "Ngoài ra, Mourinho cũng tới để bắt đầu từng nhân viên một ở trung tâm huấn luyện Carrington và bắt đầu tham quan toàn thể sân tập của MU cũng như văn phòng của mình ở đây."
+  ],
+  "final_summary": "<extra_id_0> của Man Utd - Sir Bobby Charlton trong chuyến “vi hành” khu tập luyện Carrington tại Old Trafford vào thứ Sáu tuần trước, Mourinho đã nhận được sự chào đón nồng ấm từ Charlton. Ông cho rằng ông đã gia hạn hợp đồng với 2 tài năng trẻ Marcus Rashford và Cameron Borthwich-Jackson và Michael Carrick ký h"
+}

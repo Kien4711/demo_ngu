@@ -1,0 +1,19 @@
+{
+  "cluster_id": "Cluster_054",
+  "num_documents": 10,
+  "num_preprocessed_sentences": 355,
+  "num_selected_sentences": 10,
+  "selected_sentences": [
+    "Đi tới đâu, anh Khương cũng có những điểm dừng chân và tuyên truyền cho mọi người về hành động hiến tạng.",
+    "Để có thể sống tiếp, người bạn này cần phải ghép thận, song điều kiện không cho phép và không có nguồn thận để ghép, người bạn này đã ra đi mãi mãi ở tuổi 24.",
+    "Content: Sáng ngày 20/5, tại Trung tâm Điều phối quốc gia về ghép bộ phận cơ thể người (được đặt tại BV Việt Đức) đã tổ chức cuộc gặp gỡ anh Trần Nguyễn An Khương, 28 tuổi, người vừa kết thúc hành trình xuyên Việt từ Cà Mau quê mình ra đến Hà Nội chiều qua, ngày 19/5.",
+    "Ông cũng tặng chàng trai trẻ 1 triệu đồng cho hành trình quay trở lại miền Nam, nhưng chàng trai kiên quyết từ chối.",
+    "Trước khi bắt đầu hành trình xuyên Việt để vận động hiến tạng này, Khương đã từng làm công nhân.",
+    "Khương đi dọc theo đường bờ biển, mang theo những dòng chữ xúc động: “chia sẻ yêu thương, cho đi là còn mãi” với mong muốn đưa đến thông điệp nhắn tới mọi người thay đổi về hiến tạng, thay đổi về quan điểm chết toàn thây cố hữu trước đây.",
+    "Khương chia sẻ, kết thúc hành trình, anh mong muốn được đăng kí hiến tạng sống để có thể giúp đỡ một người bệnh nào đó.",
+    "Tuy nhiên, sau khi trải qua chuyến hành trình đầy gian khó, được lắng nghe nhiều câu chuyện xúc động, anh quyết định sẽ viết đơn hiến tặng một phần lá gan và một quả thận ngay khi còn sống tại Trung tâm Điều phối ghép tạng Quốc gia ở Hà Nội.",
+    "Chia sẻ lý do thực hiện chuyến đi, anh Khương cho biết nguyên nhân xuất phát từ việc một người bạn thân của anh đã mất vì căn bệnh suy thận mà không nhận được nguồn thận hiến tặng.",
+    "Xuất thân từ gia đình nghèo khó, không có xe máy, ít ai biết để có tiền đạp xe xuyên Việt, Khương đã phải bươn chải làm công nhân nhiều tháng ròng."
+  ],
+  "final_summary": "<extra_id_0> vừa kết thúc hành trình xuyên Việt từ Cà Mau ra đến Hà Nội chiều qua, ngày 19/5, tại Trung tâm Điều phối quốc gia về ghép bộ phận cơ thể người (BV Việt Đức) đã tổ chức gặp gỡ anh Trần Nguyễn An Khương, 28 tuổi, người đã có những điểm đừng chân và tuyên truyền cho mọi người v"
+}

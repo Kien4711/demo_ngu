@@ -1,0 +1,19 @@
+{
+  "cluster_id": "Cluster_093",
+  "num_documents": 5,
+  "num_preprocessed_sentences": 77,
+  "num_selected_sentences": 10,
+  "selected_sentences": [
+    "Content: Reuters ngày 9/8 đưa tin cho biết, tổ chức Nhà nước Hồi giáo (IS) tự xưng đã lên tiếng nhận trách nhiệm vụ đánh bom liều chết ở bệnh viện tại thành phố Quetta của Pakistan, làm 93 người thiệt mạng và hơn 100 người khác bị thương.",
+    "Nhóm phiến quân ở Pakistan Jamaat-ur-Ahrar thân IS đã nhận trách nhiệm về vụ tấn công.",
+    "Trong một tuyên bố, người phát ngôn nhóm Jamaat-ur-Ahrar Ehsanullah Ehsan cho biết: “Jamaat-ur-Ahrar thừa nhận tiến hành vụ tấn công đó, và thề sẽ tiếp tục thực hiện nhiều vụ tấn công tương tự”.",
+    "Giới phân tích cho rằng, nếu thông tin này là đúng sự thật thì đây là tín hiệu đáng báo động đối với Pakistan bởi IS từ trước đến nay thường chỉ hậu thuẫn những nhóm chiến binh sở tại thực hiện các vụ tấn công thay vì trực tiếp “nhúng tay” vào.",
+    "Hãng tin Amaq ủng hộ IS cho biết, tổ chức khủng bố này đứng sau vụ việc đẫm máu này.",
+    "Vụ đánh bom xảy ra khi nhiều phóng viên và luật sư đang tập trung tại đám tang một luật sư nổi tiếng bị bắn chết sáng 8/8.",
+    "Hãng tin Amas của nhà nước Hồi giáo tự xưng (IS) tuyên bố một người Hồi giáo \"tử vì đạo\" của nhóm này đã kích hoạt khối thuốc nổ.",
+    "Kẻ đánh bom đã tấn công vào một bệnh viện ở Quetta khiến ít nhất 70 người chết và hơn 100 người bị thương, theo trang tin Amaq.",
+    "Theo hãng tin Amaq, “một phần tử tử vì đạo của IS đã kích đai thuốc nổ giữa đám đông các nhân viên của Bộ Tư pháp và cảnh sát Pakistan ở thành phố Quetta”.",
+    "Trong khi đó, giới chức chính quyền và y tế địa phương nói rằng số người chết trong vụ nổ này lên đến 93 người."
+  ],
+  "final_summary": "<extra_id_0> đã lên tiếng nhận trách nhiệm về vụ đánh bom liều chết ở bệnh viện tại thành phố Quetta. Hãng tin Amaq ủng của nhà nước Hồi giáo tự xưng (IS) từ trước đến nay, tổ chức khủng bố này đứng vụ tấn công ở Quetta, Pakistan. Trong một tuyên bố, người phát ngôn nhóm"
+}

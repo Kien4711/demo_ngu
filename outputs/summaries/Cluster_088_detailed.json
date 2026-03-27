@@ -1,0 +1,19 @@
+{
+  "cluster_id": "Cluster_088",
+  "num_documents": 5,
+  "num_preprocessed_sentences": 82,
+  "num_selected_sentences": 10,
+  "selected_sentences": [
+    "Trong tương lai, xe tăng này có thể được phát triển trở thành một cỗ pháo tự hành hạng nặng, với trang bị vũ khí 152mm.",
+    "Nhờ công nghệ mới, xe tăng Armata thực sự tàng hình trước các thiết bị dò tìm hồng ngoại và các tín hiệu quang phổ khác.",
+    "Content: Xe tăng T-14 Armata, lần đầu tiên Nga công bố trong cuộc diễu binh mừng ngày chiến thắng năm 2015 tại Quảng trường Đỏ, được ứng dụng những công nghệ hiện đại mang tính đột phá mở ra một chương mới trong ngành công nghiệp xe tăng chiến đấu.",
+    "Nhờ lớp vỏ chống đạn, tháp pháo tự động, hệ thống radar hiện đại cùng các vũ khí phòng thủ chủ động, tăng T-14 Armata được khẳng định có thể đánh chặn mọi loại vũ khí chống tăng đang có trên chiến trường.",
+    "Xe tăng được trang bị công nghệ điện tử chủ động quét tìm mục tiêu (AESA/APAR) tương tự hệ thống trên siêu chiến đấu cơ T-50 PAK FA thế hệ 5.",
+    "Các radar và camera trên T-14 Armata không chỉ được sử dụng cho mục đích chiến đấu mà còn đảm nhiệm nhiệm vụ trinh sát.",
+    "Title: Siêu tăng T-14 Armata phô diễn sức mạnh trên trường bắn Source: Link: http://vov.",
+    "Tổ lái gồm 3 người ngồi trong buồng lái bọc thắp đặt trước thân xe, thiết kế này cho tạo khả năng sống sót cao cho binh sĩ.",
+    "Sắp tới, siêu tăng T-14 Armata sẽ được cải tiến để trở thành pháo tự hành hạng nặng với khẩu pháo được nâng cấp lên 152mm.",
+    "Đặc biệt, Nga đã tìm ra vật liệu mới có thể khiến tăng Nga trở nên tàng hình."
+  ],
+  "final_summary": "<extra_id_0> được ứng dụng công nghệ điện tử chủ động (AESA/APAR) tương tự hệ thống radar hiện đại và các vũ khí phòng thủ chống tăng đang có trên chiến đấu. Trong khi đó, T-14 Armata có thể đánh chặn mọi loại tín hiệu quang phổ từ các thiết bị dò tìm hồng ngoại trên trường đấ"
+}

@@ -1,0 +1,19 @@
+{
+  "cluster_id": "Cluster_153",
+  "num_documents": 8,
+  "num_preprocessed_sentences": 331,
+  "num_selected_sentences": 10,
+  "selected_sentences": [
+    "Content: Theo tờ báo trên, bà Ko Yong Suk (60 tuổi) cùng chồng là Ri Gang và ba người con của họ sống đến Mỹ tị nạn từ năm 1998 sau khi rời khỏi đất nước.",
+    "Bà quyết định phá vỡ sự im lặng về cuộc sống ở Mỹ bởi bà muốn có thể quay trở lại Triều Tiên.",
+    "Kim Jong-un thấp hơn những người bạn cùng trang lứa và khi mẹ cậu nói rằng chơi bóng rổ có thể cải thiện chiều cao, cậu ấy đã tập luyện hăng say.",
+    "“Kim Jong Un không thể lớn lên một cách bình thường khi mọi người xung quanh luôn tìm cách nịnh bợ và lừa dối thằng bé như vậy”, bà nói.",
+    "Hai người rời khỏi Triều Tiên năm 1998, sau khi mẹ đẻ của Kim Jong-un mắc ung thư giai đoạn cuối.",
+    "“Bạn bè tôi nói rằng tôi quá may mắn, rằng tôi có mọi thứ”, bà Suk tâm sự trong một cuộc phỏng vấn với Washington Post.",
+    "Nhưng báo chí Hàn Quốc lại cho rằng họ ra đi vì sợ điều không may sẽ xảy ra một khi cha hoặc mẹ Kim Jong-un qua đời.",
+    "Cách đây khoảng 2 năm, vợ chồng bà Ko còn đi du lịch Hàn Quốc.",
+    "Bà cũng cho biết, bà rời đất nước vì tin rằng chị gái của mình có thể tìm được các dịch vụ y tế tốt hơn bên ngoài Triều Tiên.",
+    "Bà đã phải che giấu thân phận thật của mình, sống gần như vô danh ngay sát thành phố New York cùng với chồng."
+  ],
+  "final_summary": "<extra_id_0> tờ báo trên cho biết họ ra đi vì tin rằng Kim Jong-un có thể lớn lên một cách bình thường. Bà Ko Yong Suk (60 tuổi) và ba người con của họ sống đến Mỹ tị nạn từ năm 1998 sau khi mẹ đẻ cậu ấy mắc ung thư giai đoạn cuối và mẹ tại Triều Tiên. Theo báo chí Hàn Quốc, hai người"
+}

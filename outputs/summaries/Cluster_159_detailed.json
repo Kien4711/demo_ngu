@@ -1,0 +1,19 @@
+{
+  "cluster_id": "Cluster_159",
+  "num_documents": 7,
+  "num_preprocessed_sentences": 134,
+  "num_selected_sentences": 10,
+  "selected_sentences": [
+    "Được biết, sân bay Nội Bài hiện nay có công suất thiết kế 25 triệu hàng khách mỗi năm.",
+    "Chi phí xây dựng các hạng mục chính của sân bay Nội Bài bao gồm đường lăn, sân đỗ, khu nhà ga, đèn chiếu sáng… là khoảng 78.",
+    "Theo lãnh đạo Cục Hàng không, sau khi hoàn thiện, sân bay Nội Bài cũ và phần mở rộng sẽ hoạt động độc lập, chỉ chung nhau trục giao thông Võ Văn Kiệt.",
+    "Cảng hàng không (CHK) Tân Sơn Nhất hiện đã chạm mức quá tải còn CHK Nội Bài cũng được dự báo với sức tăng trưởng “nóng” như hiện nay thì trong vòng 3 năm nữa, sẽ rơi vào tình trạng quá tải như Tân Sơn Nhất bây giờ.",
+    "Tuy nhiên, cũng theo ông Thanh việc triển hai dự án xây dựng sân bay Nội Bài 2 sẽ khó khăn hơn việc xây dựng sân bay Long Thành.",
+    "Theo đó, trong giai đoạn đến 2030, sẽ xây dựng thêm 1 đường cất hạ cánh 2A, song song với đường cất hạ cánh 1B hiện có.",
+    "Và để đáp ứng đủ nhu cầu ngày càng cao này thì kế hoạch mở rộng, nâng công suất của sân bay Nội Bài là một việc làm cấp bách.",
+    "Content: Theo Cục trưởng Hàng không Việt Nam Lại Xuân Thanh, cơ quan này đang lên phương án xây dựng sân bay Nội Bài thứ hai nhằm giảm tải cho sân bay Nội Bài hiện nay.",
+    "Chi phí giải phóng mặt bằng, đền bù và xây dựng khu tái định cư cho người dân dự kiến khoảng 2 tỷ USD (theo thời giá năm 2015).",
+    "Cùng với đó, lãnh đạo Cục Hàng không cho rằng, đây được coi như dự án xây sân bay Long Thành thứ hai nên việc triển khai sẽ khó khăn hơn dự án xây sân bay Long Thành."
+  ],
+  "final_summary": "<extra_id_0> việc triển hai dự án xây dựng sân bay Nội Bài 2 và phần mở rộng sẽ hoạt động độc lập. Theo lãnh đạo Hàng không Việt Nam Lại Xuân Thanh, cơ quan này đang lên phương án hoàn tiện vào tình trạng quá tải như Tân Sơn Nhất bây giờ và trong giai đoạn đến 2030, các hạ"
+}

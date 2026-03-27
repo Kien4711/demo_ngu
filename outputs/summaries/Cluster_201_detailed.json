@@ -1,0 +1,19 @@
+{
+  "cluster_id": "Cluster_201",
+  "num_documents": 10,
+  "num_preprocessed_sentences": 151,
+  "num_selected_sentences": 10,
+  "selected_sentences": [
+    "Theo chủ tài khoản này, sau khi xảy ra sự việc, chủ nhà hàng Ba Cơ (thôn Hạ Thanh 1, xã Tam Thanh, TP Tam Kỳ, tỉnh Quảng Nam) cố tình đùn đẩy trách nhiệm.",
+    "Khi đến đoạn trước nhà hàng Ba Cơ (thôn Hạ Thanh 1, xã Tam Thanh) thì bất ngờ bị vướng dây điện vào cổ khiến nạn nhân bị giật điện tử vong.",
+    "Đến nay, nhà hàng này không hoạt động nhưng vẫn thắp điện để phục vụ các nhân viên.",
+    "Theo đó, vụ việc xảy ra khoảng 18 giờ ngày 31-5, em Nguyễn Thành Công (SN 2005, ngụ TP HCM) được ba mẹ dẫn về quê Quảng Nam thăm chơi trong dịp nghỉ hè.",
+    "Có lẽ chiều trước đó có một trận mưa dông kèm theo gió lớn, trong khi chỉ có một trụ chống nên dây điện bị sà xuống thấp.",
+    "Tờ Quảng Nam online thông tin, người nhà nạn nhân cho rằng dòng điện gây ra cái chết của em C là do nhà hàng này dùng, thắp sáng để nhân viên trông giữ khu vực nhà hàng.",
+    "Thời điểm trên, em Nguyễn Thành Công (11 tuổi, học lớp 5) đang đạp xe dạo chơi tại quảng trường biển, khi đến vị trí dây điện sà thấp và đọng nước thì bị điện giật chết.",
+    "Theo người nhà nạn nhân, phải đến 1 giờ sáng ngày 1/6, gia đình mới có thể đưa bé về nhà để lo mai táng do việc hoàn thành các biên bản làm việc với các bên chưa được thống nhất.",
+    "Ông Nguyễn Thanh Bình cho biết sau khi sự việc xảy ra, các cơ quan chức năng đã vào cuộc điều tra để làm rõ vụ việc.",
+    "Được biết, đường dây điện làm bé trai tử vong được nối vào nhà hàng Ba Cơ (thôn Hạ Thanh 1, xã Tam Thanh, TP Tam Kỳ, Quảng Nam) và hiện nhà hàng này không hoạt động."
+  ],
+  "final_summary": "<extra_id_0> nhà hàng Ba Cơ (thôn Hạ Thanh 1, xã Tam Thanh, TP Tam Kỳ, tỉnh Quảng Nam) cố tình đùn đẩy nhiệm để phục vụ các nhân viên. Theo tài khoản này, vụ việc xảy ra khoảng 18 giờ ngày 31-5, em Nguyễn Thành Công (11 tuổi, học lớp 5) được ba dẫn về quê quảng Nam thăm chơi"
+}

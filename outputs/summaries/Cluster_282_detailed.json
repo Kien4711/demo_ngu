@@ -1,0 +1,19 @@
+{
+  "cluster_id": "Cluster_282",
+  "num_documents": 5,
+  "num_preprocessed_sentences": 142,
+  "num_selected_sentences": 10,
+  "selected_sentences": [
+    "Lỗi này có thể là do chọn sai concept, không hứng thú với tiêu chí vòng đấu, chưa hiểu rõ thí sinh hoặc huấn luyện viên bận quá, thiếu chăm chút.",
+    "Trên trang cá nhân của mình, đạo diễn Đức Thịnh đã có những chia sẻ thẳng thắn và nhận lỗi về những tiểu phẩm chưa hay trong đội của mình.",
+    "Tuy nhiên, thú thật có những vòng đấu đội Đức Thịnh thi đấu chưa tốt là hoàn toàn lỗi ở huấn luyện viên.",
+    "Trong khi đó, những thí sinh không thật sự nổi bật ở vòng Lập đội lại chiếm được nhiều cảm tình của khán giả trong vòng Song đấu như Thanh Phong, Xuân Nghị, Lê Trang...",
+    "Title: Đức Thịnh viết tâm thư về việc bị ‘ném đá’ ở 'Đấu trường tiếu lâm' Source: Link: http://ihay.",
+    "Bên cạnh những lời khen, các huấn luyện viên và thí sinh cũng vướng phải chỉ trích rằng kịch bản từng tiểu phẩm còn hời hợt, chưa được như mong đợi.",
+    "Đứng diễn hài trong một cuộc thi hài mang tính cá nhân như Đấu trường tiếu lâm rất khác với việc thi nhóm.",
+    "\"Bước vào vòng 'Đạo cụ', khán giả sẽ được chứng kiến sự sáng tạo của thí sinh với những đạo cụ họ nhận được.",
+    "Và cũng có những vòng đấu, kịch bản rất hay nhưng do thí sinh diễn không tốt (có thể vì áp lực tâm lý).",
+    "Dù ngay tại sân khấu các thí sinh thừa nhận khả năng của mình có hạn hay chưa có kinh nghiệm diễn xuất; các giám khảo thì tỏ ra thất vọng vì thí sinh của mình không thuộc bài, quên thoại, sửa thoại và tự ý làm theo ý mình thì vẫn không thể phủ nhận có những kịch bản được xây dựng quá dở, quá tệ."
+  ],
+  "final_summary": "<extra_id_0> đã có những chia sẻ thẳng thắn và nhận lỗi về việc bị ‘ném đá’ ở 'Đấu trường tiếu lâm'. Trong khi đó, các tiểu phẩm còn hời hợt và thiếu thú ở vòng Song đấu, khán giả sẽ được chứng thú với tiêu chí từng thí sinh và huấn luyện viên và"
+}

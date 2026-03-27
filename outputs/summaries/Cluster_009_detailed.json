@@ -1,0 +1,19 @@
+{
+  "cluster_id": "Cluster_009",
+  "num_documents": 5,
+  "num_preprocessed_sentences": 58,
+  "num_selected_sentences": 10,
+  "selected_sentences": [
+    "Có thông tin cho rằng một căn nhà tại căn cứ Carroll đã bị phá hủy, còn các công trình khác nằm trong và ngoài căn cứ này không bị ảnh hưởng.",
+    "Content: Theo hãng thông tấn Yonhap News, vụ việc xảy ra vào khoảng 14h30 (giờ địa phương) tại căn cứ Carroll, cách thủ đô Seoul khoảng 300km về phía đông nam.",
+    "Theo giới chức địa phương, 15 đơn vị chữa cháy đã được điều tới hiện trường chỉ 30 phút sau khi vụ việc xảy ra.",
+    "Cũng theo thông tin từ các quan chức cứu hỏa của Hàn Quốc, một số mảnh vỡ từ vụ nổ tại căn cứ Carroll đã văng ra xa, rơi xuống nhà dân rồi gây ra các đám cháy khác.",
+    "Vụ nổ xảy ra tại căn cứ Carroll của quân đội Mỹ, cách thủ đô Seoul của Hàn Quốc 280 km về phía đông nam.",
+    "Theo đó, khoảng 10 vụ nổ khí ga liên tiếp đã xảy ra vào lúc 14g28 (giờ địa phương) tại căn cứ quân sự Caroll, tỉnh Gyeongsang.",
+    "Content: Hãng thông tấn Yonhap của Hàn Quốc ngày 19/5 đưa tin, đã xảy ra các vụ nổ khí ga kèm theo cháy tại căn cứ quân sự của Mỹ ở khu vực Đông Nam Hàn Quốc.",
+    "Theo báo cáo của các nhà chức trách, có khoảng 10 vụ nổ riêng biệt.",
+    "Title: Lửa cháy ngùn ngụt tại căn cứ quân sự của Mỹ ở Hàn Quốc Source: Viet Times Link: http://viettimes.",
+    "Các quan chức tại sở cứu hỏa nơi xảy ra vụ việc cho biết họ đã điều 18 xe cứu hỏa tới hiện trường và dập tắt đám cháy trong vòng chưa đầy một giờ đồng hồ."
+  ],
+  "final_summary": "<extra_id_0> vụ nổ khí ga liên tiếp đã xảy ra vào khoảng 14h30 (giờ địa phương) tại căn cứ quân đội Mỹ ở khu vực Đông Nam Hàn Quốc. Theo thông tin từ hãng thông tấn Yonhap News, các đơn vị chữa cháy đã điều tới hiện trường chỉ 30 phút trước khi vụ việc xãy ra. Theo giới chức"
+}

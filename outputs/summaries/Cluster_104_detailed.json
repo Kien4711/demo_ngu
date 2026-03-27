@@ -1,0 +1,19 @@
+{
+  "cluster_id": "Cluster_104",
+  "num_documents": 5,
+  "num_preprocessed_sentences": 63,
+  "num_selected_sentences": 10,
+  "selected_sentences": [
+    "Content: Theo thông tin ban đầu, khoảng 17h ngày 7/8, khi đang xuống dốc cầu Phú Mỹ, hướng Quận 7 về Quận 2, TP.HCM, một chiếc xe tải chao đảo, lao lên dải phân cách rồi lật xuống làn đường xe máy.",
+    "Chiếc xe tiếp tục chao đảo lao đi khoảng 15m rồi lật ngang trên làn đường xe máy, hàng chục người đang lưu thông trên làn đường này thoát chết trong gang tấc.",
+    "Tại hiện trường, chiếc xe tải nằm chắn ngang toàn bộ phần đường xe máy, nhiều lan can cầu bằng sắt bị ngã đổ, hàng loạt dải bê tông phân cách cũng bị vỡ khiến giao thông bị cản trở.",
+    "Content: Đến 19h đêm 7/8, hiện trường chiếc xe tải nặng loại 15 tấn lật nằm chắn giữa cầu Phú Mỹ, quận 2, TP HCM vẫn đang được lực lượng CSGT quận 2 giải quyết.",
+    "” Nhận được thông tin, lực lượng chức năng đã có mặt để điều tiết giao thông, xử lý hiện trường.",
+    "Title: Xe ben \"đại náo\" cầu Phú Mỹ, nhiều người thoát nạn Source: Link: http://vtimes.",
+    "Lúc phát hiện sự cố, tôi cùng nhiều người dừng xe lại nên bị các xe máy phía sau tông liên hoàn, một số người vứt xe nhảy lên lề đường”, một nhân chứng kể.",
+    "Trong khi đó, khoảng 17g ngày 7-8, xe container chở theo thùng hàng loại 40feet đang chạy trên xa lộ Hà Nội, hướng ngã tư Thủ Đức về cầu Sài Gòn, TP.HCM.",
+    "Chiếc xe ben biến dạng hoàn toàn, nhiều chi tiết của xe văng tung tóe trên làn đường dành cho xe máy.",
+    "Một đi đường cho biết: “Tôi và nhiều người đang chạy phía trong thì thấy xe tải đổ dốc ầm ầm rồi ném ngang trên đường."
+  ],
+  "final_summary": "<extra_id_0> lực lượng CSGT quận 2 giải quyết hiện trường chiếc xe tải nằng loại 15 tấn lật ngang trên làn đường xe máy. Theo thông tin ban đầu, khoảng 17h ngày 7/8, khi đang xuống cầu Phú Mỹ, hướng Quận 7 và Quận 7, TP HCM, một chiếm xe container chở theo hàng loạt container bị ngã đổi vào lề đường"
+}

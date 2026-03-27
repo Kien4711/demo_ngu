@@ -1,0 +1,19 @@
+{
+  "cluster_id": "Cluster_109",
+  "num_documents": 5,
+  "num_preprocessed_sentences": 98,
+  "num_selected_sentences": 10,
+  "selected_sentences": [
+    "Theo đó, nhà máy bia này sẽ mang đến cho người tiêu dùng Việt Nam sản phẩm bia Budweiser tươi mới nhất với chất lượng thượng hạng không đổi từ 140 năm qua.",
+    "Content: Ông Ricardo Vasques, Tổng giám đốc công ty AB InBev Việt Nam chia sẻ: “Lễ Kỷ niệm một năm khánh thành nhà máy bia AB InBev đánh dấu một cột mốc quan trọng đối với quá trình hoạt động của công ty tại Việt Nam.",
+    "Con số này không có gì lạ khi nhu cầu về sản phẩm bia lâu đời này của tập đoàn AB InBev liên tục tăng, khiến số lượng nhà máy sản xuất Budweiser trên toàn cầu tăng lên gấp đôi trong sáu năm gần đây.",
+    "Vào ngày này, toàn bộ nhân viên của AB InBev Việt Nam đã đến nhiều siêu thị ở các thành phố lớn để tiếp cận trực tiếp người tiêu dùng với mong muốn truyền tải thông điệp thưởng thức có trách nhiệm đến cộng đồng.",
+    "Các DJ trong danh sách đề cử, được gọi là BUDJ có cơ hội cọ sát thực tế đa dạng ở trong nước và nước ngoài để tiến tới danh hiệu “BUDJ 2015” của Budweiser qua bình chọn của hàng triệu người hâm mộ trong cả nước.",
+    "Năm vừa qua cũng là một năm rất khả quan đối với AB InBev, khi chúng tôi đã thành công trong việc không ngừng mang đến cho người tiêu dùng những loại bia với chất lượng thượng hạng cũng như trải nghiệm đẳng cấp cùng sản phẩm”.",
+    "Trong suốt 140 năm, Budweiser liên tục lớn mạnh nhờ vào chất lượng sản phẩm thượng hạng đồng nhất, thương hiệu lâu đời và công nghệ sản xuất hiện đại hàng đầu thế giới.",
+    "Tin tưởng vào sự đón nhận của người dùng và tiềm năng lớn của thị trường, AB InBev đã chọn Budweiser là một trong những sản phẩm chính để đầu tư tại Việt Nam.",
+    "Việc khánh thành nhà máy sản xuất bia đầu tiên của AB InBev tại Việt Nam đã gây sự chú ý trong toàn ngành bia ở Việt Nam và khu vực.",
+    "Và diện mạo mới của thương hiệu Budweiser cũng thể hiện cam kết của công ty trong việc không ngừng nâng tầm trải nghiệm cho người tiêu dùng toàn cầu."
+  ],
+  "final_summary": "<extra_id_0> tập đoàn AB InBev Việt Nam chia sẻ: “Lễ Kỷ niệm một năm khánh thành nhà máy bia tại Việt Nam đánh dấu một cột mốc quan trọng đối với quá trình hoạt động trong việc ngừng mang đến cho người tiêu dùng Việt Nam tăng lên gấp đôi trong sáu năm gần đây, công ty đã thành công trong quá"
+}

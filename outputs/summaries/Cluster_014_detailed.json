@@ -1,0 +1,19 @@
+{
+  "cluster_id": "Cluster_014",
+  "num_documents": 5,
+  "num_preprocessed_sentences": 92,
+  "num_selected_sentences": 10,
+  "selected_sentences": [
+    "Ông Kenji Fujimoto, cựu đầu bếp của chủ tịch Kim Jong-il cũng khẳng định cô Kim chưa kết hôn như báo chí đồn đoán.",
+    "Trước đó, truyền thông Hàn Quốc từng đưa tin về việc em gái ông Kim Jong Un đã kết hôn với con trai của một trong những quan chức quyền lực nhất Triều Tiên, con trai của Bí thư đảng Lao động Triều Tiên Choe Ryong Hae.",
+    "Theo VOA, tháng 9/2012, chú của Kim Jong un, ông Jang Song-thaek bắt đầu lên kế hoạch tìm kiếm cháu rể mình trong nhuwxg ưu tú nhất của Triều Tiên.",
+    "Thông tin này được một người Triều Tiên đào tẩu sang Hàn Quốc hồi năm 2015 cung cấp, người này bác bỏ những tin đồn về đám cưới của cô Kim Yo-jong.",
+    "Một thông tin khác lại khẳng định cô Kim Yo Jong đã kết hôn với một quan chức trẻ trong đảng, cũng có người nói em gái của người đứng đầu chính quyền Bình Nhưỡng đã cưới một nhà khoa học xuất thân từ một gia đình bình thường ở Triều Tiên.",
+    "Cũng theo thông tin từ VOA, người Triều Tiên đào tẩu nói trên còn cho biết con trai ông Choe Ryong-hae, người được đồn là chồng của Kim Yo-jong, đã chết vì tai nạn giao thông từ năm 2013.",
+    "Fujimoto là một trong số ít người nước ngoài chứng kiến nhà lãnh đạo Kim Jong Un trưởng thành, do ông có thời gian 13 năm làm đầu bếp cho cố chủ tịch Kim Jong-il.",
+    "Theo Yonhap, mới đây, đầu bếp Kenji Fujimoto, người đã làm việc với cố lãnh đạo Kim Jong Il cũng khẳng định cô Kim Yo Jong chưa kết hôn.",
+    "Nữ nhân quyền lực nhất nước Giống như anh trai lãnh đạo Kim Jong-un, cô Kim được học hành bài bản ở Thụy Sĩ cũng như tại Bình Nhưỡng.",
+    "Họ đều là thành viên của đảng Lao động, có vẻ ngoại hình nổi bật và đều cao hơn 1m75”, người đào tẩu này tiết lộ."
+  ],
+  "final_summary": "<extra_id_0> ông Kim Jong Un đã kết hôn với một quan chức quyền lực nhất Triều Tiên cho biết cô Kim Yo Jong đã cưới một nhà khoa học xuất thân từ một gia đình bình thường. Theo VOA, ông Kenji Fujimoto, cựu đầu bếp ông Jang Song-thaek đã chết vì tai nạn giao thông trong đảng. Theo thông tin được VOA cung cấp, người này"
+}

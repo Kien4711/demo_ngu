@@ -1,0 +1,19 @@
+{
+  "cluster_id": "Cluster_037",
+  "num_documents": 5,
+  "num_preprocessed_sentences": 252,
+  "num_selected_sentences": 10,
+  "selected_sentences": [
+    "Empresas là công ty chiếm lĩnh 80% thị trường bia tại Venezuela, tức người dân tại đây sẽ gần như không được uống bia trong thời gian tới.",
+    "Content: Cười ra nước mắt Khó khăn của doanh nghiệp trên bắt đầu một năm trước, khi công đoàn nhấn mạnh việc thực thi các điều khoản trong thỏa ước lao động tập thể, yêu cầu nhà máy phải cung cấp giấy vệ sinh đầy đủ cho công nhân.",
+    "Nếu trưng cầu dân ý được tổ chức sau mốc này, thì dù ông Maduro bị “hạ bệ”, ông Isturiz sẽ trở thành tổng thống, đồng nghĩa với gần như sẽ không có sự thay đổi nào.",
+    "Thay vào đó, quỹ dầu lửa khẩn cấp của Venezuela đã bị tiêu xài không kiểm soát và tham nhũng.",
+    "Đây hiện là quốc gia tham nhũng nhất châu Mỹ, và đứng thứ 9 thế giới, theo số liệu của Tổ chức Minh bạch Quốc tế (TI).",
+    "Những khó khăn của Venezuela đã bắt nguồn từ nhiều năm trước, và đột ngột gia tăng trong thời gian gần đây.",
+    "Và một số người dân đã bị cảnh báo chỉ được cấp nước 21 ngày một lần, do các hồ dự trữ đang khô cạn.",
+    "Từ năm 2014, khi giá dầu vẫn giao dịch ở mức 100 đô la Mỹ/thùng, đất nước đã đối mặt với sự thiếu hụt các sản phẩm cơ bản như bánh mì, giấy vệ sinh.",
+    "Có thể nói phe đối lập đã tự \"làm khó\" mình khi thu thập quá nhiều chữ ký ủng hộ việc trưng cầu dân ý lật đổ ông Maduro, khiến CNE mất nhiều thời gian hơn để thẩm tra danh sách chữ ký này.",
+    "Content: Chỉ trong năm nay, người dân tại quốc gia Mỹ Latin đã phải đối mặt với tỷ lệ thất nghiệp 17%, lạm phát xấp xỉ 500%, các nhu yếu phẩm như nước, điện, thực phẩm, y tế đều bị cắt giảm."
+  ],
+  "final_summary": "<extra_id_0> đã bị “hạ bệ”, ông Isturiz đã trở thành tổng thống, và đứng thứ 9 thế giới. Venezuela là quốc gia tham nhũng nhất châu Mỹ, tức gần như không được uống bia trong thời gian tới, khi giá dầu lửa khẩn cấp ở mức 100 đô Mỹ/thùng. Tuy nhiên, đất nước đã đối phó với các h"
+}

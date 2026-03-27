@@ -1,0 +1,19 @@
+{
+  "cluster_id": "Cluster_175",
+  "num_documents": 6,
+  "num_preprocessed_sentences": 117,
+  "num_selected_sentences": 10,
+  "selected_sentences": [
+    "Khi anh Vũ chở khách đi hết Đại lộ Nguyễn Tất Thành (đoạn thuộc phường Cam Nghĩa) chuẩn bị vào sân bay Cam Ranh thì bị một số đối tượng lạ rất hung hãn chặn đầu khiến khách hoảng loạn.",
+    "Theo ông Cường, trước đó vào khoảng 1h55 ngày 28/5, anh Huỳnh Anh Vũ (SN 1979, TP Nha Trang), lái xe taxi mang BKS 79A-085.",
+    "5, những đối tượng trên chặn ba xe, đập vỡ kính xe nhưng chỉ một khách bị cướp một ví tiền, giấy tờ tùy thân.",
+    "Ngày 31/5, một lãnh đạo Công an TP Cam Ranh (Khánh Hòa), xác nhận đơn vị đang thụ lý điều tra 3 vụ chặn xe taxi cướp tài sản xảy ra trên địa bàn.",
+    "Khi đến đoạn đường trên, anh Vũ thấy 2 đối tượng đi trên 2 xe máy chạy ngược chiều.",
+    "Khi đến đoạn đường trên thì cũng gặp một thanh niên dựng xe máy giữa đường, xông ra có hành động tương tự vụ cướp trước đó.",
+    "Anh Quý đã điều khiển xe lùi lại và chạy lách qua đối tượng trên để vào sân bay Cam Ranh.",
+    "Khi anh Huy đang lưu thông trên đại lộ Nguyễn Tất Thành, đoạn thuộc tổ dân phố Nghĩa Cam (phường Cam Nghĩa, TP Cam Ranh) thì thấy một người đàn ông dừng xe máy hiệu Wave (không biển số) vẫy tay ra hiệu đi nhờ.",
+    "10 phút sau (1h55), trên địa bàn tiếp tục xảy ra một vụ chặn taxi đòi tiền.",
+    "Lúc này anh Quý điều khiển xe lùi lại rồi tăng ga lách qua nghi can, chạy vào sân bay."
+  ],
+  "final_summary": "<extra_id_0> Công an TP Cam Ranh (Khánh Hòa), xác nhận đơn vị đang thụ lý điều tra 3 vụ chặn xe taxi cướp tài ản xảy ra trên địa bàn. Theo ông Nguyễn Đức Cường, lãnh đạo công an tổ dân phố Nghĩa Cam (phường CamNghĩa) đang lưu thông trên Đại lộ Nguyễn Tất Thành (đoạn thuộc phường Cam"
+}

@@ -1,0 +1,19 @@
+{
+  "cluster_id": "Cluster_207",
+  "num_documents": 8,
+  "num_preprocessed_sentences": 88,
+  "num_selected_sentences": 10,
+  "selected_sentences": [
+    "Một số người đã dùng các bình chữa cháy cá nhân để dập lửa nhưng \"bà hỏa\" vẫn nhanh chóng lan xuống tầng 2 của nhà hàng Trúc Lâm Trai, khói đen bốc mù mịt.",
+    "Content: Theo đó, vào khoảng 14 giờ 30 phút chiều ngày hôm nay (1/6) tại nhà hàng Trúc Lâm Trai, địa chỉ số 39 phố Lê Ngọc Hân, quận Hai Bà Trưng đã xảy ra một vụ hỏa hoạn nghiêm trọng.",
+    "Ngay sau khi nhận được tin báo của người dân, lực lượng PCCC đã huy động bốn xe chữa cháy, một xe bồn có mặt tại hiện trường để nhanh chóng triển khai phương án chữa cháy.",
+    "Ngọn lửa kèm mùi khét của dây điện cháy và khói đen bốc mù mịt, khiến nhân viên nhà hàng hoảng loạn, tháo chạy, đồng thời báo lực lượng PCCC.",
+    "Content: Theo một số nhân chứng, vào thời gian trên khu bếp tầng 4 của nhà hàng bốc khói nghi ngút và bùng phát thành ngọn lửa lớn kèm mùi khét của dây điện cháy khiến nhân viên nhà hàng tháo chạy hoảng loạn.",
+    "Vụ hỏa hoạn nói trên không gây thiệt hại hại về người nhưng toàn bộ tầng 4 của nhà hàng Trúc Lâm Trai đã bị ngọn lửa thiêu rụi.",
+    "Theo thông tin ban đầu từ một số nhân viên của nhà hàng Trúc Lâm Trai, khoảng 14 giờ 30 phút ngày 1/6, tại tầng 4 là khu vực bếp của nhà hàng đột nhiên phát hỏa.",
+    "Theo thông tin ban đầu, đám cháy được xác định xuất phát từ trong bếp đặt trên tầng 4 của cửa hàng.",
+    "Ngay sau khi phát hiện ra đám cháy, người dân đã dùng bình chữa cháy nhỏ để dập lửa.",
+    "Sau đó, lửa kèm mùi khét của dây điện cháy và khói đen bốc mù mịt khiến nhân viên nhà hàng hoảng loạn, tháo chạy."
+  ],
+  "final_summary": "<extra_id_0> lực lượng PCCC đã huy động bốn xe chữa cháy, một xe bồn có mặt tại hiện trường. Theo một số nhân chứng vào thời gian trên khu bếp tầng 4 của nhà hàng Trúc Lâm Trai, địa chỉ 39 phố Lê Ngọc Hân, quận Hai Bà Trưng đã xảy một vụ hỏa hoạn nghiêm trọng, khói đen bốc"
+}

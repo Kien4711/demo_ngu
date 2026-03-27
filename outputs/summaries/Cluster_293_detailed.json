@@ -1,0 +1,19 @@
+{
+  "cluster_id": "Cluster_293",
+  "num_documents": 8,
+  "num_preprocessed_sentences": 84,
+  "num_selected_sentences": 10,
+  "selected_sentences": [
+    "Ngay sau khi xảy ra sự việc, công nhân và người dân sống xung quanh đã đưa ông Tiến đi cấp cứu, nhưng ông Tiến đã không qua khỏi.",
+    "Content: Vụ tai nạn lao động xảy ra 8h sáng nay (3/6) tại công trình xây dựng nhà ở (số 123 đường Lê Thanh Nghị, quận Hải Châu, Đà Nẵng).",
+    "Danh tính nạn nhân được xác định tên Tiến (44 tuổi, trú tại phường An Hải Tây, quận Sơn Trà, TP Đà Nẵng), đang làm thuê cho một chủ thầu dự án.",
+    "Tại hiện trường vụ việc, công trình đang xây đến tầng 3, phía dưới vật liệu xây dựng để ngổn ngang.",
+    "Theo một người dân sinh sống gần đó kể lại, thời điểm trên, tại công trình có 2 lao động đang thi công vận chuyển vật liệu đất, đá lên tầng cao.",
+    "Content: Vụ tai nạn xảy ra vào khoảng 8h ngày 3/6 tại công trình nhà ở đang xây dựng ở số 123 Lê Thanh Nghị (phường Hòa Cường Bắc, quận Hải Châu, TP Đà Nẵng) do người đàn ông tên Hà làm chủ.",
+    "Nhận được tin báo, lực lượng công an phường Hòa Cường Bắc (Hải Châu, Đà Nẵng) lập tức có mặt phong tỏa hiện trường để điều tra nguyên nhân vụ việc.",
+    "Một số nhân chứng cho biết vào thời điểm xảy ra vụ tai nạn, nhóm thợ xây công trình đều không mang đồ bảo hộ.",
+    "Content: Thông tin ban đầu từ cơ quan chức năng, căn nhà số 123 đường Lê Thanh Nghị (TP Đà Nẵng) đang thi công xây dựng và có thuê công nhân về làm.",
+    "Trong lúc kéo vật liệu từ dưới đất lên tầng 3, anh Tiến bị mất thăng bằng và ngã từ độ cao khoảng hơn 10 mét xuống đất."
+  ],
+  "final_summary": "<extra_id_0> Công an phường Hòa Cường Bắc (Hải Châu, TP Đà Nẵng) lập tức có mặt phong tỏa hiện trường để điều tra nguyên nhân vụ việc xảy ra vào khoảng 8h ngày 3/6 tại công trình nhà ở đang xây dựng ở số 123 Lê Thanh Nghị (phường An Hải Tây, quận Hải Châu, TP. Đà"
+}

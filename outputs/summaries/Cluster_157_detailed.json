@@ -1,0 +1,19 @@
+{
+  "cluster_id": "Cluster_157",
+  "num_documents": 10,
+  "num_preprocessed_sentences": 180,
+  "num_selected_sentences": 10,
+  "selected_sentences": [
+    "Ông Sơn cho biết: \"Vào khoảng 21h đêm 28/5, Ban công an xã nhận được tin báo của người dân về vụ án mạng.",
+    "Content: Chiều 29-5, nguồn tin từ Công an huyện Quế Phong, Nghệ An cho biết đang cử lực lượng giám sát nghi can Vi Văn Thắng - 23 tuổi, ngụ bản Cỏ Nong, xã Mường Nọc, huyện Quế Phong đang điều trị tại bệnh viện sau khi nghi can Thắng tự sát.",
+    "Phát hiện vợ bị tấn công, ông Dần lao tới thì bị Thắng đâm vào người khiến ông Dần ôm vết thương lết chạy ra ngõ kêu cứu.",
+    "Trong lúc ông Dần đang nằm ngủ thì Thắng tỉnh giấc, thực hiện hành vi giết bà Loan để cướp tài sản.",
+    "Khi công an xã đến hiện trường thì bà Loan đã tử vong do bị chém nhiều nhát, ông Dần lết được sang nhà hàng xóm trong tình trạng bị thương nặng do nhiều vết chém để báo tin bị truy sát.",
+    "Sáng nay, cơ quan pháp y và công an Nghệ An đã đến khám nghiệm tử thi, khám nghiệm hiện trường để điều tra, truy tìm hung thủ gây án.",
+    "Qua điều tra, cơ quan công an xác định Vi Văn Thắng (SN 1993, trú bản Cỏ Noong, xã Mường Noọc, huyện Quế Phong), là nghi can gây ra vụ truy sát trên đã bỏ trốn.",
+    "Cũng theo ông Sơn, Th. bị nghiện ma túy và thường hay trộm cắp của người dân, sau khi án mạng xảy ra, Th. đã rời khỏi địa phương.",
+    "Sau khi gây án, đối tượng Thắng đã bỏ trốn khỏi hiện trường nên lực lượng chức năng lập tức tổ chức lực lượng, chốt chặn tại các ngã đường để truy bắt.",
+    "Ông Dần được đưa đến BV Đa khoa huyện Quế Phong cấp cứu, trong tình trạng sức khỏe nguy kịch."
+  ],
+  "final_summary": "<extra_id_0> Công an huyện Quế Phong, Nghệ An cho biết đang điều tra truy tìm hung thủ gây án trên đã bỏ trốn tại bệnh viện. Theo đó, cơ quan pháp y và công an xã nhận được tin báo tin về vụ án. Ông Sơn - 23 tuổi, ngụ bảnỏ Nong (xã Mường Nọc) đã đến khám nghiệm tử thi, khám"
+}

@@ -1,0 +1,19 @@
+{
+  "cluster_id": "Cluster_237",
+  "num_documents": 6,
+  "num_preprocessed_sentences": 132,
+  "num_selected_sentences": 10,
+  "selected_sentences": [
+    "Với sự hỗ trợ của lực lượng dân quân người Shiite và các cuộc không kích do liên quân do Mỹ dẫn đầu thực hiện, ngày 23-5, các lực lượng vũ trang Iraq đã mở cuộc tấn công nhằm giành lại TP Fallujah.",
+    "Content: Trong một tuyên bố, UNICEF kêu gọi quân đội Iraq và các tay súng IS \"bảo vệ trẻ em ở Fallujah\" đồng thời đảm bảo \"tự do đi lại cho những người dân thường muốn rời khỏi thành phố\".",
+    "Cũng theo ông Hawkins, “trẻ em đang đối mặt với nguy cơ bị tuyển mộ để tham gia chiến đấu” bên trong TP Fallujah và “chia cắt với gia đình” nếu các em tìm cách chạy trốn.",
+    "Chính phủ Iraq mới đây lên kế hoạch tái chiếm Fallujah từ tay Iraq, nhưng theo các nhà phân tích, cuộc chiến giành lại thành phố này không hề dễ dàng.",
+    "\"Có khoảng 100 phiến quân tham gia nhưng chúng không sử dụng bom xe hoặc kẻ đánh bom tự sát\", ông al-Saadi nói với AFP.",
+    "Theo nhận định, bom ẩn rải rác khắp thành phố, đồng thời những người dân ở bên trong sẽ hạn chế việc tổ chức các cuộc không kích.",
+    "Hôm qua (31/5), giao tranh ác liệt nổ ra giữa lực lượng an ninh Iraq với các tay súng IS tại rìa phía nam thành phố.",
+    "Hiện, IS vẫn kiểm soát Mosul, thành phố lớn thứ hai Iraq, và các khu vực rộng lớn trên lãnh thổ phía tây và phía bắc của nước này.",
+    "Đàn ông và các bé trai từ chối chiến đấu cho IS bị giết hại không ít, chưa kể, nhiều thường dân thiệt mạng trong các vụ pháo kích vào thành phố này.",
+    "Các báo cáo của tổ chức này cho thấy hàng trăm gia đình bị tổ chức Nhà nước Hồi giáo tự xưng sử dụng như “lá chắn sống” tại trung tâm Fallujah."
+  ],
+  "final_summary": "<extra_id_0> ông Hawkins nói với AFP, các lực lượng vũ trang Iraq đã mở cuộc tấn nhằm giành lại TP Fallujah. Trong một tuyên bố, UNICEF kêu gọi quân đội Iraq và các tay súng IS \"bảo vệ trẻ em ở bên trong\" và “tự do đi lại những người dân thường muốn rời khỏi thành phố\". Theo ông"
+}

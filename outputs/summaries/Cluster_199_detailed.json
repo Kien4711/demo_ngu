@@ -1,0 +1,19 @@
+{
+  "cluster_id": "Cluster_199",
+  "num_documents": 8,
+  "num_preprocessed_sentences": 149,
+  "num_selected_sentences": 10,
+  "selected_sentences": [
+    "Thấy Thượng úy Đạt vẫn bám cần gạt nước, Chuyên điều khiển xe với tốc độ cao rồi phanh đột ngột nhằm hất bằng được chiến sỹ CSGT xuống đường.",
+    "Content: Hôm nay (1/6), TAND Hà Nội đã xét xử bị cáo Đoàn Văn Chuyên (SN 1991, ở Văn Giang, Hưng Yên) về tội Giết người.",
+    "Về phía gã lái xe, sau khi cho xe chạy một mạch đến Hưng Yên, anh ta nghĩ lại và đã đến Công an đầu thú.",
+    "Đặc biệt, trong lúc Chuyên tăng ga bỏ chạy, bánh ô tô phía trước và phía sau bên phải đè lên người anh Đạt làm nạn nhân bị đa chấn thương.",
+    "Theo cáo trạng, khoảng 9 giờ 50 phút ngày 12-12-2015, Chuyên điều khiển ô tô tải đi trên đường Nguyễn Văn Linh (quận Long Biên, TP Hà Nội) hướng từ Hải Phòng về Hà Nội.",
+    "Không những không dừng xe, Chuyên còn cho xe lao đi với tốc độ cao, lạng lách nhằm hất Thượng úy Đạt xuống đường.",
+    "Khi đến ngã tư phố Sài Đồng - Nguyễn Văn Linh, do vi phạm Luật giao thông đường bộ nên bị CSGT ra tín hiệu yêu cầu dừng xe.",
+    "Vì trên đường có nhiều phương tiện đang lưu thông nên đầu xe tải do Chuyên điều khiển đã va vào cửa sau bên phải chiếc Vios do anh Vũ Chí Dũng (SN 1964, Thái Nguyên) điều khiển.",
+    "Hành vi trên của Đoàn Văn Chuyên bị Viện KSND TP Hà Nội truy tố phạm vào tội giết người.",
+    "Thượng úy Đạt ngã xuống, bị cuốn vào gầm xe và bị kéo lê khoảng 20m, sau đó bị bánh sau của xe đè lên người."
+  ],
+  "final_summary": "<extra_id_0> chuyên điều khiển ô tô tải đi trên đường Nguyễn Văn Linh (quận Long Biên, TP Hà Nội) hướng từ Hải Phòng về Hưng Yên về tội Giết người. Theo cáo trạng, gã lái xe đã tăng ga bỏ đi với tốc độ cao và phanh đột ngột nhằm hất Thượng úy Đạt xuống đường. Đoàn Văn Chuyên (SN 1991, ở"
+}

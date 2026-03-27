@@ -1,0 +1,19 @@
+{
+  "cluster_id": "Cluster_144",
+  "num_documents": 8,
+  "num_preprocessed_sentences": 131,
+  "num_selected_sentences": 10,
+  "selected_sentences": [
+    "Sau khi xảy ra sự việc, gia đình ông Tiến đã liên hệ cảng vụ hàng không sân bay Vinh và công an xã Nghi Trung để giải quyết.",
+    "Theo ông, một chuyến máy bay (chưa xác định của hãng nào), trong lúc hạ cánh xuống sân bay quốc tế Vinh đã làm tốc mái nhà.",
+    "Content: Anh Lê Văn Tiến (56 tuổi, trú xóm 21, xã Nghi Trung, thành phố Vinh) cho biết 13h ngày 27/5, người trong nhà thảng thốt khi nhiều viên ngói từ mái nhà bỗng rơi lộp độp.",
+    "Trước đó, một người hàng xóm của ông Tiến cũng từng bị thủng mái, nguyên nhân cũng tình nghi do máy bay hạ cánh gây ra.",
+    "Ông Tiến cho rằng, có thể chiếc máy bay này đã… “hạ cánh” nhầm trên máy nhà ông.",
+    "“Lúc đó tôi nghe tiếng động cơ máy bay hạ cánh xuống sân bay Vinh rất gần, chỉ một lát sau thì thấy gạch ngói trên mái rơi xuống, thời điểm đó không có gió lốc bất thường”, ông Tiến nói.",
+    "Vội gọi vợ con chạy ngoài, gia đình phát hiện 200 viên ngói bị tốc, hư hỏng.",
+    "Lãnh đạo Cảng vụ hàng không miền Bắc cho hay có nhiều giả thiết được đặt ra như do thời tiết giông lốc xoáy cục bộ tại địa phương, hoặc do máy bay...",
+    "Đối chiếu với thông tin ông Tiến cung cấp, lúc 13h có chuyến bay VN1264 của hàng hàng không VietNam Airlines hạ cánh lúc 12h58.",
+    "“Theo báo cáo của không lưu, chuyến bay hạ cánh lúc 12 giờ 58 phút tại sân bay Vinh là chuyến bay hạ cánh thông thường, không phải chuyến bay bất thường trong ngày."
+  ],
+  "final_summary": "<extra_id_0> ông Tiến cho biết 13h ngày 27/5, người trong nhà thảng thốt khi nhiều ngói từ mái nhà bỗng rơi xuống sân bay quốc tế Vinh bị tốc, hư hỏng. Theo ông, chiếc máy bay này đã “hạ cánh” nhầm trên máy nhà ông Lê Văn Tiến (56 tuổi, trú xóm 21, xã Nghi Trung, thành phố Vinh"
+}

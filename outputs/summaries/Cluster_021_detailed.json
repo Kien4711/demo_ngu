@@ -1,0 +1,19 @@
+{
+  "cluster_id": "Cluster_021",
+  "num_documents": 5,
+  "num_preprocessed_sentences": 46,
+  "num_selected_sentences": 10,
+  "selected_sentences": [
+    "Giám sát khu vực công cộng của nhà ga bằng ca-me-ra kết hợp nhân viên kiểm soát an ninh hàng không; có phương án chủ động đối phó khi xảy ra tình huống tụ tập gây rối.",
+    "Đối với hành lý ký gửi, Cục Hàng không yêu cầu tăng cường giám sát an ninh, đảm bảo giám sát liên tục bằng camera hoặc nhân viên phục vụ hành lý, nhân viên kiểm soát an ninh hàng không từ khi hành lý ký gửi được tiếp nhận đến khi đưa lên tàu bay.",
+    "Cục Hàng không cũng yêu cầu các đơn vị tăng cường tần suất tuần tra khu vực công cộng, phát thanh trên hệ thống yêu cầu hành khách không được rời xa hành lý.",
+    "Hành lý ký gửi không có người đi cùng phải được kiểm tra trực quan sau khi đã được soi chiếu an ninh hàng không để đưa lên tàu bay.",
+    "Title: Từ hôm nay, khách đi máy bay phải cởi giầy qua cửa an ninh sân bay Source: Báo Đầu Tư Link: http://baodautu.",
+    "Đặc biệt, hành khách phải tháo giầy, áo khoác đưa qua máy soi chiếu tia X để kiểm tra.",
+    "Tăng cường phỏng vấn, đối chiếu giấy tờ về nhân thân của hành khách khi làm thủ tục hàng không; tăng cường phỏng vấn hành khách khi làm thủ tục kiểm tra an ninh hàng không.",
+    "Giám sát khu vực công cộng của nhà ga bằng camera kết hợp nhân viên kiểm soát ANHK; có phương án chủ động đối phó khi xảy ra tình huống tụ tập gây rối.",
+    "Máy bay đỗ ban đêm phải bố trí tại những khu vực có chiếu sáng, được giám sát liên tục bằng camera.",
+    "Title: Hành khách đi máy bay phải cởi giày, áo khoác để kiểm tra Source: Link: http://www."
+  ],
+  "final_summary": "<extra_id_0> hành khách phải tháo giầy qua máy soi chiếu tia X để kiểm tra an ninh hàng không từ khi hành lý ký gửi được tiếp nhận đến khi đưa lên tàu bay; tăng cường tần suất tuần tra khu vực công cộng của nhà ga bằng camera kết hợp nhân tính và đối chiếu giấy tờ về nhân thân và người đi máy bay"
+}

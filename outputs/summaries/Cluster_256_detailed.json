@@ -1,0 +1,19 @@
+{
+  "cluster_id": "Cluster_256",
+  "num_documents": 5,
+  "num_preprocessed_sentences": 52,
+  "num_selected_sentences": 10,
+  "selected_sentences": [
+    "Content: Công an thành phố Móng Cái (Quảng Ninh) đang truy tìm hai nghi phạm trộm tài sản tại đền Xã Tắc ở phường Ka Long.",
+    "Theo ước tính, hai đối tượng này đã lấy trộm số tiền khoảng 300 triệu đồng, gồm nhiều mệnh giá.",
+    "Theo hình ảnh từ camera, đối tượng thứ nhất cao khoảng 1m65, răng hơi vổ, mặc áo phông ngắn tay màu nâu.",
+    "Hiện cơ quan chức năng vẫn chưa xác định được danh tính của thủ phạm trộm tiền.",
+    "Title: Trộm đột nhập Đền Xã Tắc, cuỗm 300 triệu đồng tiền công đức Source: Link: http://laodong.",
+    "Camera an ninh của đền đã ghi lại các hành vi của hai tên trộm này.",
+    "5, lợi dụng sơ sở trong việc trông coi, quản lý Đền Xã Tắc, 2 thanh niên lạ mặt đã cạy cửa, đột nhập vào trong đền, dùng thanh sắt và đục của thợ mộc phá hỏng 3 chiếc hòm công đức, lấy đi khoảng 300 triệu đồng.",
+    "Content: Chiều ngày 2/6, Cơ quan CSĐT Công an thành phố Móng Cái cho hay, đơn vị này đang tiến hành điều tra vụ trộm cắp tài sản, xảy ra tại Đền Xã Tắc thuộc khu 3 phường Ka Long, (thành phố Móng Cái, Quảng Ninh).",
+    "Title: Trộm đột nhập đền Xã Tắc, lấy 300 triệu đồng từ hòm công đức Source: Link: http://www.",
+    "Theo hình ảnh từ camera, đối tượng thứ nhất cao khoảng 1,65 m, răng hơi vổ, mặc áo phông ngắn tay màu nâu."
+  ],
+  "final_summary": "<extra_id_0> Công an thành phố Móng Cái cho biết, đơn vị này đang tiến hành điều tra vụ trộm cắp tài ản xảy tại Đền Xã Tắc thuộc khu 3 phường Ka Long, Quảng Ninh. Theo hình ảnh từ camera, đối tượng thứ nhất cao khoảng 1m65, răng hơi vổ, mặc áo phông ngắn tay màu nâu và mặt đã"
+}

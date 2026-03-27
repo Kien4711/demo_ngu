@@ -1,0 +1,19 @@
+{
+  "cluster_id": "Cluster_179",
+  "num_documents": 7,
+  "num_preprocessed_sentences": 95,
+  "num_selected_sentences": 10,
+  "selected_sentences": [
+    "Theo đó, ở hạng 48kg nữ, Văn Ngọc Tú của Việt Nam xếp hạng 44 và thứ hạng là vừa đủ để cô có tên trong đoàn thể thao Việt Nam dự Thế vận hội tại Brazil vào tháng 8 tới.",
+    "“Em dự định sẽ thi đấu thêm một kỳ SEA Games năm 2017 nữa rồi mới giải nghệ”, nhà vô địch Judo Đông Nam Á chia sẻ.",
+    "Ngoài số VĐV được trung ương đầu tư trọng điểm, Thủ đô luôn chủ động đầu tư cho những VĐV giàu tiềm năng, bảo đảm lực lượng kế cận\".",
+    "Cũng 2 lần liên tiếp giành quyền tham dự Olympic (2012, 2016) như Hưng, nhưng những nhọc nhằn của đô vật Nguyễn Thị Lụa lại rất khác.",
+    "Lãnh đạo Tổng cục TDTT cũng từng chia sẻ về điều này và từng nhận được sự chúc mừng của đại diện ủy ban Olympic quốc tế (IOC) với tấm vé Olympic môn judo hồi họp tại Bangkok (Thái Lan) mới đây.",
+    "Tuy nhiên, số điểm tích lũy của võ sĩ 28 tuổi này luôn ở mức ổn định trong top 50 điều đó giúp cô có một suất đến Olympic.",
+    "Không những vậy, cô gái quê Sóc Trăng còn tự học lấy bằng ĐH Thể thao Từ Sơn (Bắc Ninh) và nuôi cậu em trai đến khi được du học Nhật Bản.",
+    "Nhiều năm qua, thể thao Hà Nội luôn góp tỷ lệ 30% trong tổng số lực lượng VĐV của Đoàn TTVN tham dự các kỳ đại hội quốc tế.",
+    "Như vậy, lần thứ 2 liên tiếp, judo Việt Nam có suất trực tiếp thi đấu Olympic (kỳ trước tại Olympic 2012).",
+    "16 năm thi đấu chuyên nghiệp, Tú phải chịu nhiều thiệt thòi của một nữ VĐV phải thường xuyên xa nhà, gánh trên vai trọng trách thành tích nặng nề."
+  ],
+  "final_summary": "<extra_id_0> vừa đủ để cô có tên trong đoàn thể thao Việt Nam dự Thế vận hội tại Brazil vào tháng 8 tới. Văn Ngọc Tú cũng từng chia sẻ về điều này. Theo đó, nhà vô địch Judo Đông Nam Á xếp hạng 44kg nữ, Nguyễn Thị Lụa đã được trung ương đầu tư trọng điểm ở mức ổn đ"
+}

@@ -1,0 +1,19 @@
+{
+  "cluster_id": "Cluster_195",
+  "num_documents": 10,
+  "num_preprocessed_sentences": 135,
+  "num_selected_sentences": 10,
+  "selected_sentences": [
+    "Trong số những người bị thương có 17 quân nhân thuộc Cơ quan an ninh quốc phòng (DSC), một số người được cho là bị thương nặng, báo The Indian Express dẫn thông tin từ một sĩ quan quân đội Ấn Độ cho biết.",
+    "Content: Theo truyền thông Ấn Độ, đám cháy bắt đầu xuất hiện vào lúc 1h30 sáng nay 31/5 (theo giờ địa phương) tại kho đạn dược trung tâm ở Pulgaon thuộc quận Wardha, bang Maharashtra, sau đó lan nhanh ra những khu vực xung quanh.",
+    "Vào năm 2010, một đám cháy tại một trong những kho chứa đạn dược lớn nhất Ấn Độ ở miền đông Panagarh đã gây ra một loạt các vụ nổ, nhưng không gây thương tích.",
+    "Đây là kho vũ khí lớn nhất của Ấn Độ và cung cấp vũ khí cho toàn bộ lực lượng quân đội vùng phía tây nước này, theo Indian Express ngày 31.",
+    "Content: Theo hãng tin Sky News, vụ cháy tại kho đạn dược tại tỉnh Wardha, miền trung Ấn Độ, đã khiến hàng ngàn người phải sơ tán.",
+    "Theo Reuters, lính cứu hỏa đã phải mất một thời gian dài để kiểm soát đám cháy lớn tại kho chứa đạn ở Pulgaon, cách trung tâm tài chính Mumbai khoảng 600km.",
+    "Người dân tại 3 ngôi làng xung quanh kho vũ khí trên đã được sơ tán.",
+    "Những tiếng nổ vẫn được nghe thấy 8 giờ sau khi vụ cháy bắt đầu.",
+    "Theo các nhân chứng gần hiện trường, vụ hỏa hoạn đã lan nhanh sau một tiếng nổ lớn vào lúc 1h30 sáng (theo giờ địa phương).",
+    "Đến 11h cùng ngày (giờ địa phương), Thủ hiến bang Maharashtra Devendra Fadnavis cho biết ngọn lửa đã bị khống chế."
+  ],
+  "final_summary": "<extra_id_0> vụ cháy bắt đầu xuất hiện vào lúc 1h30 ngày 31/5 (the giờ địa phương) tại kho chứa đạn dược trung tâm ở Pulgaon thuộc quận Wardha, bang Maharashtra. Theo hãng tin Sky News, kho vũ khí lớn nhất Ấn Độ ở miền đông Panagarh đã gây một loạt các vụ nổ nặng nhưng không gây thương tích. Theo"
+}

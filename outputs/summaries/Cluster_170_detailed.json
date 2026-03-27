@@ -1,0 +1,19 @@
+{
+  "cluster_id": "Cluster_170",
+  "num_documents": 5,
+  "num_preprocessed_sentences": 79,
+  "num_selected_sentences": 10,
+  "selected_sentences": [
+    "Nói về lần đầu ngồi “ghế nóng” một cuộc thi ca hát tại Việt Nam, Trường Vũ tâm sự: \"Lần đầu làm giám khảo, tôi hồi hộp lắm.",
+    "Hoa khôi Đồng Bằng Sông Cửu Long Nguyễn Thị Lệ Nam Em là thí sinh nhỏ tuổi nhất trong 8 thí sinh của Tình Bolero.",
+    "Giám khảo Thanh Hà hài hước trêu Trường Vũ là khi thấy Nam Em xuất hiện với hình ảnh trong sáng, mỏng manh, đi trong mưa, nam ca sĩ đã định đi theo cô về nhưng vì Nam Em gọi Trường Vũ là chú nên cô khuyên anh nên bỏ ý định mà chấm công tâm.",
+    "Content: Trong đêm thi thứ 3 của Tình Bolero với chủ đề “Nàng thơ”, Hoa khôi Nam Em đã có màn trình diễn khá tốt ca khúc “Ngày xưa hoàng thị” và giành về cho mình những điểm số cao.",
+    "Trái ngược với ý kiến của giám khảo Thanh Hà, danh ca Phương Dung và danh ca Họa Mi cho rằng Nam Em hát hơi khô và cần hát nhẹ nhàng, dịu dàng hơn.",
+    "Trong chương trình, người đẹp chọn bài Ngày xưa Hoàng thị của nhạc sĩ Phạm Duy.",
+    "Cô tham gia cuộc thi với mong muốn khẳng định việc theo đuổi dòng nhạc bolero cũng như chứng minh cô không phải là một người đẹp hát.",
+    "“Chữ Em xuất phát từ đó, còn Nam là mang nghĩa quê hương Việt Nam”, chân dài Tiền Giang giải thích.",
+    "Giám khảo Trường Vũ cho hay “mới tính tan trường, anh cũng định đi theo về” nhưng lại thắc mắc về cái tên khá lạ của Nam Em.",
+    "Nam Em giải thích rằng bà nội dặn mẹ cô nếu sinh ra con trai thì đặt tên Nguyễn Quốc Nam, còn sinh con gái thì đặt Nguyễn Thị Lệ Nam, cuối cùng lại..."
+  ],
+  "final_summary": "<extra_id_0> giám khảo Thanh Hà hài hước trêu Trường Vũ là một người đẹp hát hơi khô và cần hát nhẹ nhàng hơn. Trong đêm thi thứ 3 của Tình Bolero, Hoa khôi Nam Em đã có màn trình diễn khá tốt và giành về mình những điểm số cao nhất trong 8 thí sinh trong chương trình. Cô tham gia cuộc thi với mong muốn khẳng định"
+}

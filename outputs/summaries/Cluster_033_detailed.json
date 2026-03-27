@@ -1,0 +1,19 @@
+{
+  "cluster_id": "Cluster_033",
+  "num_documents": 6,
+  "num_preprocessed_sentences": 124,
+  "num_selected_sentences": 10,
+  "selected_sentences": [
+    "Như vậy, Suzuki là hãng xe đầu tiên thừa nhận đã làm sai so với quy chuẩn sau khi Bộ Giao thông Nhật yêu cầu các hãng xe tiến hành điều tra nội bộ sau vụ gian lận mức tiêu thụ nhiên liệu của Mitsubishi bị phanh phui hồi tháng trước.",
+    "Trong năm tài khóa kết thúc vào tháng 3/2016, sản lượng toàn cầu của Suzuki giảm 3%, còn 2,95 triệu xe.",
+    "Bộ giao thông vận tải Nhật Bản đã ra lệnh kiểm tra trên diện rộng các phương pháp tiết kiệm nhiên liệu sau khi tháng trước đó, Mitsubishi Motors thừa nhận đã gian lận dữ liệu về khả năng tiết kiệm nhiên liệu cho ít nhất bốn mẫu ô tô.",
+    "Hiện Mitsubishi đang điều tra về việc sử dụng phương pháp kiểm tra thiếu chính xác đối với các mẫu xe khác sản xuất từ năm 1991.",
+    "Vụ bê bối của Suzuki xảy ra chỉ một tháng sau khi Mitsubishi Motors thừa nhận làm sai lệch kết quả đo mức tiêu thụ nhiên liệu của nhiều mẫu xe trong nhiều năm.",
+    "Chấp hành yêu cầu của MLIT, hãng Suzuki đã phân tích phương pháp đo lực cản lúc chạy của toàn bộ 16 mẫu xe và phát hiện ra vấn đề.",
+    "Content: Thứ 4 (18/5), hãng Suzuki Motor thừa nhận đã sử dụng các phương pháp sai để kiểm tra khả năng tiết kiệm nhiên liệu ô tô của hãng tại Nhật Bản.",
+    "CEO Carlos Ghosn của Nissan gọi đó là một thoả thuận đôi bên cùng có lợi, vì cổ phiếu Mitsubishi đã mất giá hơn 40% sau khi nổ ra vụ bê bối.",
+    "Chính phủ Nhật đã yêu cầu tất cả các nhà sản xuất ôtô rà soát việc thử nghiệm mức tiêu thụ nhiên liệu của xe sau khi xảy ra vụ bê bối gian lận của Mitsubishi.",
+    "Chủ tịch Suzuki - ông Osamu Suzuki hôm 18/5 đã có mặt trong buổi họp báo tổ chức tại Bộ Giao thông Nhật Bản và cúi đầu xin lỗi."
+  ],
+  "final_summary": "<extra_id_0> Mitsubishi Motors thừa nhận đã làm sai lệch kết quả đo lực cản lúcạy của nhiều mẫu xe trong nhiều năm tài khóa kết thúc vào tháng 3/2016, sản lượng toàn cầu giảm 3% còn 2,95 triệu xe và phát hiện vấn đề về khả năng tiết kiệm nhiên liệu từ năm 1991. Hiện Mitsubishi"
+}

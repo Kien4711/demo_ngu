@@ -1,0 +1,19 @@
+{
+  "cluster_id": "Cluster_274",
+  "num_documents": 5,
+  "num_preprocessed_sentences": 58,
+  "num_selected_sentences": 10,
+  "selected_sentences": [
+    "Content: Vụ tai nạn giao thông xảy ra khoảng 15h ngày 2/6 tại quốc lộ 3, đoạn qua xã Cổ Lũng, huyện Phú Lương, tỉnh Thái Nguyên.",
+    "Bên cạnh đó, cú va chạm quá mạnh khiến một người đàn ông điều khiển chiếc xe gắn máy bị thương nặng và được đưa đi cấp cứu ngay sau đó, hành khách trên chiếc xe buýt một phen hú vía, chạy tán loạn.",
+    "Xe buýt và chiếc xe tải đều bị hư hỏng nặng, rất may toàn bộ người ngồi trên xe buýt không ai bị thương nặng.",
+    "Theo clip từ camera an ninh, sau va chạm, hàng chục hành khách trèo ra ngoài theo ô cửa kính xe buýt.",
+    "Theo thông tin trên báo Thái Nguyên, lúc xảy ra tai nạn, xe tải do anh Trương Mạnh Hùng (23 tuổi, quê Tuyên Quang) cầm lái, chạy hướng Thái Nguyên - Bắc Kạn đến địa điểm trên thì bị nổ lốp.",
+    "Ông Tuấn, một hộ dân ở đây cho biết: “Nguyên nhân dẫn tới tai nạn giao thông là do chiếc xe tải đang lưu thông thì bị nổ lốp và mất lái va chạm với xe buýt và xe máy”.",
+    "Theo những hình ảnh được ghi lại từ camera của nhà dân bên đường cho thấy, chiếc xe tải chạy với tốc độ cao lấn làn bất ngờ đâm vào chiếc xe buýt chạy theo hướng ngược lại.",
+    "Cụ thể, vụ tai nạn kinh hoàng đã khiến người đàn ông điều khiển chiếc xe máy bị thương nặng, được đưa đi cấp cứu.",
+    "Sau khi va chạm với chiếc xe buýt, xe tải tiếp tục mất lái lao tiếp vào một xe máy ngược chiều khác khiến chiếc xe cùng chủ nhân ngã xuống đường.",
+    "44 do anh Trương Mạnh Hùng (23 tuổi, quê Tuyên Quang) cầm lái, chạy hướng Thái Nguyên - Bắc Kạn đến địa điểm trên thì bị nổ lốp."
+  ],
+  "final_summary": "<extra_id_0> chiếc xe tải đang lưu thông thì bị nổ lốp và mất lái. Theo thông tin trên báo Thái Nguyên, vụ tai nạn giao thông xảy ra khoảng 15h ngày 2/6 tại quốc lộ 3, đoạn qua xã Cổ Lũng, huyện Phú Lương, tỉnh Thái nguyên, trong đó có một người đàn ông điều khiển xe buýt và"
+}

@@ -1,0 +1,19 @@
+{
+  "cluster_id": "Cluster_264",
+  "num_documents": 7,
+  "num_preprocessed_sentences": 140,
+  "num_selected_sentences": 10,
+  "selected_sentences": [
+    "Trong nỗ lực tìm kiếm cậu bé tưởng chừng như tuyệt vọng và không đi đến hồi kết, phép màu đã xảy ra khi ngày hôm nay, bé Yamato Tanooka đã được tìm thấy và vẫn còn sống sót.",
+    "Content: Theo truyền thông địa phương, Yamato được tìm thấy tại một doanh trại quân đội thị trấn Shikabe lúc 7 giờ 50 phút (giờ địa phương) ngày 2-6, cách nơi bị bố mẹ bỏ lại khoảng 6,5 km.",
+    "Manabu Takehara, người phát ngôn của Lực lượng Phòng vệ Nhật Bản cũng xác nhận rằng đã tìm thấy cậu bé mất tích trong rừng.",
+    "Theo lời bố mẹ cậu, cậu đã lấy đá ném vào xe hơi, nên họ đã bỏ lại con trai một đoạn đường như một biện pháp trừng phạt.",
+    "Khu rừng này được cho là nơi sinh sống của khoảng 500 con gấu nâu, tuy nhiên rất may là những ngày này chúng hoạt động hạn chế do có mưa rào.",
+    "Sau khi đi khoảng 1 km, ông bà Tanooka đi bộ ngược trở lại tìm con thì Yamato đã biến mất.",
+    "Content: Cậu bé Yamato Tanooka đã được tìm thấy vào sáng ngày 3/6 ở một căn cứ không quân của Nhật Bản trên hòn đảo Hokkaido – cách địa điểm mà bố mẹ cậu bỏ con trai lại khoảng 4 dặm vào hôm 28/5.",
+    "Theo người phát ngôn của lực lượng cảnh sát Nhật Bản, một quan chức của Lực lượng Phòng vệ Nhật Bản đã tình cờ tìm thấy cậu bé bên trong một căn cứ quân sự vào lúc 7h50 sáng nay (theo giờ địa phương).",
+    "5, sau khi bị bỏ rơi trong rừng, Yamato chỉ uống nước để tồn tại mà không hề có thực phẩm nào.",
+    "Nhiều đội tìm kiếm, có cả Lực lượng phòng vệ Nhật Bản (SDF), sau đó đã tỏa ra tìm kiếm trên một khu vực rộng lớn nhưng không phát hiện tung tích cậu bé cho mãi đến hôm nay."
+  ],
+  "final_summary": "<extra_id_0> lực lượng Phòng vệ Nhật Bản đã tìm thấy cậu bé Yamato Tanooka tại một căn cứ không quân đội thị trấn Shikabe lúc 7 giờ 50 phút (giờ địa phương) ngày 2-6, cách địa điểm bị bố bỏ lại khoảng 4 dặm vào hôm 28/5. Theo lời bố mẹ Yamato, ông bà Takehara xác nhận rằng"
+}

@@ -1,0 +1,19 @@
+{
+  "cluster_id": "Cluster_183",
+  "num_documents": 7,
+  "num_preprocessed_sentences": 134,
+  "num_selected_sentences": 10,
+  "selected_sentences": [
+    "Chính mối quan hệ gay gắt của Mourinho và Pep đã khiến cuộc hội ngộ ở thành Manchester hấp dẫn hơn bao giờ hết.",
+    "Nếu tôi quá tập trung vào Guardiola cùng Man City và ngược lại, đội bóng khác sẽ lên ngôi vô địch.",
+    "Phát biểu trong buổi họp báo ở Bồ Đào Nha ngày hôm qua, ông thày của MU cho biết: “Trong quá khứ, tôi và Pep Guardola là những đối thủ trực tiếp của nhau.",
+    "Bốn tháng sau đó, “người đặc biệt” đã chọc mắt trợ lý Tito Vilanova phía Barca làm dấy lên cuộc chiến giữa ban huấn luyện và các cầu thủ trong trận đấu ở Cúp Nhà vua.",
+    "Mối hiềm khích của 2 HLV cá tính này bắt đầu bùng nổ vào năm 2011, trên truyền thông Bồ Đào Nha, trước trận bán kết Champions League.",
+    "Content: Ai cũng rõ, “người đặc biệt” và tân HLV của Man City là những kẻ thù không đội trời chung.",
+    "Trong 2 năm mà đối đầu với Pep Guardiola, chúng tôi bị đẩy vào thế sống còn.",
+    "Do đó, tôi cũng không muốn sa đà vào những tranh cãi cá nhân với Pep Guardiola”.",
+    "Còn ở Premier League, nếu tôi chỉ chăm chăm vào việc giành chiến thắng anh ta hoặc ngược lại thì một đội khác sẽ vô địch.",
+    "Ở mùa này, định mệnh lại “buộc” hai chiến lược gia đại tài này lại với nhau khi họ cầm quân ở hai CLB thành Manchester là MU và Man City."
+  ],
+  "final_summary": "<extra_id_0> vào năm 2011, trên truyền thông Bồ Đào Nha ngày hôm qua, ông thày Mourinho cho biết: “Tôi và Pep Guardiola là những kẻ thù không đội trời chung và các cầu thủ trong quá khứ, nếu tôi quá tập trung về việc giành chiến thắng Guardiola cùng Man City và ngược lại, đội bóng khác sẽ vô địch ở mùa"
+}

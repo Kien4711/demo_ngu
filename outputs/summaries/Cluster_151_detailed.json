@@ -1,0 +1,19 @@
+{
+  "cluster_id": "Cluster_151",
+  "num_documents": 7,
+  "num_preprocessed_sentences": 119,
+  "num_selected_sentences": 10,
+  "selected_sentences": [
+    "Khoảng 10 phút sau, do vẫn còn ấm ức về việc cãi nhau lúc trước, Luyến rủ Linh tìm đến phòng trọ của Bông để nói chuyện.",
+    "Lúc này, Trần Văn Lợi đang ngồi trong quán cà phê nhìn thấy Đương đánh nhau, liền cầm cục gạch trong quán chạy đến bênh vực Đương.",
+    "Trong lúc uống rượu, Bông lấy điện thoại di động chụp hình chị Luyến mà không xin phép dẫn đến giữa Bông và anh Đương xảy ra mâu thuẫn.",
+    "Theo hồ sơ, sáng 9-8-2015, Bông ngồi uống rượu với mấy người bạn tại phòng trọ trên đường Rạch Lồng Đèn (phường 7, quận 8), trong đó có vợ chồng anh Lưu Minh Đương.",
+    "Ngày 10/8/2015, Nguyễn Văn Bông bị bắt khẩn cấp và khai nhận toàn bộ hành vi phạm tội của mình.",
+    "Đương định đi đến đánh Bông nhưng được những người đi chung can ngăn và ôm kéo Đương ngã xuống đường.",
+    "Lúc này, anh Trần Minh Lợi (em họ Đương) đang đứng gần đó liền cầm cục gạch đến để bênh vực anh họ thì bị Bông rút dao đâm trúng ngực khiến anh Lợi chết sau đó.",
+    "Thấy Bông, Đương đi đến định đánh nhưng được một người bạn can ngăn, kéo Đương ngã xuống đường.",
+    "Tại phiên tòa sơ thẩm lưu động vào ngày 27-5, TAND TP Hồ Chí Minh nhận định, hành vi của Bông có tính chất côn đồ nên cần được xử lý nghiêm.",
+    "Lúc này, Trần Minh Lợi (em họ Đương) nhìn thấy anh đánh nhau liền cầm cục gạch chạy đến bênh vực."
+  ],
+  "final_summary": "<extra_id_0> Nguyễn Văn Bông bị bắt khẩn cấp và khai nhận toàn bộ hành vi phạm tội của Đương. Theo hồ sơ, sáng 9-8-2015, Bông đang uống rượu với mấy người bạn tại phòng trọ trên đường Rạch Lồng Đèn (phường 7, quận 8) vào ngày 27-5, TAND TP Hồ Chí Minh nhận định việc đánh nhau"
+}

@@ -1,0 +1,19 @@
+{
+  "cluster_id": "Cluster_167",
+  "num_documents": 6,
+  "num_preprocessed_sentences": 81,
+  "num_selected_sentences": 10,
+  "selected_sentences": [
+    "Bé Bích Ngọc, con gái ca sĩ Trang Nhung (Á quân Got Talent) đã hát tặng cho cô dâu, chú rể trong ngày trọng đại.",
+    "Content: Ngày 29/5, Hoa khôi Thể thao Lại Hương Thảo đã chính thức lên xe hoa cùng ông xã hơn 10 tuổi.",
+    "Sau hơn 2 năm quen nhau, cô và bạn trai đã tổ chức lễ ăn hỏi ở quê nhà cô dâu ngày (30/4) tại Quảng Ninh.",
+    "Được biết, hoa khôi Thể thao 2012 và hôn phu đã có 2 năm tìm hiểu trước khi tiến tới hôn nhân.",
+    "Bấy lâu nay, Lại Hương Thảo rút lui hoàn toàn khỏi giới giải trí, cô đang làm nhân viên cho một ngân hàng trong TP HCM.",
+    "Năm 2013, cô từng đại diện cho Việt Nam dự thi Miss World nhưng không đạt được thành tích nào.",
+    "Content: Tối 29/5, hoa khôi Thể thao Lại Hương Thảo đã tổ chức đám cưới tại một khách sạn ở TP.HCM với khoảng 700 khách mời của cô dâu, chú rể.",
+    "Chồng cô là một doanh nhân thành đạt, từng học thạc sĩ ở nước ngoài và có hơn 8 năm làm việc trong các ngân hàng.",
+    "Từ khi có yêu người yêu, Lại Hương Thảo đã từ bỏ mọi hào quang, tham vọng để bằng lòng với cuộc sống hạnh phúc hiện tại.",
+    "Trước đó vào ngày 30/4, Hương Thảo khiến nhiều người bất ngờ khi chia sẻ những hình ảnh ăn hỏi với vị hôn phu điển trai trong bầu không khí ấm cúng."
+  ],
+  "final_summary": "<extra_id_0> của cô dâu, chú rể trong ngày trọng đại tại Quảng Ninh. Ngày 29/5, hoa khôi Thể thao Lại Hương Thảo đã chính thức lên xe hoa cùng ông xã hơn 10 tuổi và một doanh nhân thành đạt từng học thạc ĩ ở nước ngoài và có hơn 8 năm làm việc trong ngân hàng trong TP HCM với khoảng 700 khách"
+}

@@ -1,0 +1,19 @@
+{
+  "cluster_id": "Cluster_061",
+  "num_documents": 6,
+  "num_preprocessed_sentences": 109,
+  "num_selected_sentences": 10,
+  "selected_sentences": [
+    "Nói về đội bóng mới, Carletto tỏ ra khá hài hước: “Điều khó nhất ở Đức là… ngôn ngữ.",
+    "Chính CR7 đã đứng lên phản đối quyết liệt khi đội bóng Hoàng gia sa thải \"thuyền trưởng\" xuất sắc này.",
+    "Trước khi nhận lời trở thành vị thuyền trưởng Bayern Munich theo hợp đồng có thời hạn 3 năm, Carlo Ancelotti dành 1 năm điều trị bệnh và đảm nhận vai trò chuyên gia phân tích bóng đá của trang Goal.",
+    "Content: Tại buổi phỏng vấn trên trang Financial Times, Carlo Ancelotti chia sẻ: “Cristiano Ronaldo vẫn ở trung tâm huấn luyện ngâm nước đá đến 3 giờ sáng mặc cho Irina Shayk (bạn gái cũ) đợi ở nhà.",
+    "Ronaldo không quan tâm đến tiền bạc mà chỉ luôn khao khát là người xuất sắc nhất”.",
+    "Chiến lược gia người Italia chia sẻ: “Ronaldo tập luyện rất miệt mài quên thời gian.",
+    "Ancelotti không quên dành những lời có cánh khi đề cập đến đội bóng mới: “CLB đôi khi giống như một gia đình vậy, Milan chặng hạn.",
+    "Chiến lược gia người Italia cho biết: “C.Ronaldo luôn cho thấy được sự chuyên nghiệp tới kinh ngạc.",
+    "Bởi lẽ, CR7 là một trong số ít học trò khiến HLV Ancelotti mến phục bởi sự chuyên nghiệp hiếm thấy.",
+    "Thậm chí, ông tiết lộ rằng cầu thủ này vẫn vào phòng ngâm mình trong nước lạnh vào lúc 3 giờ sáng, bỏ mặc bạn gái Irina Shayk ở nhà."
+  ],
+  "final_summary": "<extra_id_0> vẫn ở trung tâm huấn luyện ngâm nước đá đến 3 giờ áng. Tại buổi phỏấn, Carlo Ancelotti chia sẻ: “C.Ronaldo là một trong những người xuất ắc nhất ở Đức làm việc rất miệt mài quên thời gian. Ronaldo không quan tâm đến tiền bạc mà chỉ luôn cho thấy được sự chuyên nghiệp tới kinh ngạc và"
+}

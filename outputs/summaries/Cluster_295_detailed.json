@@ -1,0 +1,19 @@
+{
+  "cluster_id": "Cluster_295",
+  "num_documents": 7,
+  "num_preprocessed_sentences": 60,
+  "num_selected_sentences": 10,
+  "selected_sentences": [
+    "Content: Theo cơ quan chức năng, nạn nhân là Thiếu tá Nguyễn Duy Chuyển (46 tuổi, quê tại huyện Tĩnh Gia, tỉnh Thanh Hóa) hiện đang là Trợ lý Phòng kinh doanh của Sư đoàn 470 thuộc Bộ Chỉ huy Quân sự tỉnh Đắk Lắk.",
+    "Trước đó vào sáng sớm cùng ngày, một số người dân tại phường Tân An, TP. Buôn Ma Thuột đi tập thể dục đã phát hiện xác Thiếu tá Chuyển bị giết nằm bên vệ đường, trên cơ thể bê bết máu nên đã nhanh chóng trình báo cơ quan chức năng.",
+    "Theo cơ quan chức năng, nạn nhân được xác định là thiếu tá Nguyễn Duy Chuyển (46 tuổi, quê huyện Tĩnh Gia, tỉnh Thanh Hóa).",
+    "Khi danh tính của nạn nhân được xác định, Công an tỉnh đã bàn giao vụ việc cho Điều tra hình sự Bộ chỉ huy quân sự tỉnh Đắk Lắk tiếp tục làm rõ nguyên nhân” - lãnh đạo này nói.",
+    "Content: Sáng sớm 3-6, trong lúc tập thể dục, 1 người đã phát hiện thi thể 1 người đàn ông chết bên vệ đường tại phường Tân An, TP Buôn Ma Thuột, tỉnh Đắk Lắk nên báo cho cơ quan chức năng.",
+    "Sau khi nhận được thông tin, cơ quan chức năng tỉnh Đắk Lắk có mặt tại hiện trường và đưa xác nạn nhân về Bệnh xá của Sư đoàn 470 để khám nghiệm tử thi và bàn giao cho gia đình lo hậu sự.",
+    "Theo một nguồn tin của báo Công an TP.HCM cho biết, trưa cùng ngày đối tượng giết chết Thiếu tá Chuyển cũng đã đến Cơ quan điều tra Công an tỉnh Đắk Lắk để đầu thú.",
+    "Hiện vụ việc đang được cơ quan chức năng tỉnh Đắk Lắk tiến hành điều tra, làm rõ nguyên nhân.",
+    "Sau khi nhận được tin báo của người dân, lực lượng điều tra Quân sự của tỉnh Đắk Lắk đã tiến hành đưa xác nạn nhân về tại Bệnh xá của Sư đoàn 470 để tiến hành khám nghiệm tử thi điều tra, làm rõ nguyên nhân tử vong của thiếu tá Chuyển.",
+    "Danh tính của nạn nhân được xác định là Thiếu tá Nguyễn Duy Chuyển (SN 1976, quê tại huyện Tĩnh Gia, tỉnh Thanh Hóa)."
+  ],
+  "final_summary": "<extra_id_0> cơ quan chức năng tỉnh Đắk Lắk đã bàn giao vụ việc Điều tra hình ự Bộ chỉ huy quân và Công an TP Buôn Ma Thuột. Trong lúc tập thể dục, một người đàn ông đã phát hiện xác Thiếu tá Chuyển bị giết bên vệ đường tại phường Tân An, TP. Buôn ma Thuột, Thanh Hóa) đã nhanh ch"
+}

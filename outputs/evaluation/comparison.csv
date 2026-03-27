@@ -1,0 +1,4 @@
+System,Clusters,ROUGE-1,ROUGE-2,ROUGE-L,BLEU
+Hybrid (Extractive + Abstractive),300,0.1865,0.1342,0.1426,0.0159
+Extractive-only,300,0.4078,0.3073,0.2704,0.1360
+Abstractive-only,300,0.1865,0.1342,0.1426,0.0159

@@ -1,0 +1,19 @@
+{
+  "cluster_id": "Cluster_247",
+  "num_documents": 5,
+  "num_preprocessed_sentences": 101,
+  "num_selected_sentences": 10,
+  "selected_sentences": [
+    "Theo cáo trạng của VKSND tỉnh Thanh Hóa, ngày 21-12-2015, do không có tiền mua ma túy sử dụng nên Hùng và ông Bùi Xuân Vinh (SN 1976, ngụ phường Quảng Thành) lấy xe máy của bạn ông Vinh đi cắm được 1 triệu đồng để mua ma túy dùng chung.",
+    "Tại nhà anh Quế, Hùng hỏi ông Vinh trả tiền để đi chuộc xe, ông Vinh nói đang đi vay tiền và sẽ trả vào chiều hoặc sáng mai.",
+    "Cho rằng lần này lại bị lừa nên Hùng đi theo ông Vinh rồi rút dao chọc tiết lợn ra cắt cổ và đâm chết anh Vinh bằng nhiều nhát dao.",
+    "Tuy nhiên, Hùng tiếp tục đuổi theo dùng dao đâm vào lưng khiến Vinh ngã gục.",
+    "Đến trưa cùng ngày 22-12, Hùng xuống nhà anh Nguyễn Văn Quế (cùng phường) uống bia, lúc này Hùng mượn điện thoại của anh Quế gọi ông Vinh xuống.",
+    "Bản án xác định, ngày 21/12/2015, Hùng và anh Bùi Xuân Vinh (39 tuổi, cùng quê) đưa xe máy của bạn Vinh đi cắm lấy một triệu đồng để mua ma túy dùng chung.",
+    "Cho rằng lần này vẫn bị lừa nên Hùng lấy một con dao nhọn (loại dao dùng chọc tiết lợn) dắt vào người rồi đi xe đạp đến nhà ông Nguyễn Đăng Tứ (cùng phường) mua tiếp một con dao nhọn gọt hoa quả rồi bỏ vào trong túi quần.",
+    "Ngày 23/12, Hùng thủ dao trong người rồi đến nhà anh Nguyễn Văn Quế (cùng phường Quảng Thành) uống bia rồi gọi Vinh ra uống cùng.",
+    "Tuy nhiên, anh Vinh nói đang đi vay tiền và sẽ trả vào chiều hoặc sáng mai.",
+    "Gây án xong, Hùng chạy bộ rời khỏi hiện trường, vứt lại dao gây án và mũ bảo hiểm trên đường đi."
+  ],
+  "final_summary": "<extra_id_0> Hùng và ông Bùi Xuân Vinh (39 tuổi, ngụ phường Quảng Thành) đưa xe máy của bạn Vinh đi cắm lấy một triệu đồng để mua ma túy dùng chung. Theo bản án xác định, ngày 21/12/2015, Hùng với ông Nguyễn Đăng Tứ (cùng phường) gọi ông Vinh xuống nhà anh Nguyễn Văn Quế uống bia, lúc này Hùng đi"
+}

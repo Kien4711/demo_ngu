@@ -1,0 +1,19 @@
+{
+  "cluster_id": "Cluster_023",
+  "num_documents": 6,
+  "num_preprocessed_sentences": 74,
+  "num_selected_sentences": 10,
+  "selected_sentences": [
+    "Trong một vụ kiện riêng biệt khác, các nhà sản xuất thép Hoa Kỳ nói Ủy ban Mậu dịch Quốc tế Hoa Kỳ đang tính cấm nhập toàn bộ thép từ Trung Quốc.",
+    "Bên cạnh Trung Quốc, Bộ Thương mại Mỹ cũng áp thuế chống bán phá giá 71% đối với thép cuộn cán nguội do Nhật Bản sản xuất.",
+    "Content: Mức thuế 522% được áp dụng cho thép tấm cán nguội, dùng trong sản xuất ô tô, thùng chứa hàng và xây dựng.",
+    "Các nhà sản xuất thép châu Âu và Hoa Kỳ nói Trung Quốc làm méo mó thị trường toàn cầu bằng việc bán tháo lượng cung lớn ra nước ngoài.",
+    "Căng thẳng thương mại Mỹ - Trung Quốc gia tăng đáng kể vào năm nay, đặc biệt là trong lĩnh vực thép.",
+    "Trong khi Trung Quốc đang chịu áp lực với chính ngành này ở trong nước vì các vấn đề sản xuất quá nhiều trong khi nhu cầu nội địa giảm.",
+    "Các nhà sản xuất thép Mỹ và châu Âu cho rằng, Trung Quốc bóp méo thị trường toàn cầu, bán tháo lượng thép tồn kho ra nước ngoài.",
+    "Năm ngoái, giá trị xuất khẩu các sản phẩm thép tấm cán nguội của Trung Quốc sang Mỹ đạt khoảng 272 triệu USD.",
+    "Các nhà sản xuất thép Hoa Kỳ và châu Âu cáo buộc Trung Quốc bóp méo thị trường thép thế giới và phá giá với sản lượng dư thừa trong nước.",
+    "BBC cho biết, mức thuế mới sẽ được áp dụng cho các mặt hàng thép cuộn cán nguội được sử dụng trong ngành sản xuất ôtô, đóng tàu và xây dựng."
+  ],
+  "final_summary": "<extra_id_0> các nhà sản xuất thép Hoa Kỳ và châu Âu cho rằng Trung Quốc làm méo mó thị trường toàn cầu vì việc bán tháo lượng thép tồn kho ra nước ngoài. Trong một vụ kiện riêng biệt khác, các doanh nghiệp trong nước đang chịu áp lực với chính ngành này trong lĩnh vực thép, trong khi nhu cầu giảm"
+}

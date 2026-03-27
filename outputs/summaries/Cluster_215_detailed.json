@@ -1,0 +1,19 @@
+{
+  "cluster_id": "Cluster_215",
+  "num_documents": 6,
+  "num_preprocessed_sentences": 53,
+  "num_selected_sentences": 10,
+  "selected_sentences": [
+    "Content: Ông Trần Văn Phúc, Trưởng phòng Kinh doanh gas Saigon Petro cho biết, từ 1/6, giá gas bán lẻ của công ty sẽ được điều chỉnh giảm 125 đồng/kg (đã có VAT), tương đương mức giảm 1.",
+    "Content: Nguyên nhân khiến giá gas tháng 6 giảm là do các nhà cung cấp thế giới công bố giá loại nhiên liệu này lùi về còn 347,5 USD/tấn, giảm 5 USD/tấn so với tháng 5.",
+    "html Published Date: 11:09, 01/06/2016 Author: Mỹ Phương Tags: giảm, giá ga Summary: Ngày 31/5, các đơn vị đầu mối kinh doanh, phân phối mặt hàng gas tại Tp. Hồ Chí Minh và các tỉnh, thành phố phía Nam đã công bố giá gas tháng 6sẽ giảm 125 đồng/kg, tương đương 1.",
+    "Content: Ông Trần Văn Phúc, Trưởng phòng Kinh doanh gas Saigon Petro cho biết: “Kể từ ngày 1/6, giá gas SP giảm gần 125 đồng/kg (đã có VAT) tương đương 1.",
+    "htm Published Date: Thứ ba, 31/05/2016 - 13:45 Author: Quốc Anh Tags: Giá gas thế giới, giá gas giảm, Kinh doanh gas, người tiêu dùng, giá gas bán lẻ, giá bán lẻ Summary: Ngày 31/5, một số doanh nghiệp gas tại TPHCM thông báo giá gas bán lẻ tới tay người tiêu dùng từ 1/6 sẽ giảm 1.",
+    "Theo đó, mức giá gas bán lẻ đến tay người tiêu dùng tại khu vực phía Nam sẽ ở mức trung bình khoảng 270.",
+    "Như vậy, sau 3 tháng tăng giá liên tiếp (tháng 3, 4, 5) giá gas đã bắt đầu giảm nhẹ.",
+    "html Published Date: Thứ Ba, ngày 31/5/2016 - 11:23 Author: TÚ UYÊN Tags: Giá gas, tháng 6, giảm nhẹ Summary: Công ty Saigon Petro thông báo từ ngày 1-6, giá bán lẻ gas Saigon Petro giảm 125 đồng/kg tương đương 1.",
+    "Content: Theo công bố của các đơn vị đầu mối kinh doanh, phân phối mặt hàng gas tại Tp. Hồ Chí Minh, từ hôm nay giá gas tháng Sáu sẽ giảm 125 đồng/kg, tương đương 1.",
+    "Mức giá giảm sẽ được áp dụng kể từ 7 giờ 30 ngày 1/6, đồng thời mức giá bán lẻ đến tay người tiêu dùng tại khu vực phía Nam sẽ ở mức trung bình khoảng 270."
+  ],
+  "final_summary": "<extra_id_0> ông Trần Văn Phúc, Trưởng phòng Kinh doanh gas tại TPHCM cho biết, từ 1/6, giá gas tháng 6 sẽ giảm 125 đồng/kg (đã có VAT) tương đương 1. Content: Nguyên nhân khiến giá Gas tháng 5 giảp là do các nhà cung cấp kinh doanh, phân phối gas và các tỉnh, thành phố phố Nam đã công bố giá GAS tháng"
+}

@@ -1,0 +1,19 @@
+{
+  "cluster_id": "Cluster_226",
+  "num_documents": 6,
+  "num_preprocessed_sentences": 139,
+  "num_selected_sentences": 10,
+  "selected_sentences": [
+    "Content: Hôm qua (ngày 31/5), thông tin Tần Thư Bồi, chân dài nổi tiếng làng mẫu, là bồ mới của Trần Quán Hy khiến nhiều người giật mình.",
+    "Nhiều nguồn tin chắc chắn rằng Trần Quán Hy đang cặp kè với siêu mẫu Trung Quốc Tần Thư Bồi (25 tuổi) khi 2 người công khai hôn nhau và có cử chỉ thân mật ở nơi công cộng.",
+    "Tuy nhiên, vào chiều 31/5, Tần Thư Bồi khẳng định cô và chồng đang trong quá trình hoàn tất thủ tục ly hôn.",
+    "Trên trang cá nhân, Quán Hy còn công khai đăng bức ảnh Thư Bồi tình tứ ngồi lên đùi anh.",
+    "Chồng của Tần Thư Bồi chia sẻ với bạn bè: “Đọc những tin tức về vợ mình, tôi rất sốc.",
+    "Nhờ sự giúp sức của công ty quản lý, người đẹp 9X này nhanh chóng trở thành một trong những chân dài đắt giá tại Trung Quốc.",
+    "Theo tạp chí Phụ nữ Trung Quốc, Tần Thư Bồi từng học trung học ở New York trước khi cô được phát hiện và trở thành người mẫu cho các thương hiệu Chanel, Dior và hồi năm 2012 còn là một “thiên thần” của hãng Victoria's Secret.",
+    "Điều đáng nói, Trần Quán Hy vốn nổi tiếng lăng nhăng với một loạt những cuộc tình chớp nhoáng còn Tần Thư Bồi đã có chồng.",
+    "Không muốn bị soi mói, Tân Thư Bồi đội mũ và cúi gập mặt né tránh ống kính rồi nhanh chóng bước lên xe chờ sẵn.",
+    "Trong khi Trần Quán Hy vui vẻ với giới săn tin thì người đẹp họ Tần lại khá bối rối và tìm cách né tránh ống kính máy ảnh."
+  ],
+  "final_summary": "<extra_id_0> vào chiều 31/5, Trần Quán Hy công khai đăng bức ảnh Tần Thư Bồi tình tứ ở công cộng ở New York. Theo tạp chí Phụ nữ Trung Quốc, từng học trung học New York, cô được phát hiện và trở thành một trong những chân dài đắt giá tại New York trước khi cô và chồng đã có chồng. Tần"
+}

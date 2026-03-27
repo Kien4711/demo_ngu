@@ -1,0 +1,19 @@
+{
+  "cluster_id": "Cluster_236",
+  "num_documents": 6,
+  "num_preprocessed_sentences": 108,
+  "num_selected_sentences": 10,
+  "selected_sentences": [
+    "Tình trạng nô lệ được tìm thấy ở tất cả 167 quốc gia trong bảng xếp hạng trong đó Ấn Độ có số lượng lớn nhất, ước tính 18,4 triệu nô lệ trong tổng số dân 1,3 tỷ người.",
+    "Hành động chưa đủ Báo cáo Walk Free, theo sáng kiến của nhà tài phiệt Úc Andrew Forrest, có mục tiêu đánh động công luận về các hình thức đa dạng và tinh vi của nạn nô lệ thời hiện đại.",
+    "Những biện pháp này bao gồm tăng hình phạt hình sự đối với mại dâm trẻ em và cưỡng ép hôn nhân, tăng cường bảo vệ nạn nhân...",
+    "Tuy Ấn Độ là nước có nhiều nạn nhân nhất nhưng Quỹ Walk Free cho rằng Ấn Độ đã đạt được \"tiến bộ đáng kể\" khi áp dụng nhiều biện pháp đối phó với vấn đề này.",
+    "\"Chúng ta cần làm rõ là chúng ta không khoan nhượng với chế độ nô lệ, ở đâu có chế độ nô lệ, chúng ta sẽ không giao thương với họ\", ông Forrest nói với Reuters.",
+    "Nô lệ hiện đại là tình trạng bóc lột một cá nhân, khiến người này không thể thoát thân vì bị đe dọa, hành hạ, áp bức, theo WFF.",
+    "Ngược lại, các chính phủ tích cực chống nô lệ nhất là Hà Lan, Mỹ, Anh, Thụy Điển và Úc.",
+    "Các chính quyền bị chỉ trích không “động đậy” trong vấn đề nô lệ gồm có Triều Tiên, Iran, Eritrea, Guinea xích đạo và Hong Kong.",
+    "Theo báo cáo này, Ấn Độ là đất nước có số người phải sống kiếp nô lệ cao nhất, với 18,35 triệu người.",
+    "CHDCND Triều Tiên cũng là nước mà chính quyền bị coi là tồi tệ nhất trong lĩnh vực này, là chính quyền duy nhất trên thế giới không coi các hình thức nô lệ hiện đại là tội phạm."
+  ],
+  "final_summary": "<extra_id_0> Ấn Độ đã đạt được \"tiến bộ đáng kể\" khi áp dụng nhiều biện pháp đối với vấn đề này. Nô lệ hiện đại là tình trạng bóc lột một cá nhân khiến người này không thể thoát được vì bị đe dọa, hành hạ, áp bức hôn nhân. Theo WFF, tổng số dân 1,3 tỷ người và"
+}

@@ -1,0 +1,19 @@
+{
+  "cluster_id": "Cluster_006",
+  "num_documents": 10,
+  "num_preprocessed_sentences": 172,
+  "num_selected_sentences": 10,
+  "selected_sentences": [
+    "Qua khám nghiệm hiện trường, khám nghiệm tử thi, cơ quan Công an tỉnh Bắc Giang bước đầu xác định nguyên nhân dẫn đến cái chết của hai vợ chồng.",
+    "Người chồng hiện đang làm công nhân cho một công ty trên địa bàn huyện, còn vợ ở nhà.",
+    "Theo đó, vụ việc xảy ra trưa ngày 19-5, tại thôn Đồng Rì, thị trấn Thanh Sơn, huyện Sơn Động, tỉnh Bắc Giang.",
+    "Theo đại tá Sáu, qua điều tra ban đầu xác định, người vợ tử vong tại nhà, còn anh T. nổ mìn tự sát ở phòng bảo vệ của công ty.",
+    "Sau khi công tác khám nghiệm hiện trường, khám nghiệm tử thi được hoàn tất, gia đình đã đến đưa thi thể của vợ chồng anh Tuấn về quê mai táng.",
+    "Hai vợ chồng nạn nhân quê gốc ở Thanh Hóa, ra Sơn Động làm việc.",
+    "Do hoàn cảnh khó khăn, nên hai vợ chồng anh T đã ra Bắc Giang xin việc mưu sinh.",
+    "Bước đầu xác định, có thể do mâu thuẫn, người chồng đã hạ sát vợ, sau đó lo sợ bị phát hiện nên đã khoá cửa lại, rồi đến công ty để tự sát.",
+    "Tiếp tục kiểm tra trong nhà thì bàng hoàng chứng kiến người vợ đã tử vong trong tư thế bị trói.",
+    "Content: Hiện công an huyện Sơn Động, Bắc Giang đang phong tỏa hiện trường điều tra nguyên nhân vụ việc."
+  ],
+  "final_summary": "<extra_id_0> công an huyện Sơn Động, tỉnh Bắc Giang đang phong tỏa hiện trường điều tra nguyên nhân của hai vợ chồng nạn nhân quê gốc ở Thanh Hóa, đang làm công nhân cho một công ty trên địa bàn huyện. Theo đại tá Sáu, qua khám nghiệm tử thi được hoàn tất, gia đình đã đến đưa thi thể tại nhà"
+}

@@ -1,0 +1,19 @@
+{
+  "cluster_id": "Cluster_222",
+  "num_documents": 7,
+  "num_preprocessed_sentences": 108,
+  "num_selected_sentences": 10,
+  "selected_sentences": [
+    "Nghe tin trăn \"khủng\" xuất hiện tại nhà anh Thông, hàng trăm người dân xung quanh đã kéo đến xem rất đông.",
+    "Content: Theo đó, vào sáng sớm nay (1/6), ngay khi nghe tin anh Nguyễn Hữu Thông phát hiện một con trăn lạ tại khu vực chuồng bò nhà mình, rất đông người dân địa phương và các vùng lân cận đã đổ xô đến nhà anh để tận mắt chứng kiến con trăn này.",
+    "Ông Trần Quốc Hoàng, Phó Chủ tịch UBND thị trấn Phố Châu cho biết: \"Sau khi nhận được tin báo, chúng tôi đã cho tập trung lực lượng xuống hiện trường để tránh sự đồn đoán trong dân chúng, đồng thời đảm bảo an ninh.",
+    "Theo ghi nhận tại hiện trường, con “trăn thần” này có ô khoang màu đen - vàng, dài khoảng 4m, nặng khoảng 70 kg.",
+    "Nhưng nhiều người hiếu kỳ vẫn kéo đến nhà anh Nguyễn Xuân Thông (thị trấn Phố Châu, huyện Hương Sơn) để được trực tiếp nhìn con trăn “khủng” đang “cố thủ” trong chuồng trâu của gia đình này.",
+    "Tuy nhiên, đến sáng 1-6, anh Thông ra chuồng bò hốt hoảng khi phát hiện con trăn trên đang nằm cuộn tròn trong chuồng bò.",
+    "Con trăn này khá hiền lành, không tấn công người và không ăn gà của gia đình anh Thông.",
+    "Anh Thông cho biết, khoảng 6 giờ sáng cùng ngày, khi anh ra chuồng trâu để dắt trâu ra đồng, bất ngờ phát hiện con trăn trên nằm cuộn mình ở góc chuồng.",
+    "Content: Ông Thông cho trâu ra ngoài, rồi loan báo cho mọi người biết để tìm cách đưa con trăn ra khỏi chuồng trâu.",
+    "Được biết trước tết Nguyên đán 2016, người dân ở thị trấn Phố Châu bắt được con trăn trên ở trên núi rồi mang đi bán."
+  ],
+  "final_summary": "<extra_id_0> dân địa phương đã đổ xô đến nhà anh Nguyễn Xuân Thông (thị trấn Phố Châu, huyện Hương Sơn) để được trực tiếp tận mắt con trăn “khủng” đang “cố thủ” trong chuồng bò nhà mình. Theo ghi nhận tại hiện trường, rất đông người dân và các vùng lân cận đã kéo đến xem xét sự"
+}

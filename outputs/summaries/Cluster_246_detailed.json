@@ -1,0 +1,19 @@
+{
+  "cluster_id": "Cluster_246",
+  "num_documents": 6,
+  "num_preprocessed_sentences": 87,
+  "num_selected_sentences": 10,
+  "selected_sentences": [
+    "Tuy nhiên, sự việc trên đã khiến hãng hàng không Vietnam Airlines phải thay đổi máy bay khác đi Hongkong, tháo thuyền phao của máy bay VNA 325 đem về sửa chữa.",
+    "Trước khi tự ý mở cửa thoát hiểm máy bay, ông Thịnh đã tự ý đổi ghế ngồi từ số ghế 28B sang ghế ngồi 28A sát cửa thoát hiểm rồi sau đó đã mở cửa thoát hiểm.",
+    "Content: Tin từ sân bay quốc tế Tân Sơn Nhất trưa nay cho biết sáng cùng ngày, 1 máy bay Airbus A321 của hãng hàng không Vietnam Airlines (VNA) bị xáo trộn lịch khai thác vì một nam hành khách tự ý mở cửa thoát hiểm.",
+    "Chuyến bay này dự kiến xuất phát từ cảng hàng không Nội Bài (Hà Nội) và cập bến Tân Sơn Nhất (TP.HCM) trong sáng ngày 2/6/2016.",
+    "Đồng thời, các hãng cũng tăng cường thông tin cho hành khách về yêu cầu tuân thủ các nguyên tắc an toàn bay, trong đó có vấn đề không được tự ý mở cửa thoát hiểm khi không có yêu cầu của tiếp viên.",
+    "Trong trường hợp một xuồng phao cứu sinh không sử dụng được, chuyến bay sẽ phải giảm số lượng khách theo tỉ lệ tương ứng, sau đó máy bay sẽ được đưa vào xưởng để lắp đặt lại xuồng phao cứu sinh.",
+    "Vị khách gần 60 tuổi bị lập biên bản vi phạm hành chính trong lĩnh vực hàng không.",
+    "Ngày 22/5/206, một máy bay của hãng hàng không Lufthansa (Đức) đã buộc phải chuyển hướng sau khi một hành khách đòi mở cửa máy bay ở độ cao 11,5 km để...",
+    "Khi máy bay vừa dừng bánh tại bãi đậu số 38, sân bay Tân Sơn Nhất, hành khách Ngô Tiến Thịnh, 58 tuổi đã tự ý mở cửa thoát hiểm số 3L, cầu phao cứu sinh bung ra.",
+    "Nguồn tin giấu tên cho biết, sự cố do nam hành khách ngồi ghế 28A bất ngờ mở cửa thoát hiểm làm cầu phao cứu sinh bung xuống."
+  ],
+  "final_summary": "<extra_id_0> ngày 2/6/2016, 1 máy bay Airbus A321 của hãng hàng không Vietnam Airlines (VNA) bị xáo trộn lịch khai thác vì một hành khách tự ý mở cửa thoát hiểm. Trong trường hợp một xuồng phao cứu sinh không được sử dụng được, chuyến bay VNA 325 đã phải thay đổi ghế ngồi 28B sang 28A vào x"
+}

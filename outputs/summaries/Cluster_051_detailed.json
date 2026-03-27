@@ -1,0 +1,19 @@
+{
+  "cluster_id": "Cluster_051",
+  "num_documents": 10,
+  "num_preprocessed_sentences": 273,
+  "num_selected_sentences": 10,
+  "selected_sentences": [
+    "Khi mọi thủ tục mua bán nhà hoàn tất, H kêu anh chở mình sang quận 7, các thủ tục còn lại người cháu của H sẽ làm nốt với phòng công chứng.",
+    "Trao đổi với Tuổi Trẻ, ca sĩ Quang Hà cho biết ông Cường là anh trai, quản lý của mình nên để ông Cường đứng tên chủ quyền căn hộ nói trên.",
+    "Tôi mong cơ quan pháp luật xử lý người lừa đảo này trả lại giấy chứng nhận nhà cho tôi\", Quang Cường cho hay.",
+    "Đồng thời, anh của nam ca sĩ cũng đến phòng tài nguyên môi trường và Chi cục thuế quận Phú Nhuận nộp đơn ngăn chặn mọi giao dịch với căn nhà trên.",
+    "Tại đây, Quang Cường được ông Hải mở vali cho xem và xác nhận bên trong có đầy đủ tiền để mua nhà.",
+    "Do biết ca sĩ Quang Hà đang có ý định bán căn hộ nên từ ngày 11 đến ngày 17/5, Hải gọi điện cho ca sĩ Quang Hà để hỏi mua.",
+    "Sau đó V và H thường xuyên liên lạc khi anh em Quang Cường - Quang Hà vào Sài Gòn, có một số lần còn đến nhà của anh em nam ca sĩ này ngủ lại.",
+    "Như vậy, mặc dù ông Hà (qua ông Cường) đã ký hợp đồng công chứng, đã giao nhà nhưng chưa nhận được tiền nên việc chuyển quyền sở hữu chưa hoàn tất.",
+    "Vào ngày 16/5, ông Trần Thanh Hải vào TP HCM để làm thủ tục giao tiền và công chứng sang tên căn hộ.",
+    "Theo trình bày của ông Quang Cường, người bạn tên H. biết anh em nam ca sĩ đang muốn bán căn nhà nên đã đến xem và ngỏ ý muốn mua với số tiền 3,9 tỉ đồng, sau khi công chứng sẽ trả tiền một lần."
+  ],
+  "final_summary": "<extra_id_0> ông Cường đã ký hợp đồng công chứng để chuyển quyền căn nhà trên. Theo ông Hải, Hải gọi điện để hỏi mua nhà và xác nhận bên trong có đầy đủ tiền để bán nhà. Tại đây, anh em Quang Cường - Quang Hà đang có ý định bán căn hộ trên và chở mình sang quận 7 và đến phòng"
+}

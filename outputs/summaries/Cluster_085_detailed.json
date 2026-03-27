@@ -1,0 +1,19 @@
+{
+  "cluster_id": "Cluster_085",
+  "num_documents": 7,
+  "num_preprocessed_sentences": 91,
+  "num_selected_sentences": 10,
+  "selected_sentences": [
+    "Ngay sau khi gây án xong, nhóm đối tượng trên lập tức rời khỏi hiện trường, anh Nhân được người nha đưa đến cơ sở y tế gần nhà thăm khám và băng bó vết thương.",
+    "Content: Thông tin ban đầu, vào khoảng 2h ngày 20/5, khi anh Thái Thiện Nhân (25 tuổi) đang trông coi cơ sở Thiện Thanh Spa (địa chỉ số 44, đường Nguyễn Trãi) thì bất ngờ có hơn chục người đi xe máy, tay cầm hung khí tiến về phía anh đang ngồi.",
+    "5, Công an Cà Mau xác nhận cơ quan này đã bắt nghi can Phan Hoàng Thông (tên gọi khác là \"cu Thông\") để điều tra vụ truy sát khiến một người bị thương xảy ra trước đó.",
+    "Theo lời của người nhà nạn nhân, trước khi xảy ra vụ việc, bà Thái Thiện Thanh (cơ sở Thiện Thanh Spa) có nhận được tin nhắn đe dọa trên facbook với nội dụng “gặp đâu chém đó, không nói nhiều!",
+    "Theo nguồn tin trên, Công an Cà Mau đã bắt được đối tượng Phan Hoàng Thông (tự Cu Thông, một trong những “tay” có máu mặt ở Cà Mau) để điều tra vụ việc, các đối tượng còn lại lẩn trốn sau khi tham gia truy sát.",
+    "5, gần 20 người đi bằng xe máy đã xông vào quán ăn trên đường Nguyễn Trãi (phường 9, TP. Cà Mau) truy sát anh Thái Thiện Nhân (25 tuổi).",
+    "Được biết, hiện một đối tượng được cho là có liên quan trực tiếp đến vụ việc đã bị cơ quan công an bắt giữ.",
+    "Được biết, sau khi nhận được tin nhắn, cũng như những lần bị “khủng bố” nói trên, bà đã trình báo cơ quan công an nhờ can thiệp.",
+    "Theo một nguồn tin, trước khi xảy ra vụ việc, bà Thái Thiện Thanh (chủ cơ sở Thiện Thanh Spa) có nhận được tin nhắn đe dọa trên Facebook với nội dung dọa truy sát “gặp đâu chém đó, không nói nhiều”.",
+    "Khi thấy các đối tượng nói trên, anh Nhân đã nhanh chóng bỏ chạy nhưng sau đó đã bị các đối tượng đuổi kịp, chém nhiều nhát vào đầu và tay trái, khiến nạn nhân gục tại chỗ."
+  ],
+  "final_summary": "<extra_id_0> Công an Cà Mau xác nhận cơ quan này đã bắt được đối tượng Phan Hoàng Thông (tên gọi khác là \"cu Thông\") để điều tra vụ việc truy sát khiến một người bị thương xảy trước đó vào khoảng 2h ngày 20/5, khi anh Thái Thiện Nhân (25 tuổi) đang trông coi cơ sở Thiện Thanh Spa (địa chỉ số 44, đường"
+}

@@ -1,0 +1,19 @@
+{
+  "cluster_id": "Cluster_086",
+  "num_documents": 6,
+  "num_preprocessed_sentences": 100,
+  "num_selected_sentences": 10,
+  "selected_sentences": [
+    "Dự báo thời tiết các khu vực ngày 24/5: Phía tây Bắc Bộ: Đêm và sáng có mưa, có nơi mưa vừa, mưa to và rải rác có dông.",
+    "Nhiệt độ thấp nhất 21 - 24 độ C.Nhiệt độ cao nhất 31 - 34 độ C. Khu vực Nam Bộ: Ngày có mưa rào và dông vài nơi, chiều tối và đêm có mưa, mưa vừa, có nơi mưa to và rải rác có dông.",
+    "Content: Tin tức thời tiết từ Trung tâm Dự báo Khí tượng Thủy văn Trung ương cho biết, 24h qua, ở các tỉnh Tây Bắc và Việt Bắc Bắc Bộ; khu vực Tây Nguyên và Nam Bộ đã có mưa vừa, mưa to và rải rác có dông, một số nơi có lượng mưa lớn như Sapa (Lào Cai) 83mm, Tam Đường (Lai Châu) 55mm, Yên Bái 66mm, Eahleo (Đắc Lắc) 121mm...",
+    "Ngoài ra khu vực Bắc Biển Đông (bao gồm cả quần đảo Hoàng Sa) có mưa rào và dông, trong cơn dông có khả năng cao xuất hiện lốc xoáy và gió giật mạnh.",
+    "Content: Hiện nay (23/05): Do ảnh hưởng của gió mùa Tây Nam đang hoạt động mạnh dần nên khu vực vùng biển từ Bình Thuận- Cà Mau, Cà Mau - Kiên Giang, vịnh Thái Lan và khu vực Nam biển Đông (bao gồm cả quần đảo Trường Sa) có mưa dông mạnh.",
+    "html Published Date: Thứ Hai, ngày 23/05/2016 10:27 AM (GMT+7) Author: Theo Hà Anh (Khám phá) Tags: Summary: Theo dự báo của Trung tâm khí tượng và thủy văn Trung ương, hôm nay các tỉnh miền Bắc xuất hiện mưa dông diện rộng, Hà Nội trời dịu mát.",
+    "Nhiệt độ thấp nhất 23 - 26 độ C. Nhiệt độ cao nhất 31 - 34 độ C. Thủ đô Hà Nội: Có mưa rào và dông vài nơi.",
+    "Content: Trung tâm dự báo Khí tượng Thủy văn Trung ương nhận định trong cơn dông có khả năng xảy ra tố lốc, mưa đá và gió giật mạnh, nhất là vùng núi.",
+    "Ngày 24/5, các tỉnh Bắc Bộ và Bắc Trung Bộ buổi sáng mây dông dày đặc khiến mưa dông tiếp diễn, nhiệt độ không quá 26 độ C, trời mát.",
+    "Dự báo chi tiết các khu vực trên cả nước ngày và đêm 23/5: Phía Tây Bắc Bộ nhiều mây, có mưa, có nơi mưa vừa, mưa to và rải rác có dông."
+  ],
+  "final_summary": "<extra_id_0> ngày 24/5, ở các tỉnh Tây Bắc và Việt Bắc Bộ; khu vực Tây Nguyên và Nam Bộ đã có mưa rào và dông vài nơi. Trong cơn dông có khả ăng cao xuất hiện lốc xoáy và gió giật mạnh dần nên khu vùng vùng biển Đông (bao gồm cả quần đảo Hoàng Sa) có dông. Theo Trung tâm D"
+}

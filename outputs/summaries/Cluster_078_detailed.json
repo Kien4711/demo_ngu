@@ -1,0 +1,19 @@
+{
+  "cluster_id": "Cluster_078",
+  "num_documents": 5,
+  "num_preprocessed_sentences": 103,
+  "num_selected_sentences": 10,
+  "selected_sentences": [
+    "Và tất nhiên cô cũng không biết phải làm gì trong một trường hợp khẩn cấp, điều mà các chuyên gia luôn lo ngại ở những người nghiệp dư tham gia lái xe trong đoàn hộ tống.",
+    "Natalie cho biết, chỉ 1 tuần trước khi Tổng thống Obama tới thăm thành phố San Francisco vào ngày 10-10-2014, một người bạn đang làm việc ở Nhà Trắng nhắn tin cho cô gợi ý rằng cô có muốn tham gia đoàn hộ tống với tư cách lái xe chở đoàn phóng viên hay không.",
+    "Natalie kể lại, đoàn xe hộ tống Tổng thống luôn có rất nhiều mật vụ bảo vệ vị lãnh đạo, cảnh sát địa phương hỗ trợ và xe cứu thương.",
+    "Trong chuyến viếng thăm của Tổng thống Obama tại Hà Nội lần này, người ta bắt gặp một cô gái lái chiếc xe \"quái thú\" nặng 8 tấn Cadillac One một cách thuần thục, tài tình.",
+    "Content: Trong chuyến đi của Tổng thống Mỹ Obama tới San Francisco trong một chiến dịch gây quỹ có sự xuất hiện của một cô gái rất trẻ dưới vai trò tình nguyện viên lái xe trong đoàn.",
+    "Khi được báo The Times hỏi rằng cô sẽ xử lý thế nào trong trường hợp xảy ra tấn công, Natalie Tyson thừa nhận, cô đã được các mật vụ chỉ dẫn sơ bộ trước khi được ngồi sau vô lăng.",
+    "Được biết, việc cơ quan mật vụ Mỹ không sử dụng các đặc vụ, cảnh sát lái những chiếc xe chở quan chức Nhà Trắng và phóng viên là do việc này không nằm trong nghĩa vụ của họ.",
+    "Cô cũng cho biết thêm mình có một hồ sơ sạch sẽ, không có tiền án và sẵn sàng để đảm nhận công việc.",
+    "Chính vì vậy, trong mỗi chuyến đi của Tổng thống Mỹ những chiếc xe này đều được lái bởi những người tình nguyện.",
+    "Tyson cũng cho biết, trong trường hợp khẩn cấp cô chỉ cần làm theo chiếc xe chạy phía trước mình."
+  ],
+  "final_summary": "<extra_id_0> vào ngày 10-10-2014, một người bạn đang làm việc ở Nhà Trắng nhắn tin cho cô gợi ý rằng cô có muốn tham gia đoàn hộ tống Tổng thống Obama tới thăm thành phố San Francisco trong một chiến ịch gây quỹ. Trong chuyến đi này, người ta bắt gặp một cô gái rất trẻ trong vai trò tình nguyện viên lái xe trong"
+}

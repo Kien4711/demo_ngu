@@ -1,0 +1,19 @@
+{
+  "cluster_id": "Cluster_204",
+  "num_documents": 5,
+  "num_preprocessed_sentences": 67,
+  "num_selected_sentences": 10,
+  "selected_sentences": [
+    "Vụ va chạm khiến ô tô bốn chỗ biến dạng phần đầu, chiếc taxi bị gãy rời bánh sau nhưng may mắn 4 hành khách trên xe không bị thương.",
+    "Khi qua vòng xoay ngã 5 Gò Vấp khoảng 300 mét, phương tiện này bất ngờ lao sang phần đường ngược chiều, tông vào hông của xe taxi hãng Vinasun.",
+    "Khi lưu thông qua công viên Gia Định (thuộc phường 2, quận Tân Bình, Tp.HCM) do tránh xe máy lưu thông cùng chiều đã đâm vào bên hông xe taxi mang BKS: 51A- 743.",
+    "Theo tài xế xe ô tô 4 chỗ, do tránh thanh niên niên đi xe máy cắt ngang đường dẫn đến mất tay lái và xảy ra tai nạn.",
+    "Content: Vào khoảng thời gian trên, xe ô tô 4 chỗ mang BKS: 51F- 373.",
+    "Rất may vụ tai nạn liên hoàn không gây thương tích về người, tuy nhiên do vụ việc xảy ra vào giờ cao điểm khiến giao thông trên đường Bạch Đằng mới bị ùn tắc.",
+    "Tại hiện trường, ô tô 4 chỗ bị bể bánh trước bên trái, phần đầu bị hư hỏng nặng.",
+    "Thấy chiếc ô tô 4 chỗ lao đến, tôi cố bẻ lái để né nên xe chỉ bị tông phần hông xe và bánh sau.",
+    "Vụ tai nạn khiến đuôi xe khách biến dạng, nhiều hành khách trên xe hoảng loạn kêu cứu nhưng may mắn không có người bị thường.",
+    "Vụ tai nạn khiến xe ô tô bốn chỗ bị nát đầu, nổ bánh trước bên trái."
+  ],
+  "final_summary": "<extra_id_0> tài xế xe ô tô 4 chỗ mang BKS: 51F- 373. Vụ tai nạn khiến chiếc taxi bị bể bánh trước bên trái, phần đầu bị hư hỏng nhưng may mắn 4 hành khách trên xe không bị thương tích. Trong khi giao thông trên đường ngược chiều đã đâm vào bên hông xe taxi hãng Vinasun đã gãy rời bánh và bánh sau"
+}

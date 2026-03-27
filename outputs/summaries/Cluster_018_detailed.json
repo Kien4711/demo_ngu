@@ -1,0 +1,19 @@
+{
+  "cluster_id": "Cluster_018",
+  "num_documents": 7,
+  "num_preprocessed_sentences": 150,
+  "num_selected_sentences": 10,
+  "selected_sentences": [
+    "Chiều 19-5, Sở Y tế tỉnh Đồng Tháp có kết luận cho rằng, nguyên nhân gây ra ngộ độc là khổ qua xào với cóc, nhái, ếch, trong đó cóc chưa loại bỏ hết nội tạng mà đem chế biến.",
+    "Đến chiều 17/5, chị Loan tiếp tục làm thịt số cóc, nhái, ếch còn lại và xào với khổ qua cho 9 thành viên trong gia đình cùng ăn.",
+    "Sau khi ăn thịt cóc hoặc trong khoảng 30 phút, nạn nhân sẽ có các biểu hiện buồn nôn, đau đầu, trướng bụng.",
+    "Content: Đến sáng, chị Nguyễn Thị Kim Loan (vợ anh Em) lấy một nửa, làm sạch bỏ nội tạng chế biến món kho sả ớt cho 9 người trong gia đình cùng ăn.",
+    "Hai bé Nguyễn Kim Hà và Nguyễn Kim Yến cùng có dấu hiệu như bé Nam nên gia đình đưa cả hai vào bệnh viện cấp cứu, điều trị.",
+    "Theo anh Trần Văn Sơn Em (ngụ khóm 4, phường 6, TP. Cao Lãnh), tối 16/5 anh đi soi và bắt hơn 1kg cóc, nhái và ếch.",
+    "Cũng theo lời kể của gia đình với bác sĩ, khi làm thịt cóc, mẹ các bé không biết nội tạng cóc chứa chất độc nên không bỏ đi.",
+    "Content: Như tin đã đưa, một bé trai 4 tuổi ở TP Cao Lãnh (Lâm Đồng) đã tử vong sau khi được bố cho ăn gan cóc và bao tử.",
+    "Món ăn chính gây ra vụ ngộ độc trên là món khổ qua xào cóc, nhái, ếch chưa loại bỏ nội tạng.",
+    "Các chuyên gia cho biết, lượng bufotenin trong một con cóc có thể khiến 4-5 người khỏe mạnh tử vong."
+  ],
+  "final_summary": "<extra_id_0> Nguyễn Thị Kim Loan (ngụ khóm 4, phường 6, TP Cao Lãnh) đã đi soi và bắt hơn 1kg cóc, nhái, ếch và xào với khổ qua cho 9 thành viên trong gia đình c ăn. Theo lời kể của chị Loan, tối 16/5 anh lấy một nửa, làm thịt cóc và bao tử vào bệnh viện cấp ứu"
+}

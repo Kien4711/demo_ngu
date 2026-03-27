@@ -1,0 +1,19 @@
+{
+  "cluster_id": "Cluster_128",
+  "num_documents": 5,
+  "num_preprocessed_sentences": 58,
+  "num_selected_sentences": 10,
+  "selected_sentences": [
+    "Sau hai bản tin cáo phó trên, một nhân viên nhà tang lễ nhận được điện thoại từ người nhà của Black cảnh báo hãy canh chừng sự cố có thể xảy ra giữa vợ và bạn gái của Black tại lễ tang của ông.",
+    "Content: Vào ngày thứ Ba vừa qua (2/8), ông Leroy B. Black, đến từ quận Egg Harbor, New Jersey, Mỹ đã qua đời vì căn bệnh ung thư phổi.",
+    "Bản cáo phó đầu được đăng bởi bà Bearetta Harrison Black là vợ của ông Leroy, với nội dung ông qua đời để lại người vợ thương yêu và con trai Jazz Black.",
+    "Sau khi ông mất, thì trên tờ báo địa phương Press of Atlantic City đã đăng tới 2 bản cáo phó cho ông Leroy.",
+    "Sở dĩ như vậy là vì một bản cáo phó do người vợ của Black đăng và bản cáo phó còn lại do nhân tình của ông đăng.",
+    "Ngay sau khi người đàn ông này qua đời, nhiều người dân trong khu vực đã tỏ ra vô cùng ngạc nhiên khi thấy có tới 2 bảng cáo phó của ông trên tờ báo địa phương Press of Atlantic City.",
+    "Tuy nhiên, trên bản cáo phó này tên người vợ đã được thay bằng tên nhiều bạn bè thân thích, đặc biệt nổi bật nhất là dòng chữ in đậm \"người tình trăm năm\" Princess Hall.",
+    "Đại diện nhà tang lễ nói với trang PhillyVoice rằng cả hai bản cáo phó đều được đăng lên báo bởi \"người vợ muốn viết kiểu này, còn cô nhân tình lại muốn viết kiểu kia\".",
+    "Title: Màn đấu đá không thể tin nổi của vợ và nhân tình dù \"nam chính\" đã qua đời Source: Link: http://soha.",
+    "Trong khi đó, bảng cáo phó thứ 2, thông tin này có chút khác biệt với cụm từ \"người bạn gái lâu năm, Princess Hall\"."
+  ],
+  "final_summary": "<extra_id_0> ông Leroy B. Black, đến từ quận Egg Harbor, New Jersey, Mỹ đã qua đời vì căn bệnh ung thư phổi. Bản cáo phó đầu được đăng bởi bà Bearetta Harrison Black là vợ và bạn gái của Black, với nội dung ông đã được thay bằng tên người vợ thương yêu và con trai Jazz Black. Ông Leroy b. Black đã mất vì"
+}
